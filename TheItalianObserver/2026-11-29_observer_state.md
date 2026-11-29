@@ -3,7 +3,7 @@
 ```yaml
 schema: observer_state/1
 issue_date: 2026-11-29
-issue_number: null
+issue_number: 2026-05
 window_end: "2026-11-29T10:00:00+01:00"
 stories:
   - id: "meloni-bilancio-ue"
