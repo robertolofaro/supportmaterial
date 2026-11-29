@@ -1,7 +1,7 @@
 ```yaml
 ---
 issue_date: 2026-11-29
-issue_number: null
+issue_number: 2026-05
 version: v0.3
 run_time: "10:05 Europe/Rome"
 window_start: "2026-11-22T10:00:00+01:00"
@@ -48,7 +48,7 @@ story_index:
 ```
 
 # 🇮🇹 THE ITALIAN OBSERVER
-## Sunday, 29 November 2026 · Issue n/a
+## Sunday, 29 November 2026 · Issue 2026-05
 ### Week from 22 November to 29 November 2026 (Sunday 10:00 Rome) · 12 stories across 4 sections
 
 ## DIGEST SUMMARY
@@ -217,7 +217,7 @@ story_index:
 | Agent version | THE ITALIAN OBSERVER v0.3 |
 | Run timestamp | 2026-11-29T10:05:00+01:00 |
 | Window | 2026-11-22T10:00:00+01:00 → 2026-11-29T10:00:00+01:00 (Europe/Rome) |
-| Issue | n/a (2026-11-29-italian-observer.md) |
+| Issue | 2026-05 (2026-11-29-italian-observer.md) |
 | State files read | 1 / 2 (2026-11-22_observer_state.md; 2026-11-15 look-back not required) |
 | Sources queried | 16 / 16 |
 | Foreign sources reached | 5 / 15 |
