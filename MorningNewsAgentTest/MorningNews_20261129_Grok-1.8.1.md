@@ -173,7 +173,7 @@ expansion_queue: []
 **Significance:** Persistent anti-government unrest highlights governance and economic grievances in the Western Balkans.
 **Sources:**
 - [FAZ — Ausschreitungen in Tirana am Nationalfeiertag Albaniens](https://www.faz.net/aktuell/politik/ausland/ausschreitungen-in-tirana-am-nationalfeiertag-albaniens-201726277.html) · 28 November 2026
-- [Al Jazeera — Albania police, protesters clash as thousands rally against the government](https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-government) · 28 November 2026
+- [Al Jazeera — Albania police, protesters clash as thousands rally against the government](https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government) · 28 November 2026
 **Trend:** → Stable
 **Tags:** #Albania #protests
 
