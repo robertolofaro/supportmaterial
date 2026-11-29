@@ -1,3 +1,4 @@
+```yaml
 ---
 issue_date: 2026-11-29
 issue_number: null
@@ -44,6 +45,7 @@ story_index:
   - {id: "foreign-meloni-budget", section: foreign_view, n: 1, headline: "Foreign outlets report Meloni “light-years away” from accepting EU budget terms", alert: yellow, trend: "→ Stable", tags: ["#foreign-view", "#Italia-UE", "#governo"]}
   - {id: "foreign-libia-ucraina", section: foreign_view, n: 2, headline: "Politico: Meloni faces fallout from Ukrainian strikes in Libya amid possible early elections", alert: yellow, trend: "↗ Escalating", tags: ["#foreign-view", "#Ucraina", "#Mediterraneo", "#elezioni-politiche"]}
 ---
+```
 
 # 🇮🇹 THE ITALIAN OBSERVER
 ## Sunday, 29 November 2026 · Issue n/a
