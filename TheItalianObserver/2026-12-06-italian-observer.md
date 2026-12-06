@@ -1,3 +1,4 @@
+```yaml
 ---
 issue_date: 2026-12-06
 issue_number: null
@@ -43,9 +44,10 @@ story_index:
   - {id: "health-protest-foreign", section: foreign_view, n: 3, headline: "International coverage of Italian health workers’ protest over funding", alert: yellow, trend: "→ Stable", tags: ["#sanita"]}
   - {id: "decreto-cortei", section: politics_week, n: 6, headline: "Decree on processions draws constitutional concerns over amendments", alert: red, trend: "↗ Escalating", tags: ["#diritti", "#governo", "#senato"]}
 ---
+```
 
 # 🇮🇹 THE ITALIAN OBSERVER
-## Sunday, 06 December 2026 · Issue n/a
+## Sunday, 06 December 2026 · Issue 2026-06
 ### Week from 29 November to 06 December 2026 (Sunday 10:00 Rome) · 11 stories across 4 sections
 
 ## DIGEST SUMMARY
@@ -203,7 +205,7 @@ story_index:
 | Agent version | THE ITALIAN OBSERVER v0.3 |
 | Run timestamp | 2026-12-06T10:04:00+01:00 |
 | Window | 2026-11-29T10:00:00+01:00 → 2026-12-06T10:00:00+01:00 (Europe/Rome) |
-| Issue | n/a (2026-12-06-italian-observer.md) |
+| Issue | 2026-06 (2026-12-06-italian-observer.md) |
 | State files read | 2 / 2 (2026-11-29_observer_state.md, 2026-11-22_observer_state.md) |
 | Sources queried | 16 / 16 |
 | Foreign sources reached | 5 / 15 |
