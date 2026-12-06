@@ -173,7 +173,7 @@ expansion_queue: []
 **Summary:** Storms flooded at least twelve displacement camps in Gaza overnight. WHO warned that flooding is driving a meningitis outbreak. Residents face compounded risks from weather, disease, and ongoing conflict conditions.
 **Horizon:** Short-term — immediate humanitarian needs rise with winter weather.
 **Sources:**
-- [Al Jazeera — ‘Enough with the siege’: Gaza’s residents battle floodwaters and disease](https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-floodwaters-and-disease) · 05 December 2026
+- [Al Jazeera — ‘Enough with the siege’: Gaza’s residents battle floodwaters and disease](https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease) · 05 December 2026
 **Trend:** ↗ Escalating
 **Tags:** #Gaza #humanitarian #climate #day-1157
 
