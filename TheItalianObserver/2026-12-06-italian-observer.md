@@ -1,7 +1,7 @@
 ```yaml
 ---
 issue_date: 2026-12-06
-issue_number: null
+issue_number: 2026-06
 version: v0.3
 run_time: "10:04 Europe/Rome"
 window_start: "2026-11-29T10:00:00+01:00"
