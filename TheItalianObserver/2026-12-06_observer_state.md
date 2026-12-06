@@ -3,7 +3,7 @@
 ```yaml
 schema: observer_state/1
 issue_date: 2026-12-06
-issue_number: null
+issue_number: 2026-06
 window_end: "2026-12-06T10:00:00+01:00"
 stories:
   - id: "meloni-atreju-bollette"
