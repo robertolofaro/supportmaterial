@@ -72,7 +72,7 @@ expansion_queue: []
 **Summary:** A massive explosion at the Prva Iskra-Namenska AD explosives factory in Barič, near Belgrade, has killed at least 13 people and injured more than 1,700, according to Serbian authorities. The National Security Council convened on Sunday as the country declared three days of national mourning. Investigations continue into the cause, including possible sabotage. The blast has damaged houses and forced evacuations.
 **Significance:** The incident cripples a key defence industry facility during a political transition and raises questions over industrial safety and potential external interference in the Balkans.
 **Sources:**
-- [Al Jazeera — Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast](https://www.aljazeera.com/news/2026/12/12/eleven-dead-nearly-1800-injured-in-serbian-explosives-factory-blast) · 12 December 2026
+- [Al Jazeera — Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast](https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents) · 12 December 2026
 - [Bloomberg — Serbia’s Security Council Meets as Blasts Cripple Defense Sector](https://www.bloomberg.com/news/articles/2026-12-13/serbia-s-security-council-meets-as-blasts-cripple-defense-sector) · 13 December 2026
 - [NPR — Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700](https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds) · 12 December 2026
 **Trend:** ↗ Escalating
