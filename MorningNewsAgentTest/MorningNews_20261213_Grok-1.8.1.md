@@ -102,7 +102,7 @@ expansion_queue: []
 **Significance:** Early tests of the new leadership’s ability to manage domestic polarisation while maintaining US ties and security policy continuity.
 **Sources:**
 - [Al Jazeera — Israelis hold rival rallies for and against Eisenkot’s new government](https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government) · 13 December 2026
-- [Al Jazeera — Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US](https://www.aljazeera.com/news/2026/12/13/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us) · 13 December 2026
+- [Al Jazeera — Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US](https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us) · 13 December 2026
 **Trend:** → Stable
 **Tags:** #MULTI-SOURCE #conflict #MiddleEast #Israel #politics
 
