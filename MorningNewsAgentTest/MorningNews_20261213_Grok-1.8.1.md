@@ -82,7 +82,7 @@ expansion_queue: []
 **Significance:** The combination of economic blockade and persistent kinetic activity on multiple fronts risks further regional spillover and tests the new Israeli government’s approach.
 **Sources:**
 - [Al Jazeera — Iran says air defences rebuilt; US says blockade has cut oil flows to China](https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza) · 13 December 2026
-- [Al Jazeera — Pregnant woman and husband among nine killed in Israeli attacks on Gaza](https://www.aljazeera.com/news/2026/12/13/pregnant-woman-and-husband-among-nine-killed-in-israeli-attacks-on-gaza) · 13 December 2026
+- [Al Jazeera — Pregnant woman and husband among nine killed in Israeli attacks on Gaza](https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza) · 13 December 2026
 **Trend:** ↗ Escalating
 **Tags:** #MULTI-SOURCE #conflict #MiddleEast #Iran #Gaza
 
