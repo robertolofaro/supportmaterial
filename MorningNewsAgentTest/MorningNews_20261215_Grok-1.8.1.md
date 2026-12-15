@@ -178,7 +178,7 @@ expansion_queue: []
 **Summary:** At the Miami G20, several leaders, including the UK Prime Minister and others, called for regulation of rapid AI development. The host position has been described as more permissive. The discussions coincide with ongoing market sensitivity to AI-related valuations.
 **Significance:** Divergent national approaches to AI governance are crystallising inside the principal global economic forum, with implications for standards, export controls and investment flows.
 **Sources:**
-- [Le Monde — G20 Miami: Multiple leaders urge regulation of AI's rapid growth](https://www.lemonde.fr/en/archives-du-monde/15-12-2026/) · 15 December 2026
+- [Le Monde — G20 Miami: Multiple leaders urge regulation of AI's rapid growth](https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html) · 15 December 2026
 **Trend:** ↗ Escalating
 **Tags:** #equity-selloff
 
