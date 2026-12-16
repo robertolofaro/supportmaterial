@@ -1,5 +1,5 @@
----
 ```yaml
+---
 brief_date: 2026-12-16
 version: v1.8.1
 run_time: "05:09 CET"
