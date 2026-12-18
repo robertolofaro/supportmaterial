@@ -69,6 +69,7 @@ expansion_queue: []
 **Sources:**
 - [Al Jazeera — Iran hits at least eight oil tankers in record daily tally since war began](https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll) · 18 December 2026
 - [Al Jazeera — Iran attacks most tankers in single day since start of war](https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war) · 17 December 2026
+- [Reuters — Iran hits at least eight oil tankers in a day, sources say](https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/) · 17 December 2026
 **Trend:** ↗ Escalating
 **Tags:** #Iran #Hormuz #escalation #multi-source
 
@@ -106,7 +107,7 @@ expansion_queue: []
 **Summary:** Oil prices fell in early trade but were on track for a weekly gain of around 5% as escalating Iranian attacks on tankers in the Middle East revived supply-disruption concerns. Benchmarks reflected the rebuild of a risk premium despite broader market softness.
 **Market signal:** Neutral to mildly bullish on risk premium; volatility remains elevated.
 **Sources:**
-- [Reuters — Oil slips but Middle East tanker attacks reboot risk premium](https://www.reuters.com/business/energy/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/) · 18 December 2026
+- [Reuters — Oil slips but Middle East tanker attacks reboot risk premium](https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/) · 18 December 2026
 **Trend:** → Stable
 **Tags:** #oil #Hormuz #energy #single-source
 
