@@ -1,3 +1,4 @@
+```yaml
 ---
 issue_date: 2026-12-20
 issue_number: null
@@ -33,6 +34,8 @@ story_index:
   - {id: "reuters-exit-tax", section: foreign_view, n: 1, headline: "Reuters: Italy softens exit tax on wealthy leaving the country in final budget changes", alert: yellow, trend: "→ Stable", tags: ["#foreign-view", "#fisco", "#legge-di-bilancio"]}
   - {id: "reuters-budget-funds", section: foreign_view, n: 2, headline: "Reuters: government taps financial sector for extra funds to cover budget measures ahead of election", alert: yellow, trend: "→ Stable", tags: ["#foreign-view", "#legge-di-bilancio", "#governo"]}
 ---
+```
+
 # 🇮🇹 THE ITALIAN OBSERVER
 ## Sunday, 20 December 2026 · Issue n/a
 ### Week from 13 December to 20 December 2026 (Sunday 10:00 Rome) · 12 stories across 4 sections
