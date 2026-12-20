@@ -3,7 +3,7 @@
 ```yaml
 schema: observer_state/1
 issue_date: 2026-12-20
-issue_number: null
+issue_number: 2026-08
 window_end: "2026-12-20T10:00:00+01:00"
 stories:
   - id: "campo-largo-ucraina-negoziazioni"
