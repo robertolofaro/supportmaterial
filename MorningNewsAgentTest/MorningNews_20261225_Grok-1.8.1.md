@@ -122,7 +122,7 @@ expansion_queue: []
 **Market signal:** Neutral to mildly bullish — reduced immediate trade-policy uncertainty supports risk appetite into year-end.
 **Sources:**
 - [NPR — U.S. and China agree to extend their trade truce for 6 months](https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce) · 24 December 2026
-- [Al Jazeera — US and China extend trade truce by 6 months](https://www.aljazeera.com/news/2026/12/24/us-and-china-extend-trade-truce-by-6-months) · 24 December 2026
+- [Al Jazeera](https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says) · 24 December 2026
 **Trend:** → Stable
 **Tags:** #sanctions #supply-shock #equity-rally
 
