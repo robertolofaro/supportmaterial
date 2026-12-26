@@ -141,7 +141,7 @@ expansion_queue: []
 **Summary:** Japan committed to a 51% increase in its five-year spending on hosting US troops, reaching a record $10.25 billion. The move comes amid rising regional tensions and reflects Tokyo’s effort to strengthen the alliance.
 **Legislative/policy stage:** Bilateral host-nation support agreement; implementation ongoing.
 **Sources:**
-- [Al Jazeera — Japan boosts five-year spending on US troops to record $10.25bn](https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-1025bn) · 25 December 2026
+- [Al Jazeera — Japan boosts five-year spending on US troops to record $10.25bn](https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn) · 25 December 2026
 **Trend:** ↗ Escalating
 **Tags:** #EU-US-relations #single-source
 
