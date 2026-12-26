@@ -44,5 +44,5 @@ First lines are standard:
 | **Modified** | modification date (if available), YYYY-MM-DD HH:MM:SS | 
 | **Word Count** | number of words as computed by BeatifulSoup4 in Python after removing HTML entities | 5140 |
 
-Then, follows the content of each article (the part contained in HTML within <article> and </article>) transformed in Python into Markdown, with each link reformatted as usual in Markdown, i.e description in square brackets, and URL in parentheses.
+Then, follows the content of each article transformed in Python into Markdown, with each link reformatted as usual in Markdown, i.e description in square brackets, and URL in parentheses.
 
