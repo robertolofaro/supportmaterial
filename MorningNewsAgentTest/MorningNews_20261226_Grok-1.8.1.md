@@ -1,14 +1,14 @@
 ```yaml
 ---
-brief_date: 2026-12-25
+brief_date: 2026-12-26
 version: v1.8.1
-run_time: "18:17 CET"
+run_time: "05:10 CET"
 stories_published: 12
 categories: [conflict, business, eu_affairs, technology, trends]
-alert_counts: {red: 3, yellow: 6, green: 3}
+alert_counts: {red: 4, yellow: 4, green: 4}
 ongoing_situations:
-  - {name: "Russia-Ukraine war", real_world_start: "2022-02-24", day: 1766}
-rotation_half: B
+  - {name: "Russia-Ukraine war", real_world_start: "2022-02-24", day: 1767}
+rotation_half: A
 sources_queried: 12
 fetch_status:
   kommersant: "✅"
@@ -17,196 +17,190 @@ fetch_status:
   npr: "✅"
   fao: "✅"
   consilium: "❌"
-  bloomberg: "✅"
-  le_monde: "✅"
-  faz: "✅"
-  handelsblatt: "✅"
-  imf: "〜"
-  eurostat: "〜"
-  european_parliament: "〜"
+  reuters: "✅"
+  the_guardian: "〜"
+  el_pais: "✅"
+  euronews: "✅"
+  ecb: "〜"
+  world_bank: "✅"
+  european_commission: "✅"
 expansion_queue: []
 ---
 ```
 
 # 🌐 MORNING BRIEF
-## Friday, 25 December 2026 · 18:17 CET
+## Saturday, 26 December 2026 · 05:10 CET
 ### 12 stories across 5 categories
 
 ## DIGEST SUMMARY
 
 | # | Category | Headline | Alert |
 |---|----------|----------|-------|
-| 1 | ⚔️ Conflict | Ukraine-Russia Christmas truce holds in rear areas amid frontline violations | 🟡 |
-| 2 | ⚔️ Conflict | Finland likely shot down armed Russian cruise missile | 🔴 |
-| 3 | ⚔️ Conflict | IRGC reports tankers hit mines in Hormuz; threatens US AI targets | 🔴 |
-| 4 | 💼 Business | FAO Food Price Index declines in November on lower sugar and cereal prices | 🟢 |
-| 5 | 💼 Business | US-China trade truce extended six months; markets open higher | 🟢 |
-| 6 | 🇪🇺 EU Affairs | Eurostat: renewables supplied 51% of EU electricity in Q3 2026 | 🟢 |
-| 7 | 🇪🇺 EU Affairs | EU institutions on holiday recess; limited institutional output | 🟢 |
-| 8 | 🤖 Technology | Pentagon new cyber strategy expands private-sector role and AI integration | 🟡 |
-| 9 | 🤖 Technology | Trump to sign bill curbing China's access to advanced US chips | 🟡 |
-| 10 | 📈 Trends | US holiday travel disrupted by major Northeast storm | 🟡 |
-| 11 | 📈 Trends | Floods kill at least 115 in Kinshasa, DR Congo | 🔴 |
-| 12 | 📈 Trends | Pope Leo laments suffering in Gaza, Sudan and Ukraine in Christmas message | 🟡 |
+| 1 | ⚔️ Conflict | Kyiv hit by missiles as Christmas ceasefire ends | 🔴 |
+| 2 | ⚔️ Conflict | Air strike hits Yemen fuel port; tankers strike mines near Hormuz | 🔴 |
+| 3 | ⚔️ Conflict | Finland says it likely shot down armed Russian cruise missile | 🟡 |
+| 4 | ⚔️ Conflict | US warship spotted off Cuban coast as strike fears grow | 🟡 |
+| 5 | 💼 Business | FAO Food Price Index declines in November, driven by sugar and cereals | 🟢 |
+| 6 | 💼 Business | Trump to sign bill curbing China's access to advanced chips | 🟡 |
+| 7 | 🇪🇺 EU Affairs | Commission disburses nearly €10bn to Ukraine under support loan | 🟢 |
+| 8 | 🇪🇺 EU Affairs | Japan boosts five-year spending on US troops to record $10.25bn | 🟡 |
+| 9 | 🤖 Technology | Pope Leo issues Christmas wake-up call over AI and global wars | 🟢 |
+| 10 | 🤖 Technology | China accuses US of weaponising trade over chip export controls | 🟡 |
+| 11 | 📈 Trends | King Charles warns AI must not eclipse humanity in Christmas message | 🟢 |
+| 12 | 📈 Trends | World Bank approves $378m for Bangladesh health and digital projects | 🟢 |
 
 > Alert Level key: 🔴 High significance · 🟡 Developing · 🟢 Stable/Routine
 
 ## 🚨 SIGNAL BOARD
 
-🔴 **Christmas truce in Ukraine sees thousands of reported frontline drone and artillery violations despite quiet rear areas**
+🔴 **Christmas ceasefire ends with ballistic missile strikes on Kyiv; both sides report thousands of violations during the pause.**
 ---
-🟡 **FAO Food Price Index averaged 132.0 in November 2026, down 1.3% month-on-month**
+🔴 **Houthi-run Yemen fuel port struck by air attack; two tankers ablaze after hitting mines near Strait of Hormuz.**
 ---
-🟡 **US and China extend trade truce by six months to July 2027**
+🟡 **FAO Food Price Index falls 1.3% in November to 132.0 points, second consecutive monthly decline.**
 ---
-🟡 **Renewables accounted for 50.7% of EU electricity generation in Q3 2026**
+🟡 **US prepares chip export restrictions; China vows resolute countermeasures.**
 ---
-🔴 **At least 115 dead in Kinshasa floods; cholera risk elevated**
+🟢 **EU disburses nearly €10 billion to Ukraine, completing 2026 support loan tranche.**
 ---
 
-## ⚔️ CONFLICT ANALYST · 3 updates today
+## ⚔️ CONFLICT ANALYST · 4 updates today
 
-### 1. Ukraine-Russia Christmas truce 🟡
-**Alert:** 🟡
-**Summary:** Russia and Ukraine are observing a two-day Christmas ceasefire, the first of three short pauses planned through early January and brokered with US involvement. Rear-area and city attacks have largely ceased, with Zelenskyy reporting no missile or large-scale drone strikes since the pause began. Both sides, however, accuse each other of thousands of frontline violations involving drones, artillery and limited advances. The truce is due to end early on 26 December Moscow time.
-**Significance:** The limited holiday pauses test whether short, externally mediated breaks can reduce civilian harm without altering frontline dynamics or broader peace negotiations.
-**Sources:**
-- [Al Jazeera — Russia says ceasefire holding as both sides report thousands of violations](https://www.aljazeera.com/news/) · 25 December 2026
-- [NPR — Russia and Ukraine accuse each other of violating Christmas ceasefire](https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire) · 24 December 2026
-- [Bloomberg — Russia and Ukraine Christmas Truce Holds, Kremlin Downplays Longer Pause](https://www.bloomberg.com/news/newsletters/2026-12-24/russia-and-ukraine-christmas-truce-holds-kremlin-downplays-longer-pause) · 24 December 2026
-- [Le Monde — EN DIRECT, guerre en Ukraine : la Russie accuse l’Ukraine d’avoir violé la trêve de Noël plus de 3 000 fois](https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-la-russie-accuse-l-ukraine-d-avoir-viole-la-treve-de-noel-plus-de-3-000-fois-des-frappes-russes-visent-plusieurs-regions-ukrainiennes_6823647_3210.html) · 25 December 2026
-- [FAZ — Weihnachtliche Ukraine-Waffenruhe wirkt nicht an der Front](https://www.faz.net/agenturmeldungen/dpa/weihnachtliche-ukraine-waffenruhe-wirkt-nicht-an-der-front-201804889.html) · 25 December 2026
-- [Handelsblatt — Ukraine-Krieg: Weihnachtliche Ukraine-Waffenruhe wirkt nicht an der Front](https://www.handelsblatt.com/politik/international/ukraine-krieg-weihnachtliche-ukraine-waffenruhe-wirkt-nicht-an-der-front/100280183.html) · 25 December 2026
-**Trend:** → Stable
-**Tags:** #Ukraine #Russia #ceasefire #drone-warfare #MULTI-SOURCE
-
-### 2. Finland downs Russian cruise missile 🔴
+### 1. Ukraine-Russia Christmas ceasefire ends with missile strikes on Kyiv 🔴
 **Alert:** 🔴
-**Summary:** Finland stated it likely shot down an armed Russian cruise missile that entered its airspace. The incident occurred against the backdrop of ongoing Russian strikes on Ukraine and heightened Baltic and Nordic air-defence vigilance.
-**Significance:** Direct engagement of a Russian missile over NATO territory raises escalation risks and tests alliance air-defence coordination.
+**Summary:** A 48-hour US-brokered Christmas ceasefire between Russia and Ukraine expired at 23:01 Kyiv time on 25 December. Within an hour, Kyiv Mayor Vitali Klitschko reported ballistic missile explosions and urged residents to shelter. An infrastructure facility was hit, causing water outages; a residential building was damaged. Both sides accused the other of hundreds to thousands of violations during the truce, including drones and artillery. The pause was the first of three planned holiday ceasefires; Ukraine and European allies had called for an extension through Orthodox Christmas. Pre-truce Russian strikes killed at least 16 civilians.
+**Significance:** The rapid resumption of long-range strikes underscores the fragility of limited ceasefires and the difficulty of translating holiday pauses into broader de-escalation amid stalled wider peace talks.
+**Sources:**
+- [Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, says mayor](https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor) · 26 December 2026
+- [El País — El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles luego de la tregua por Navidad](https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html) · 26 December 2026
+- [Reuters — Ukraine and Russia trade blame over violations as Christmas truce begins](https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/) · 24 December 2026
+**Trend:** ↗ Escalating
+**Tags:** #Ukraine #Russia #ceasefire #missile-strike #MULTI-SOURCE
+
+### 2. Yemen and Hormuz: air strike on fuel port and tanker mines 🔴
+**Alert:** 🔴
+**Summary:** An air strike hit a vessel at the Houthi-run Ras Isa fuel port in Yemen. Separately, Iran’s navy reported that mines set two tankers ablaze near the Strait of Hormuz. Al Jazeera’s live coverage noted the incidents amid ongoing regional tensions. Iraqi armed groups also claimed a drone attack on Kuwait. These events follow earlier reports of tanker incidents in the strait.
+**Significance:** Renewed maritime and port attacks risk further disruption to energy transit through Hormuz and complicate de-escalation efforts in the wider Middle East theatre.
+**Sources:**
+- [Al Jazeera — Air strike hits ship at Yemen fuel port; tankers strike mines near Hormuz](https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port) · 26 December 2026
+**Trend:** ↗ Escalating
+**Tags:** #Hormuz #Iran #naval-blockade #missile-strike #single-source
+
+### 3. Finland reports downing of suspected Russian cruise missile 🟡
+**Alert:** 🟡
+**Summary:** Finland stated it likely shot down an armed Russian cruise missile after detecting an object that violated its airspace. The incident followed reports of a Russian military plane over the Gulf of Finland. Helsinki has bolstered border defences amid repeated suspected violations.
+**Significance:** The episode highlights persistent hybrid and aerial tensions on NATO’s northeastern flank, testing air-defence readiness and alliance response protocols.
 **Sources:**
 - [Al Jazeera — Finland says it likely shot down an armed Russian cruise missile](https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile) · 25 December 2026
-**Trend:** ↗ Escalating
-**Tags:** #Russia #missile-strike #air-defense #single-source
+**Trend:** → Stable
+**Tags:** #Russia #air-defense #missile-strike #single-source
 
-### 3. Hormuz tanker mines and IRGC threats 🔴
-**Alert:** 🔴
-**Summary:** Iran’s IRGC reported two oil tankers struck mines and exploded in the Strait of Hormuz. A liveblog noted IRGC threats to target US AI infrastructure if hostilities resume. Separate reports referenced three tankers involved in earlier incidents.
-**Significance:** Renewed mine threats in the critical Hormuz chokepoint risk shipping disruptions and broader regional escalation involving energy flows.
+### 4. US warship spotted off Cuban coast 🟡
+**Alert:** 🟡
+**Summary:** A US warship was observed off the Cuban coast, prompting heightened fears of a possible strike as Washington continues pressure on Havana. Al Jazeera reported the sighting amid broader US actions in the region. Cuban authorities have not publicly detailed the response.
+**Significance:** The deployment signals continued US coercive posture toward Cuba and raises risks of miscalculation in the Caribbean basin.
 **Sources:**
-- [Xinhua — 伊朗革命卫队称两艘油轮在霍尔木兹海峡触雷爆炸](https://www.news.cn/world/20261224/f1ba707a8f4e46ae953182f524a5ae61/c.html) · 24 December 2026
-- [Al Jazeera — Iran’s IRGC threatens to target US AI infrastructure if hostilities resume (liveblog)](https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz) · 25 December 2026
+- [Al Jazeera — US warship spotted off Cuban coast as fears of strike grow](https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow) · 26 December 2026
 **Trend:** ↗ Escalating
-**Tags:** #Iran #Hormuz #naval-blockade #MULTI-SOURCE
+**Tags:** #single-source
 
 ## 💼 BUSINESS ANALYST · 2 updates today
 
-### 4. FAO Food Price Index November 2026 🟢
+### 5. FAO Food Price Index falls further in November 🟢
 **Alert:** 🟢
-**Summary:** The FAO Food Price Index averaged 132.0 points in November 2026, down 1.7 points (1.3%) from the revised October level. Declines were driven by lower sugar and cereal price indices, while the dairy index rose. The index stood 5.4% higher than a year earlier but remained well below its 2022 peak. November 2026 is the latest available release.
-**Market signal:** Neutral to mildly bearish for food-importing economies as commodity pressures ease month-on-month.
+**Summary:** The FAO Food Price Index averaged 132.0 points in November 2026, down 1.7 points (1.3%) from the revised October level. Declines were driven by sugar (−9.7%) and cereals (−2.8%), while meat was broadly stable and dairy rose 1.4%. The index stood 5.4% above November 2025 but 17.6% below its March 2022 peak. Lower Brazilian real and higher early Indian sugar output supported the sugar drop; maize fell on US harvest supplies.
+**Market signal:** Neutral to mildly bearish for soft commodities, with sugar and cereals providing the main downward pressure.
 **Sources:**
-- [FAO — FAO Food Price Index declines further in November, driven by lower sugar and cereal price indices](https://www.fao.org/worldfoodsituation/foodpricesindex/en/) · 04 December 2026
+- [FAO — FAO Food Price Index declines further in November, driven by lower sugar and cereal price indices](https://www.fao.org/worldfoodsituation/foodpricesindex/en/) · 04 December 2026 (November 2026 data)
+- [Reuters — World food prices extend monthly fall in November](https://www.reuters.com/business/world-food-prices-extend-monthly-fall-november-2026-12-04/) · 04 December 2026
 **Trend:** ↘ De-escalating
-**Tags:** #food-prices #commodities #single-source
+**Tags:** #food-prices #commodities #MULTI-SOURCE
 
-### 5. US-China trade truce extension 🟢
-**Alert:** 🟢
-**Summary:** The United States and China agreed to extend their trade truce by six months, keeping tariff rates low and easing certain export restrictions, including on rare earths, until 10 July 2027. US equity markets opened higher on the news during a shortened Christmas Eve session.
-**Market signal:** Bullish for risk assets and supply-chain stability on reduced near-term tariff escalation risk.
+### 6. Trump to sign legislation restricting advanced chips to China 🟡
+**Alert:** 🟡
+**Summary:** President Trump said he will sign a bill curbing China’s access to advanced US computing chips while retaining presidential discretion on specific sales. The measure aims to limit dual-use technology transfers. China has already signalled strong opposition.
+**Market signal:** Bearish for certain semiconductor exporters exposed to the Chinese market, with potential for retaliatory measures.
 **Sources:**
-- [NPR — U.S. and China agree to extend their trade truce for 6 months](https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce) · 24 December 2026
-- [Handelsblatt — Dow, S&P 500, Nasdaq: US-Märkte öffnen zum Handelsbeginn im Plus](https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-maerkte-oeffnen-zum-handelsbeginn-im-plus/100280145.html) · 24 December 2026
-**Trend:** → Stable
-**Tags:** #equity-rally #supply-shock #MULTI-SOURCE
+- [NPR — Trump says he will sign a bill curbing China's access to advanced U.S. computing chips](https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips) · 25 December 2026
+**Trend:** ↗ Escalating
+**Tags:** #sanctions #single-source
 
 ## 🇪🇺 EU AFFAIRS ANALYST · 2 updates today
 
-### 6. Renewables share of EU electricity 🟢
+### 7. European Commission disburses nearly €10 billion to Ukraine 🟢
 **Alert:** 🟢
-**Summary:** Renewable energy sources supplied 50.7% of electricity generated in the EU in the third quarter of 2026, up 1.1 percentage points from the same period in 2025. Solar accounted for 44.2% of renewable generation, followed by wind at 29.9% and hydro at 10.2%. Latvia, Denmark and Austria recorded the highest renewable shares.
-**Legislative/policy stage:** Statistical release; supports monitoring of REPowerEU and Fit-for-55 targets.
+**Summary:** The Commission disbursed almost €10 billion to Ukraine under the Ukraine Assistance and Support Loan (UASL), comprising €8.37 billion for the final 2026 defence tranche and €1.45 billion for macro-financial assistance. With this payment the EU has released more than €44.7 billion of the €45 billion planned for 2026. The funds support Ukraine amid ongoing Russian aggression.
+**Legislative/policy stage:** Disbursement under existing loan instruments; no new legislative act required.
 **Sources:**
-- [Eurostat — Renewables supplied 51% of EU’s electricity in Q3 2026](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261223-3) · 23 December 2026
-**Trend:** ↗ Escalating
-**Tags:** #climate-policy #energy-policy #EU-institutions #single-source
-
-### 7. EU institutions holiday recess 🟢
-**Alert:** 🟢
-**Summary:** The European Parliament is in holiday recess from 23 December until 1 January, with offices closed and limited activity. Consilium press-release pages were unavailable this run. Eurostat published routine statistical releases on trade and energy but no major new policy decisions.
-**Legislative/policy stage:** Institutional calendar pause; no plenary or Council activity scheduled.
-**Sources:**
-- [European Parliament — The Week Ahead 21 - 27 December 2026](https://www.europarl.europa.eu/news/en/agenda) · 18 December 2026
+- [European Commission — Comissão desembolsa quase 10 mil milhões de EUR à Ucrânia ao abrigo do empréstimo de apoio à Ucrânia no valor de 90 mil milhões de EUR](https://ec.europa.eu/commission/presscorner/api/files/document/print/pt/ip_26_2898/IP_26_2898_PT.pdf) · 22 December 2026
 **Trend:** → Stable
-**Tags:** #EU-institutions #single-source
+**Tags:** #Ukraine-aid #EU-funds #EU-institutions #single-source
+
+### 8. Japan raises contribution for US troop hosting to record $10.25bn 🟡
+**Alert:** 🟡
+**Summary:** Japan committed to a 51% increase in its five-year spending on hosting US troops, reaching a record $10.25 billion. The move comes amid rising regional tensions and reflects Tokyo’s effort to strengthen the alliance.
+**Legislative/policy stage:** Bilateral host-nation support agreement; implementation ongoing.
+**Sources:**
+- [Al Jazeera — Japan boosts five-year spending on US troops to record $10.25bn](https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-1025bn) · 25 December 2026
+**Trend:** ↗ Escalating
+**Tags:** #EU-US-relations #single-source
 
 ## 🤖 TECHNOLOGY ANALYST · 2 updates today
 
-### 8. Pentagon cyber strategy 🟡
-**Alert:** 🟡
-**Summary:** The US Department of Defense released a new cyber strategy that expands cooperation with private companies for real-time information sharing, active defence and disruption of adversary activity. The strategy integrates cyber capabilities more deeply into conventional operations and emphasises AI advances.
-**Analyst note:** Broader private-sector integration could accelerate dual-use cyber tools and raise questions of liability and escalation thresholds over the next 12–24 months.
+### 9. Pope Leo warns of AI risks in Christmas message 🟢
+**Alert:** 🟢
+**Summary:** In his Urbi et Orbi Christmas blessing, Pope Leo XIV called on the world to “wake up” to the risks of artificial intelligence and to human suffering in Ukraine, Gaza and Sudan. He decried the “darkness” of wars and warned that economic interests must not subjugate human life. The message was delivered to an estimated 25,000 people in St Peter’s Square.
+**Analyst note:** The intervention elevates AI governance and ethical constraints into the highest level of global moral discourse, potentially influencing regulatory debates in Europe and beyond over the next 12–24 months.
 **Sources:**
-- [Bloomberg — 米国防総省、新サイバー戦略で民間企業の活用拡大へ－AI技術取り込み、中国抑止を重視](https://www.bloomberg.com/jp/news/articles/2026-12-25/TQKYIUKK3NY800) · 25 December 2026
-**Trend:** ↗ Escalating
-**Tags:** #cyber #AI #single-source
+- [Reuters — Pope Leo issues Christmas 'wake-up' call over AI and global wars](https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/) · 25 December 2026
+- [El País — León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán](https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html) · 25 December 2026
+**Trend:** → Stable
+**Tags:** #MULTI-SOURCE
 
-### 9. US chip export restrictions 🟡
+### 10. China vows countermeasures against US chip export bill 🟡
 **Alert:** 🟡
-**Summary:** President Trump said he will sign legislation restricting China’s access to advanced US computing chips while retaining presidential discretion on specific sales. China accused the United States of weaponising trade.
-**Analyst note:** Tightened controls are likely to further accelerate China’s domestic semiconductor efforts and reconfigure global supply chains within 12–24 months.
+**Summary:** Beijing’s commerce ministry and embassy condemned the planned US legislation restricting advanced computing chips, calling it “weaponising” trade and pledging resolute countermeasures. The bill would limit sales while allowing presidential discretion.
+**Analyst note:** Escalating export controls accelerate China’s indigenous chip efforts and may fragment global semiconductor supply chains over the medium term.
 **Sources:**
-- [NPR — Trump says he will sign a bill curbing China's access to advanced U.S. computing chips](https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips) · 25 December 2026
 - [Al Jazeera — China accuses US of ‘weaponising’ trade as Trump to sign chip export bill](https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill) · 25 December 2026
+- [Xinhua — 商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制](https://www.news.cn/world/20261225/a6c1ac97cfaa46f29d6e7b2dc32a837e/c.html) · 25 December 2026
 **Trend:** ↗ Escalating
-**Tags:** #semiconductors #EU-US-relations #MULTI-SOURCE
+**Tags:** #sanctions #MULTI-SOURCE
 
-## 📈 TRENDS ANALYST · 3 updates today
+## 📈 TRENDS ANALYST · 2 updates today
 
-### 10. US holiday travel storm 🟡
-**Alert:** 🟡
-**Summary:** A major winter storm disrupted holiday travel across the northeastern United States, causing hundreds of flight cancellations, delays, power outages and flooding. Over 500 flights were cancelled and thousands delayed at peak, with ground stops at major New York-area airports.
-**Horizon:** Short (days–weeks) — residual weather effects and recovery expected into the weekend; longer-term pattern consistent with El Niño-influenced extremes.
+### 11. King Charles cautions against AI eclipsing humanity 🟢
+**Alert:** 🟢
+**Summary:** In his annual Christmas message, recorded at Highgrove House, King Charles warned that the “white heat of technology” must never eclipse the light of humanity. He highlighted AI’s potential for both tremendous good and great harm, echoing broader elite concerns about the pace of technological change.
+**Horizon:** Medium-term (months–1 year): continued high-level public and institutional scrutiny of AI risks alongside capability advances.
 **Sources:**
-- [Bloomberg — Weather Latest: Christmas Eve Storm Disrupts US Holiday Travel Across Northeast](https://www.bloomberg.com/news/articles/2026-12-24/christmas-eve-storm-disrupts-us-holiday-travel-across-northeast) · 24 December 2026
-- [Le Monde — Aux Etats-Unis, neige, vent et pluies torrentielles perturbent les transports et les fêtes de fin d’année](https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html) · 25 December 2026
+- [Reuters — King Charles warns AI must not eclipse humanity in Christmas message](https://www.reuters.com/world/uk/britains-queen-camilla-miss-christmas-church-service-she-recovers-flu-2026-12-25/) · 25 December 2026
 **Trend:** → Stable
-**Tags:** #climate #MULTI-SOURCE
+**Tags:** #single-source
 
-### 11. Kinshasa floods 🔴
-**Alert:** 🔴
-**Summary:** Floods and landslides in Kinshasa, Democratic Republic of Congo, killed at least 115 people, damaged more than 5,600 households and raised cholera risks. Rapid urbanisation and poor drainage exacerbated the impact of heavy rains.
-**Horizon:** Short (days–weeks) — immediate humanitarian needs and disease surveillance; medium-term urban resilience challenges.
+### 12. World Bank approves $378 million for Bangladesh health and digital projects 🟢
+**Alert:** 🟢
+**Summary:** The World Bank Board approved $378 million for Bangladesh: $218 million for a One Health project to strengthen disease surveillance and emergency response, and $160 million for digital service transformation to expand broadband access to 47 million people and digital public services to 120 million.
+**Horizon:** Medium-term: improved resilience to health threats and digital inclusion support longer-term development outcomes.
 **Sources:**
-- [FAZ — Überschwemmungen in der DR Kongo: 115 Tote in Kinshasa](https://www.faz.net/aktuell/gesellschaft/ungluecke/ueberschwemmungen-in-der-dr-kongo-115-tote-in-kinshasa-accg-201804807.html) · 25 December 2026
-- [Al Jazeera — Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households](https://www.aljazeera.com/news/) · 25 December 2026
-**Trend:** ↗ Escalating
-**Tags:** #humanitarian #climate #MULTI-SOURCE
-
-### 12. Pope Leo Christmas message 🟡
-**Alert:** 🟡
-**Summary:** Pope Leo XIV, in his traditional Christmas Day Urbi et Orbi message, lamented the suffering of children in Ukraine, Gaza and Sudan and called for an awakening of the world’s conscience.
-**Horizon:** Short (days–weeks) — symbolic emphasis on ongoing conflicts during the holiday period; limited immediate policy impact.
-**Sources:**
-- [NPR — Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message](https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message) · 25 December 2026
-- [Al Jazeera — Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing](https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing) · 25 December 2026
+- [World Bank — World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity](https://www.worldbank.org/en/news/press-release/2026/12/23/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-conn) · 23 December 2026
 **Trend:** → Stable
-**Tags:** #humanitarian #MULTI-SOURCE
+**Tags:** #single-source
 
 ## ⚙️ AGENT METADATA
 
 | Field | Value |
 |-------|-------|
 | Agent version | MORNING BRIEF v1.8.1 |
-| Run timestamp | 2026-12-25T18:17:00+01:00 |
-| Rotation half | B |
+| Run timestamp | 2026-12-26T05:10:00+01:00 |
+| Rotation half | A |
 | Sources queried | 12 / 20 |
-| Tool calls used | 16 (search 7 · fetch 7) |
+| Tool calls used | 16 (search 9 · fetch 7) |
 | Stories surfaced | 28 (ledger candidates before editorial filter) |
 | Stories published | 12 |
-| Languages processed | EN, ZH, FR, DE, RU |
+| Languages processed | EN, ZH, ES, FR, DE, PT |
 | Output language | English (British) |
-| Date validated | ✅ Confirmed 25 December 2026 |
+| Date validated | ✅ Confirmed 26 December 2026 |
 | Expansion Queue | None |
 
 ---
