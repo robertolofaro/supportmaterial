@@ -1,20 +1,12 @@
 ---
 id: 398
-asset_id: 578
 title: '#decision #making : #preparing for a #data #centric #future'
 alias: decision-making-preparing-for-a-data-centric-future
-category: 18
 created: '2020-01-30 22:28:00'
 modified: '2020-01-30 22:28:28'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about altering decision-making approaches to prepare for a
-  data-centric society
 word_count_net: 3192
 ---
 

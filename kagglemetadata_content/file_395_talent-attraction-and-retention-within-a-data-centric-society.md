@@ -1,21 +1,12 @@
 ---
 id: 395
-asset_id: 575
 title: '#talent #attraction and #retention within a #data - #centric #society'
 alias: talent-attraction-and-retention-within-a-data-centric-society
-category: 18
 created: '2020-01-13 15:28:28'
 modified: '2020-01-13 15:30:00'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about talent attraction and retention, sharing previous experience
-  on the hiring side, applied first outside business (politics and army), then in
-  business (for customers and partners)
 word_count_net: 4014
 ---
 

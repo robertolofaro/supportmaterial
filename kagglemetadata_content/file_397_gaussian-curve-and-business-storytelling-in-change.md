@@ -1,19 +1,12 @@
 ---
 id: 397
-asset_id: 577
 title: 'Wordbook: Gaussian curve and #business #storytelling in #change'
 alias: gaussian-curve-and-business-storytelling-in-change
-category: 23
 created: '2020-01-18 08:26:26'
 modified: '2020-01-18 08:28:46'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 396
 id_next: 581
-key_excerpt: A dictionary item about business storytelling
 word_count_net: 1210
 ---
 

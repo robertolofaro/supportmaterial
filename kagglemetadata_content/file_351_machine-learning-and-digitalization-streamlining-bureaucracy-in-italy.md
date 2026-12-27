@@ -1,20 +1,12 @@
 ---
 id: 351
-asset_id: 527
 title: '#machine #learning and #digitalization - #streamlining #bureaucracy in #Italy'
 alias: machine-learning-and-digitalization-streamlining-bureaucracy-in-italy
-category: 11
 created: '2019-01-26 18:18:26'
 modified: '2019-01-26 18:40:45'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about machine learning integration within bureaucracies, specifically
-  in Italy, and corruption as well as streamlining processes
 word_count_net: 1012
 ---
 

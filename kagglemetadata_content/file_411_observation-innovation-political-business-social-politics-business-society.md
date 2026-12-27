@@ -1,19 +1,12 @@
 ---
 id: 411
-asset_id: 593
 title: Observation and innovation
 alias: observation-innovation-political-business-social-politics-business-society
-category: 2
 created: '2020-05-31 19:01:43'
 modified: '2021-04-18 16:30:00'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 0
-key_excerpt: A page presenting the section
 word_count_net: 435
 ---
 

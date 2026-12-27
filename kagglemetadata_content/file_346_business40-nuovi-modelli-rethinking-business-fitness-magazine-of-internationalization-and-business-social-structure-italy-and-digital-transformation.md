@@ -1,21 +1,13 @@
 ---
 id: 346
-asset_id: 522
 title: 'Of #internationalization and #business #social #structure : #Italy and #digital
   #transformation'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-of-internationalization-and-business-social-structure-italy-and-digital-transformation
-category: 18
 created: '2019-01-11 15:16:46'
 modified: '2019-04-03 19:15:53'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the issues of Italian companies with internationalization
-  and digital transformation linked to their structural weaknesses
 word_count_net: 2269
 ---
 

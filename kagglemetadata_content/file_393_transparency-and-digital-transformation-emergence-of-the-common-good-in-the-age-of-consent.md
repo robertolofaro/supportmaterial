@@ -1,22 +1,13 @@
 ---
 id: 393
-asset_id: 573
 title: '#transparency and #digital #transformation: #emergence of the #common #good
   in the #age of #consent'
 alias: transparency-and-digital-transformation-emergence-of-the-common-good-in-the-age-of-consent
-category: 18
 created: '2020-01-08 10:26:01'
 modified: '2020-01-08 10:28:46'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about a side-effect of digital transformation but seen from
-  the concept of emergence of common good as a collective transparency choice by giving
-  explicit consent to data sharing
 word_count_net: 6682
 ---
 

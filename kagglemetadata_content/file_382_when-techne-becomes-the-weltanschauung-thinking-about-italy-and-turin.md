@@ -1,22 +1,13 @@
 ---
 id: 382
-asset_id: 562
 title: 'when #techn&eacute; becomes the #Weltanschauung- thinking about #Italy and
   #Turin'
 alias: when-techne-becomes-the-weltanschauung-thinking-about-italy-and-turin
-category: 11
 created: '2019-12-01 22:04:39'
 modified: '2019-12-01 22:10:56'
 version: 5
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about integrating expertise in society, focusing on Italy
-  and Turin, with a short summary on the Italian context, and discussing the evolution
-  in Turin of the local main business, automotive
 word_count_net: 5270
 ---
 

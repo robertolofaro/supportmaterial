@@ -1,22 +1,13 @@
 ---
 id: 365
-asset_id: 542
 title: '#democratic #data #centric #business at the #Edge + #circular #economy = #revitalizing
   #local #communities'
 alias: democratic-data-centric-business-at-the-edge-circular-economy-revitalizing-local-communities
-category: 18
 created: '2019-07-03 14:03:31'
 modified: '2019-07-03 14:03:31'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the cultural change that could result in blending a
-  more democratic access to technology, economic accessibility at the local level,
-  and creating communities built around shared data access and ownership
 word_count_net: 1604
 ---
 

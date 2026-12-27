@@ -1,22 +1,13 @@
 ---
 id: 364
-asset_id: 541
 title: 'A tale of few mergers and foreign direct investment attraction #Turin #FCA
   #Renault #Nissan #FDI'
 alias: a-tale-of-few-mergers-and-foreign-direct-investment-attraction-turin-fca-renault-nissan-fdi
-category: 11
 created: '2019-06-17 21:41:43'
 modified: '2019-06-17 21:41:43'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about cultural differences, mergers, and foreign direct investment-
-  again about FCA Renault, but also a two-days event with ASEAN countries organized
-  by the local Chamber of Commerce
 word_count_net: 1387
 ---
 

@@ -1,19 +1,12 @@
 ---
 id: 370
-asset_id: 550
 title: 'Wordbook: Argument vs negotiation'
 alias: argument-vs-negotiation
-category: 23
 created: '2019-08-23 13:15:02'
 modified: '2019-12-07 17:14:42'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 0
 id_next: 371
-key_excerpt: A dictionary item about the difference between argument and negotiation
 word_count_net: 182
 ---
 

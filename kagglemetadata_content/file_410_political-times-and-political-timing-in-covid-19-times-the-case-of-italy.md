@@ -1,22 +1,12 @@
 ---
 id: 410
-asset_id: 592
 title: 'Political #times and #political #timing in #COVID-19 times - the case of #Italy'
 alias: political-times-and-political-timing-in-covid-19-times-the-case-of-italy
-category: 11
 created: '2020-05-28 19:01:43'
 modified: '2020-05-28 19:02:45'
 version: 3
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article connecting previously shared posts on social media about the
-  change (and misalignment) between traditional politics decision-making and timing
-  and COVID demands, and discussing various proposals and organizations kick-started
-  in Italy since the beginning of the crisis
 word_count_net: 8231
 ---
 

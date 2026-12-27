@@ -1,21 +1,13 @@
 ---
 id: 391
-asset_id: 571
 title: 'Assessing systemically: the data side of #European #Union #integration within
   #digital #transformation'
 alias: assessing-systemically-the-data-side-of-european-union-integration-within-digital-transformation
-category: 18
 created: '2019-12-30 13:34:44'
 modified: '2019-12-30 22:56:51'
 version: 7
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 375
 id_next: 0
-key_excerpt: An article following up on a two-part article about assessing systemically
-  business and politics, this time focusing on data and Europe
 word_count_net: 2989
 ---
 

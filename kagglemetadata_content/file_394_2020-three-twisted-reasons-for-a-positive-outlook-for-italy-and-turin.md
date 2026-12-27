@@ -1,20 +1,12 @@
 ---
 id: 394
-asset_id: 574
 title: '#2020: three #twisted #reasons for a #positive #outlook for #Italy and #Turin'
 alias: 2020-three-twisted-reasons-for-a-positive-outlook-for-italy-and-turin
-category: 11
 created: '2020-01-10 14:15:41'
 modified: '2020-01-10 16:51:12'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about three reasons to be positive about Turin and Italy in
-  2020 (written before the COVID storm hit), leveraging on weaknesses
 word_count_net: 1883
 ---
 

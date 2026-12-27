@@ -1,21 +1,13 @@
 ---
 id: 381
-asset_id: 561
 title: 'just few doubts on #national and #local challenges in #Italy and #Turin -
   how well we are coping with them - #industry #development #SDG #smartcity'
 alias: just-few-doubts-on-national-and-local-challenges-in-italy-and-turin-how-well-we-are-coping-with-them-industry-development-sdg-smartcity
-category: 11
 created: '2019-11-26 22:49:03'
 modified: '2019-11-27 06:11:21'
 version: 3
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about innovation and sustainability, looking at Italy and
-  Turin, referencing UN SDGs and other standards
 word_count_net: 5841
 ---
 

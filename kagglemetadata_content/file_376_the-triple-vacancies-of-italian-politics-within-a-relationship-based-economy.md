@@ -1,22 +1,12 @@
 ---
 id: 376
-asset_id: 556
 title: 'The triple vacancies of #Italian #politics within a #relationship-based #economy'
 alias: the-triple-vacancies-of-italian-politics-within-a-relationship-based-economy
-category: 11
 created: '2019-10-15 07:34:27'
 modified: '2019-10-15 07:39:54'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about some structural weaknesses embedded in Italian politics
-  and strictly related to the tribal structure of Italian economy, using examples
-  from cross-ownership in Italian banking, and the bureaucratization of politics in
-  Italy since the 1990s demise of ideological parties
 word_count_net: 2558
 ---
 

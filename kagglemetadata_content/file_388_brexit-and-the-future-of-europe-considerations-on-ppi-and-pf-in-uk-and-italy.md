@@ -1,20 +1,13 @@
 ---
 id: 388
-asset_id: 568
 title: '#Brexit and the #future of #Europe - considerations on #PPI and #PF in #UK
   and #Italy'
 alias: brexit-and-the-future-of-europe-considerations-on-ppi-and-pf-in-uk-and-italy
-category: 11
 created: '2019-12-15 22:58:46'
 modified: '2019-12-15 22:59:13'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about post-Brexit UK and the future of the European Union
 word_count_net: 7085
 ---
 

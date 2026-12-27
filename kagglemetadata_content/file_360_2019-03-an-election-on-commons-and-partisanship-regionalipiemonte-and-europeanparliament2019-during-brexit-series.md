@@ -1,22 +1,13 @@
 ---
 id: 360
-asset_id: 537
 title: '2019-03 An election on #commons and #partisanship ( #RegionaliPiemonte and
   #EuropeanParliament2019 during #Brexit series )'
 alias: 2019-03-an-election-on-commons-and-partisanship-regionalipiemonte-and-europeanparliament2019-during-brexit-series
-category: 11
 created: '2019-05-07 12:53:34'
 modified: '2019-05-07 12:53:34'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2019;'
 id_previous: 359
 id_next: 361
-key_excerpt: An article about the regional elections in Piedmont and European Parliament
-  elections number crunching
 word_count_net: 1992
 ---
 

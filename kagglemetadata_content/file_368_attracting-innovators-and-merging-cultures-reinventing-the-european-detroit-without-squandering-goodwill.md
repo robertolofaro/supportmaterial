@@ -1,21 +1,13 @@
 ---
 id: 368
-asset_id: 545
 title: '#attracting #innovators and #merging #cultures - reinventing the European
   Detroit without squandering goodwill'
 alias: attracting-innovators-and-merging-cultures-reinventing-the-european-detroit-without-squandering-goodwill
-category: 11
 created: '2019-08-06 20:51:18'
 modified: '2019-08-06 20:51:18'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about creating the basic building bricks for a smart city
-  and innovation lab in what used to be called the Detroit of Europe, i.e. Turin
 word_count_net: 1995
 ---
 

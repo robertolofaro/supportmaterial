@@ -1,20 +1,12 @@
 ---
 id: 401
-asset_id: 582
 title: 'Preparing phase 2 #systemically #COVID19 #Italy #EU'
 alias: preparing-phase-2-systemically-covid19-italy-eu
-category: 11
 created: '2020-04-14 13:33:55'
 modified: '2020-04-14 13:50:18'
 version: 5
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about re-assessing systemically the impacts of COVID on Italy,
-  but considering its real position in 2015-2018
 word_count_net: 1647
 ---
 

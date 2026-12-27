@@ -1,22 +1,13 @@
 ---
 id: 357
-asset_id: 534
 title: '201901- Is the #ecosystem #ready for the #elections ? ( #RegionaliPiemonte
   and #EuropeanParliament2019 during #Brexit series )'
 alias: 201901-is-the-ecosystem-ready-for-the-elections-regionalipiemonte-and-europeanparliament2019-during-brexit-series
-category: 11
 created: '2019-04-02 22:04:19'
 modified: '2019-04-02 22:04:32'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2019;'
 id_previous: 0
 id_next: 359
-key_excerpt: An article about the regional elections in Piedmont and European Parliament
-  elections number crunching
 word_count_net: 1241
 ---
 

@@ -1,23 +1,14 @@
 ---
 id: 361
-asset_id: 538
 title: '2019-04 #Italy, A country between Milgram, Zimbardo, Hawthorne, and... a Gaussian
   distribution ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series
   )'
 alias: 2019-04-italy,-a-country-between-milgram,-zimbardo,-hawthorne,-and-a-gaussian-distribution-regionalipiemonte-and-europeanparliament2019-during-brexit-series
-category: 11
 created: '2019-05-19 10:13:01'
 modified: '2019-05-19 10:22:48'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2019;'
 id_previous: 360
 id_next: 362
-key_excerpt: An article about the regional elections in Piedmont and European Parliament
-  elections number crunching
 word_count_net: 3819
 ---
 

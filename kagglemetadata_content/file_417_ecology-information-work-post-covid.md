@@ -1,20 +1,12 @@
 ---
 id: 417
-asset_id: 604
 title: '#Ecology of #information and #work post-COVID'
 alias: ecology-information-work-post-covid
-category: 18
 created: '2020-06-20 22:48:36'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about information and work post-COVID, specifically looking
-  at trust within data-centric societies
 word_count_net: 2576
 ---
 

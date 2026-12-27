@@ -1,19 +1,12 @@
 ---
 id: 396
-asset_id: 576
 title: 'Wordbook: Asymptote vs. Osintot - the impact of ignorance on planning'
 alias: asymptote-vs-osintot-the-impact-of-ignorance-on-planning
-category: 23
 created: '2020-01-16 07:55:08'
 modified: '2020-01-16 07:55:55'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 390
 id_next: 397
-key_excerpt: A dictionary item about planning under uncertainty
 word_count_net: 2232
 ---
 

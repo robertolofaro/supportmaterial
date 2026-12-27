@@ -1,22 +1,13 @@
 ---
 id: 377
-asset_id: 557
 title: Social cultural change experiments in Italy - from smoking to minipay, cashback
   and beyond
 alias: social-cultural-change-experiments-in-italy-from-smoking-to-minipay,-cashback-and-beyond
-category: 18
 created: '2019-10-20 22:11:43'
 modified: '2019-10-21 06:52:34'
 version: 3
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about social engineering experiments in Italy, starting to
-  trying to reduce cash use (to undermine corruption and money laundering from organized
-  crime), and other similar attempt and their cultural context
 word_count_net: 6155
 ---
 

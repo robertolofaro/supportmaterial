@@ -1,22 +1,13 @@
 ---
 id: 379
-asset_id: 559
 title: 'An #industrial #policy ? Can be sustainable by the #local #business #culture
   ? #innovation #industry40 #Italy'
 alias: an-industrial-policy-can-be-sustainable-by-the-local-business-culture-innovation-industry40-italy
-category: 11
 created: '2019-11-10 23:30:18'
 modified: '2019-11-11 07:04:13'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about industrial policy sustainability in Italy, considering
-  the local culture and business structure, with a data-based discussion about history
-  of the Italian economy evolution
 word_count_net: 2799
 ---
 

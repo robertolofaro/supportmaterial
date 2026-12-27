@@ -1,20 +1,12 @@
 ---
 id: 349
-asset_id: 525
 title: Connecting the dots series
 alias: connecting-the-dots-series
-category: 2
 created: '2019-01-20 22:20:47'
 modified: '2026-05-30 11:20:00'
 version: 7
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 354
-key_excerpt: A page presenting the book series Connecting The Dots, with links to
-  the first five volumes released
 word_count_net: 188
 ---
 

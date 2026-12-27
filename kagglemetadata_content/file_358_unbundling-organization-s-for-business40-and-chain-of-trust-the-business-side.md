@@ -1,21 +1,13 @@
 ---
 id: 358
-asset_id: 535
 title: '#unbundling #organization s for #business40 and #chain of #trust - the business
   side'
 alias: unbundling-organization-s-for-business40-and-chain-of-trust-the-business-side
-category: 18
 created: '2019-04-09 09:16:42'
 modified: '2019-04-09 09:16:42'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about corporate culture impacts of business process and technological
-  changes, and the concept of "embedded culture"
 word_count_net: 2066
 ---
 

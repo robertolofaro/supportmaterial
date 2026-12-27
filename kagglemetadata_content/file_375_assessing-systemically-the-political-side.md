@@ -1,25 +1,13 @@
 ---
 id: 375
-asset_id: 555
 title: 'Assessing systemically: the political side #digital #transformation #Italy
   #Piedmont #Turin #swarm #politics'
 alias: assessing-systemically-the-political-side
-category: 11
 created: '2019-09-30 22:47:15'
 modified: '2019-09-30 22:48:42'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 374
 id_next: 391
-key_excerpt: 'A two-parts article about assessing systemically, completing with the
-  political side; in this part: again the overall concept but from the political side,
-  starting with techné and the relationship between technology and politics, to move
-  on quoting Secretary Rumsfeld and from Plato to Klaatu, and the evolution of politics
-  and jurisdiction, with cases discussions about Italy and Turin, as well as the evolution
-  of governance'
 word_count_net: 5643
 ---
 

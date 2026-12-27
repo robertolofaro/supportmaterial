@@ -1,21 +1,12 @@
 ---
 id: 343
-asset_id: 515
 title: 'After the #TAV point and counterpoint - the Status of #Turin'
 alias: after-the-tav-point-and-counterpoint-the-status-of-turin
-category: 11
 created: '2018-12-09 21:34:06'
 modified: '2018-12-10 12:35:27'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article that, following the previous ones about the business side
-  of transformation of Turin, a former automotive company town, focuses on the political
-  side of transformation
 word_count_net: 2367
 ---
 

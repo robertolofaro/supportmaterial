@@ -1,22 +1,13 @@
 ---
 id: 403
-asset_id: 584
 title: 'It is safe? Loooking forward post-COVID19 #Italy #automotive #banking #retail
   #urbanization #industrial #policy #COVID19'
 alias: it-is-safe-looking-forward-post-covid19-italy-automotive-banking-retail-urbanization-industrial-policy
-category: 18
 created: '2020-05-05 16:54:53'
 modified: '2020-05-05 17:45:34'
 version: 3
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the ongoing regulatory and social impacts of COVID on
-  Italy, and how going to work remotely will affect organizational structure, local
-  businesses, etc
 word_count_net: 6702
 ---
 

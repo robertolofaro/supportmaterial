@@ -1,21 +1,12 @@
 ---
 id: 354
-asset_id: 531
 title: Connecting the dots series - the video outline
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-connecting-the-dots-series-the-video-outline
-category: 18
 created: '2019-02-14 21:50:33'
 modified: '2019-04-03 19:12:37'
 version: 5
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 349
 id_next: 0
-key_excerpt: A page presenting the video channel associated with the Connecting the
-  Dots mini-book and article series, and how other visual presentations linked to
-  articles will be eventually released
 word_count_net: 1975
 ---
 

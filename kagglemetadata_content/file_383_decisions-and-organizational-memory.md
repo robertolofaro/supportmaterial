@@ -1,20 +1,12 @@
 ---
 id: 383
-asset_id: 563
 title: 'Wordbook: Decisions and organizational memory'
 alias: decisions-and-organizational-memory
-category: 23
 created: '2019-12-08 15:05:16'
 modified: '2019-12-09 13:10:46'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 380
 id_next: 390
-key_excerpt: A dictionary item about the relationship between decision-making and
-  organizational memory
 word_count_net: 567
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 392
-asset_id: 572
 title: Data democracy
 alias: data-democracy
-category: 2
 created: '2019-12-30 13:45:26'
 modified: '2021-04-29 19:00:00'
 version: 5
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 0
-key_excerpt: A page presenting the concept of data democracy and the new section of
-  articles focused on this concept
 word_count_net: 923
 ---
 

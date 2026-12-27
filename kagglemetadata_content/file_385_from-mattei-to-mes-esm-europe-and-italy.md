@@ -1,22 +1,12 @@
 ---
 id: 385
-asset_id: 565
 title: 'From #Mattei to #MES / #ESM - #Europe and #Italy'
 alias: from-mattei-to-mes-esm-europe-and-italy
-category: 11
 created: '2019-12-09 13:21:48'
 modified: '2019-12-09 19:37:26'
 version: 3
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article expanding on a post published on social media about cognitive
-  dissonance in Italian political and business leadership, with a data-based discussion
-  on business development since the end of WWII, European Union development (notably
-  since the Treaty of Lisbon), and number crunching on the Italian national debt
 word_count_net: 2832
 ---
 

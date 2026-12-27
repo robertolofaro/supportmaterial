@@ -1,19 +1,12 @@
 ---
 id: 345
-asset_id: 521
 title: BookBlog20190105 when book drafting extends into cross-media
 alias: 20190105-when-book-drafting-extends-into-cross-media
-category: 15
 created: '2019-01-05 15:29:04'
 modified: '2019-12-07 16:59:39'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 302
 id_next: 352
-key_excerpt: A book writing article about new publishing and communication channels
 word_count_net: 498
 ---
 

@@ -1,23 +1,13 @@
 ---
 id: 367
-asset_id: 544
 title: 'the #hype #alert on #4thindustrialrevolution  and #reinventing the #business
   of #government : quis custodiet ipsos custodes'
 alias: the-hype-alert-on-4thindustrialrevolution-and-reinventing-the-business-of-government-quis-custodiet-ipsos-custodes
-category: 18
 created: '2019-07-21 16:57:28'
 modified: '2019-07-21 17:45:27'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: 'An article about data, data privacy, and the oversight of the so-called
-  4th industrial revolution involving AI and its ability to connect the dots and process
-  data faster than any human, and the role of experts, as well as the oversight of
-  overseers '
 word_count_net: 3389
 ---
 

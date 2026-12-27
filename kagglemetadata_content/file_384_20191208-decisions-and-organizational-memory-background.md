@@ -1,20 +1,12 @@
 ---
 id: 384
-asset_id: 564
 title: 'BookBlog20191208 Decisions and organizational memory - background '
 alias: 20191208-decisions-and-organizational-memory-background
-category: 15
 created: '2019-12-08 15:13:38'
 modified: '2019-12-08 15:13:57'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 352
 id_next: 432
-key_excerpt: A book writing article about the background of a dictionary item with
-  the same title (see the Wordbook item)
 word_count_net: 1456
 ---
 

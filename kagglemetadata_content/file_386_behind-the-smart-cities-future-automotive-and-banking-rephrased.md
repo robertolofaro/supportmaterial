@@ -1,21 +1,12 @@
 ---
 id: 386
-asset_id: 566
 title: 'Behind the #smart #cities #future - #automotive and #banking rephrased'
 alias: behind-the-smart-cities-future-automotive-and-banking-rephrased
-category: 18
 created: '2019-12-12 10:31:24'
 modified: '2019-12-12 10:31:47'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article starting a new section about rethinking business, to share
-  lessons learned and business practices, usually using a specific product as a case
-  study
 word_count_net: 4723
 ---
 

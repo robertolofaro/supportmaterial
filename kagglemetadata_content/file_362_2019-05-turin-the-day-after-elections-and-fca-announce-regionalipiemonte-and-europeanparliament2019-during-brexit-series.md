@@ -1,22 +1,13 @@
 ---
 id: 362
-asset_id: 539
 title: '2019-05 #Turin - the day after #elections and #FCA announce ( #RegionaliPiemonte
   and #EuropeanParliament2019 during #Brexit series )'
 alias: 2019-05-turin-the-day-after-elections-and-fca-announce-regionalipiemonte-and-europeanparliament2019-during-brexit-series
-category: 11
 created: '2019-05-27 13:35:03'
 modified: '2019-05-27 13:35:03'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2019;'
 id_previous: 361
 id_next: 0
-key_excerpt: An article about the regional elections in Piedmont and European Parliament
-  elections number crunching
 word_count_net: 1610
 ---
 

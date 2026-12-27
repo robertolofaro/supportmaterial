@@ -1,20 +1,12 @@
 ---
 id: 369
-asset_id: 548
 title: Il paese dei leader / The leaders' country takes a page from Vichy
 alias: il-paese-dei-leader-the-leaders-country-takes-a-page-from-vichy
-category: 11
 created: '2019-08-22 00:49:47'
 modified: '2019-12-01 15:54:15'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article published as a follow up of a previous article (in Italian)
-  discussing the Italian obsession for the solitary leader
 word_count_net: 7721
 ---
 

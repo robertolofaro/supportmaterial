@@ -1,20 +1,13 @@
 ---
 id: 389
-asset_id: 569
 title: '#crowdsourcing , #commons , and... #compliance - a couple of #GDPR cases in
   Italy'
 alias: crowdsourcing,-commons,-and-compliance-a-couple-of-gdpr-cases-in-italy
-category: 11
 created: '2019-12-19 23:33:28'
 modified: '2019-12-19 23:34:07'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about compliance within business-to-consumer transactions
 word_count_net: 2624
 ---
 

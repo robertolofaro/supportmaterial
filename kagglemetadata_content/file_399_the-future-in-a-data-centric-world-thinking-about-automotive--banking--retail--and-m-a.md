@@ -1,22 +1,13 @@
 ---
 id: 399
-asset_id: 579
 title: 'The #future in a #data-#centric #world? Thinking about #automotive, #banking,
   #retail, and... #M&A'
 alias: the-future-in-a-data-centric-world-thinking-about-automotive,-banking,-retail,-and-m-a
-category: 18
 created: '2020-02-12 20:27:19'
 modified: '2020-02-12 20:28:05'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: 'An article continuing on the previous ones on impacts of a data-centric
-  future on decision-making patterns, in this case focusing on few specific industries/domains:
-  automotive, banking, retail M&A '
 word_count_net: 3115
 ---
 

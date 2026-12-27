@@ -1,21 +1,13 @@
 ---
 id: 355
-asset_id: 532
 title: '#RegionaliPiemonte and #EuropeanParliament2019 during #Brexit - announcing
   a new series'
 alias: regionalipiemonte-and-europeanparliament2019-during-brexit-announcing-a-new-series
-category: 11
 created: '2019-03-31 19:45:32'
 modified: '2019-03-31 21:50:27'
 version: 10
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the regional elections in Piedmont and European Parliament
-  elections number crunching
 word_count_net: 785
 ---
 

@@ -1,19 +1,12 @@
 ---
 id: 356
-asset_id: 533
 title: 'The #human #resources and #social #political side of #business40'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-the-human-resources-and-social-political-side-of-business40
-category: 18
 created: '2019-04-01 20:13:51'
 modified: '2019-04-03 19:11:37'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about integrating the cultural impacts of business 4.0 technologies
 word_count_net: 1527
 ---
 

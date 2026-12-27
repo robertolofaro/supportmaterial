@@ -1,19 +1,12 @@
 ---
 id: 390
-asset_id: 570
 title: 'Wordbook: Digital Transformation and Innovation- the social impacts'
 alias: digital-transformation-and-innovation-the-social-impacts
-category: 23
 created: '2019-12-28 21:27:11'
 modified: '2019-12-28 21:40:20'
 version: 5
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 383
 id_next: 396
-key_excerpt: A dictionary item about digital transformation and innovation
 word_count_net: 832
 ---
 

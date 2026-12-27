@@ -1,21 +1,12 @@
 ---
 id: 372
-asset_id: 552
 title: 'Wheeling into the future - #Turin and the future of #FCA and #CNH - #Iveco'
 alias: wheeling-into-the-future-turin-and-the-future-of-fca-and-cnh-iveco
-category: 18
 created: '2019-09-04 16:36:35'
 modified: '2019-09-04 16:49:43'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article using Turin and some companies as an excuse to discuss the
-  future of automotive and mobility, rethinking organizational structure, and restructuring
-  the industry
 word_count_net: 5335
 ---
 

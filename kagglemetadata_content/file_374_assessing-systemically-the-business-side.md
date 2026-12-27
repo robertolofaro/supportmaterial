@@ -1,22 +1,13 @@
 ---
 id: 374
-asset_id: 554
 title: 'Assessing systemically: the business side #digital #transformation #automotive
   #mobility #Italy #Turin #FCA'
 alias: assessing-systemically-the-business-side
-category: 18
 created: '2019-09-23 06:15:43'
 modified: '2019-09-23 07:21:26'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 375
-key_excerpt: 'A two-parts article about assessing systemically, starting with the
-  business side; in this part: the overall concept, and then seeing the Italian and
-  Turin side, including of course automotive and FCA future'
 word_count_net: 4672
 ---
 

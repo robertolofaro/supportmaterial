@@ -1,22 +1,12 @@
 ---
 id: 348
-asset_id: 524
 title: 'Preparing for #digital #transformation ? Still work in progress'
 alias: preparing-for-digital-transformation-still-work-in-progress
-category: 11
 created: '2019-01-18 22:44:01'
 modified: '2019-01-18 22:44:01'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about digital transformation and about how the talk of the
-  day is Brexit and the uncharted territory that it represents, and Italian considerations
-  on the potential side-effects, discussing also local measures adopted, ongoing,
-  proposed actions, and, of course, reports reports reports
 word_count_net: 2389
 ---
 

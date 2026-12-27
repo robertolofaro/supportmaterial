@@ -1,22 +1,12 @@
 ---
 id: 378
-asset_id: 558
 title: 'Being there - #rethinking #work and #urban #living - the case of #Italy'
 alias: being-there-rethinking-work-and-urban-living-the-case-of-italy
-category: 18
 created: '2019-11-07 20:58:22'
 modified: '2019-11-07 20:58:22'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about scenarios of using existing neglected areas in Italy,
-  as urban development concept within a digital transformation context in a country
-  with many remote villages with declining population, using personal past business
-  experience and Italy's demographic trends as discussion material
 word_count_net: 4793
 ---
 

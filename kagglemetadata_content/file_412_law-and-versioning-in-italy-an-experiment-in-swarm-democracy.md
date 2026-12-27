@@ -1,19 +1,12 @@
 ---
 id: 412
-asset_id: 599
 title: 'Law&amp;Versioning in #Italy - an experiment in #swarm #democracy'
 alias: law-and-versioning-in-italy-an-experiment-in-swarm-democracy
-category: 24
 created: '2020-06-03 17:40:00'
 modified: '2023-12-05 11:00:00'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Data Democracy;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about an experiment on using Github for collaborative law-making
 word_count_net: 531
 ---
 

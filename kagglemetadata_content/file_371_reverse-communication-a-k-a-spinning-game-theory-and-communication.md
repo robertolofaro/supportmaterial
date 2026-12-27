@@ -1,19 +1,12 @@
 ---
 id: 371
-asset_id: 551
 title: 'Wordbook: Reverse communication a.k.a. Spinning - game theory and communication'
 alias: reverse-communication-a-k-a-spinning-game-theory-and-communication
-category: 23
 created: '2019-08-23 13:17:12'
 modified: '2019-12-07 17:14:51'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 370
 id_next: 380
-key_excerpt: A dictionary item about communication and spinning
 word_count_net: 814
 ---
 

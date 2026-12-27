@@ -1,22 +1,12 @@
 ---
 id: 400
-asset_id: 580
 title: 'Three centuries in a month and moving forward: #Italy, #EU, and #COVID19'
 alias: three-centuries-in-a-month-and-moving-forward-italy,-eu,-and-covid19
-category: 11
 created: '2020-04-08 18:50:58'
 modified: '2020-04-09 07:00:35'
 version: 14
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about transition in Italy, during COVID lockdown times, inspired
-  by the three movies from Kieslowski, plus a fourth color specific for Italy, with
-  each one of the four colors representing a different approach to innovation and
-  social evolution
 word_count_net: 11500
 ---
 

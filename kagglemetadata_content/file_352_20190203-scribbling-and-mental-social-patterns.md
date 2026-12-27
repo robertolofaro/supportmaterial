@@ -1,19 +1,12 @@
 ---
 id: 352
-asset_id: 528
 title: BookBlog20190203 Scribbling and mental/social patterns
 alias: 20190203-scribbling-and-mental-social-patterns
-category: 15
 created: '2019-02-03 15:51:38'
 modified: '2019-12-07 16:59:32'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 345
 id_next: 384
-key_excerpt: A book writing article about integrating mental and social patterns
 word_count_net: 1397
 ---
 

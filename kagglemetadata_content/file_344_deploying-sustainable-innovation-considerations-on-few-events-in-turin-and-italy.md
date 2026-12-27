@@ -1,24 +1,13 @@
 ---
 id: 344
-asset_id: 516
 title: '#deploying #sustainable #innovation - considerations on few events in #Turin
   and #Italy'
 alias: deploying-sustainable-innovation-considerations-on-few-events-in-turin-and-italy
-category: 11
 created: '2018-12-12 22:19:50'
 modified: '2018-12-12 22:50:07'
 version: 3
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article that, starting from the feed-back on a seminar held by the
-  Turin Chamber of Commerce about working with USA, and a presentation of the UCLA
-  GP,  discussing how few local companies actually get involved, as most small companies
-  are focused on a quick shortcut to new business, not building up capabilities or
-  investing to develop attractiveness
 word_count_net: 2970
 ---
 

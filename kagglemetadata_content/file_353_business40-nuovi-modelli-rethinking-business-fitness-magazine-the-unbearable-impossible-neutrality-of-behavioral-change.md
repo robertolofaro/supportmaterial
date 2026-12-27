@@ -1,20 +1,12 @@
 ---
 id: 353
-asset_id: 529
 title: 'The unbearable impossible #neutrality of (#behavioral) #change'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-the-unbearable-impossible-neutrality-of-behavioral-change
-category: 18
 created: '2019-02-04 22:37:34'
 modified: '2019-04-03 19:14:41'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about a specific issue within behavioral change- timing, organizational
-  complexity, and resistance to change
 word_count_net: 1493
 ---
 

@@ -1,21 +1,12 @@
 ---
 id: 373
-asset_id: 553
 title: 'A new government and a live laboratory #Turin and #Rome'
 alias: a-new-government-and-a-live-laboratory-turin-and-rome
-category: 11
 created: '2019-09-04 21:37:45'
 modified: '2019-09-05 05:50:47'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the announce of a new Italian Government and the melodrama
-  surrounding the transfer from Conte I to Conte II with different coalition members,
-  and the usual jousting for seats at the table
 word_count_net: 1096
 ---
 

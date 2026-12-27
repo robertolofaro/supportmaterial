@@ -1,21 +1,13 @@
 ---
 id: 416
-asset_id: 603
 title: 'The post-COVID economy: #unbundling #scenarios for #automotive, #banking,
   #cities'
 alias: post-covid-economy-unbundling-scenarios-automotive-banking-cities
-category: 11
 created: '2020-06-14 21:24:22'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about post-COVID economy, and what this says about crisis
-  management and innovation, with scenarios of impacts in few industries
 word_count_net: 7964
 ---
 

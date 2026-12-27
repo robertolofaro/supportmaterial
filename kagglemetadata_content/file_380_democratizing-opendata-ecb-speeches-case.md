@@ -1,20 +1,12 @@
 ---
 id: 380
-asset_id: 560
 title: 'Wordbook: Democratizing #opendata - ECB speeches case'
 alias: democratizing-opendata-ecb-speeches-case
-category: 23
 created: '2019-11-19 21:45:24'
 modified: '2019-12-07 17:15:00'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 371
 id_next: 383
-key_excerpt: A dictionary item about the use of open data, using a case published
-  since 2019
 word_count_net: 1857
 ---
 

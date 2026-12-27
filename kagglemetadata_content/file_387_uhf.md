@@ -1,19 +1,12 @@
 ---
 id: 387
-asset_id: 567
 title: uhf
 alias: uhf
-category: 2
 created: '2019-12-13 15:12:01'
 modified: '2026-09-05 20:00:00'
 version: 5
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 0
-key_excerpt: A page presenting the United Hamster Front history an concept
 word_count_net: 786
 ---
 

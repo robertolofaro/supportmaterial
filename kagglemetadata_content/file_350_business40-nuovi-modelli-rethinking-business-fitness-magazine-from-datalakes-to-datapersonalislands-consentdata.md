@@ -1,22 +1,12 @@
 ---
 id: 350
-asset_id: 526
 title: 'From #datalakes to #datapersonalislands - #consentdata'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-from-datalakes-to-datapersonalislands-consentdata
-category: 18
 created: '2019-01-25 16:57:38'
 modified: '2019-04-03 19:15:18'
 version: 3
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the consequences of a fully data-centric future on data
-  dissemination and data privacy, comparing also with material from training courses,
-  conferences, and webinars attended during the week, and a different perspective
-  on consent about data access
 word_count_net: 1917
 ---
 

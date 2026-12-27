@@ -1,22 +1,13 @@
 ---
 id: 366
-asset_id: 543
 title: '#Italy: #war of #attrition on #organized #crime and the #gentrification of
   the latter'
 alias: italy-war-of-attrition-on-organized-crime-and-the-gentrification-of-the-latter
-category: 11
 created: '2019-07-19 13:24:25'
 modified: '2019-07-19 19:22:48'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about organized crime in Italy and its cultural impact, as
-  well as the transition toward a de facto gentrification of organized crime due to
-  its shift toward economic interests converging with those of regular businesses
 word_count_net: 1807
 ---
 

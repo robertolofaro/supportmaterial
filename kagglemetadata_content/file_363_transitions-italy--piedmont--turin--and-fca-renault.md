@@ -1,20 +1,12 @@
 ---
 id: 363
-asset_id: 540
 title: 'Transitions: #Italy, #Piedmont, #Turin, and... #FCA #Renault'
 alias: transitions-italy,-piedmont,-turin,-and-fca-renault
-category: 11
 created: '2019-06-02 19:19:53'
 modified: '2019-06-02 19:29:25'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the aftermath of the European Parliament elections and
-  an announce form FCA that was trying to do a potential merger of equals with Renault
 word_count_net: 1918
 ---
 
