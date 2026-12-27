@@ -17,20 +17,13 @@ Each Markdown file has the following structure, as of 2026-12-26:
 | row | content | example |
 | --- | --- | --- |
 | id | unique identifier of each article | 691 |
-| asset_id | website asset identifief of each article (some assets are not articles) | 880 |
 | title | title | 'The future of Europe: rebuilding Europe' |
 | alias | unique slug of each article | future-europe-rebuilding-europe |
-| category | category classification | 18 |
 | created | creation date, YYYY-MM-DD HH:MM:SS | '2026-12-05 14:50:00' |
 | modified | modification date (if available), YYYY-MM-DD HH:MM:SS | null |
 | version | version of the article | 1 |
-| metadesc | descriptive metadata for the static HTML version (if available) | '' |
-| metakey |  descriptive metadata for the static HTML version (if available) | '' |
-| language | language of the article (ISO code) | EN |
-| key_themes | key themes of the article (manually entered; not unique) | 'Business: Rethinking;' |
 | id_previous | if in a string of articles: id of the previous one | 684 |
 | id_next | if in a string of articles: id of the next one | 0  |
-| key_excerpt | a short summary of the article (manually entered; not unique) | An article within the Future of Europe series |
 | word_count_net | number of words as computed by BeatifulSoup4 in Python after removing HTML entities | 5140 |
 
 ## Content part
