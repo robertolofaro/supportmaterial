@@ -1,21 +1,12 @@
 ---
 id: 633
-asset_id: 822
 title: Pointers- 2025 and scenarios 2026 - 7 Closing and next steps
 alias: pointers-2025-scenarios-2026-closing-next-steps
-category: 11
 created: '2026-01-05 10:35:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; Pointers;'
 id_previous: 632
 id_next: 0
-key_excerpt: 'A multi-part article within the Pointers series, focused on summarizing
-  2025 and sharing pointers for 2026; this part: conclusions, scenarios, and next
-  steps'
 word_count_net: 7029
 ---
 

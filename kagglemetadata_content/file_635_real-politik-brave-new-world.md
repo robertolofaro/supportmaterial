@@ -1,20 +1,12 @@
 ---
 id: 635
-asset_id: 824
 title: The Real-Politik of a Brave New World
 alias: real-politik-brave-new-world
-category: 11
 created: '2026-01-12 11:11:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 632
 id_next: 0
-key_excerpt: A short article about cognitive dissonance in geopolitics in the debate
-  between USA and European Union
 word_count_net: 5287
 ---
 

@@ -1,19 +1,12 @@
 ---
 id: 582
-asset_id: 771
 title: 'Wordbook: a 4-words cycle episode 2- provisioning'
 alias: 4-words-cycle-episode-2-provisioning
-category: 23
 created: '2024-12-28 23:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 581
 id_next: 583
-key_excerpt: A dictionary item within a 4/words cycle on sustainability
 word_count_net: 1616
 ---
 

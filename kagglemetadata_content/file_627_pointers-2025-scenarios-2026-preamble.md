@@ -1,21 +1,12 @@
 ---
 id: 627
-asset_id: 816
 title: Pointers- 2025 and scenarios 2026 - 1 Preamble
 alias: pointers-2025-scenarios-2026-preamble
-category: 11
 created: '2025-12-15 12:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; Pointers;'
 id_previous: 0
 id_next: 628
-key_excerpt: 'A multi-part article within the Pointers series, focused on summarizing
-  2025 and sharing pointers for 2026; this part: preamble and roadmap of the whole
-  article'
 word_count_net: 4939
 ---
 

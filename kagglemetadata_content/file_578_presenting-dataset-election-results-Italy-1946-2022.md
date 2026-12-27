@@ -1,19 +1,12 @@
 ---
 id: 578
-asset_id: 767
 title: Presenting a dataset on election results in Italy 1946-2022
 alias: presenting-dataset-election-results-Italy-1946-2022
-category: 30
 created: '2024-08-20 17:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article to present a dataset on the election results in Italy 1946/2022
 word_count_net: 1951
 ---
 

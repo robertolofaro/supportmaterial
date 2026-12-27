@@ -1,20 +1,12 @@
 ---
 id: 641
-asset_id: 830
 title: BookBlog20260308 A new book on communication between humans and AIs
 alias: 20260308-new-book-communication-human-ai-artificial-intelligence
-category: 15
 created: '2026-03-08 16:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 636
 id_next: 648
-key_excerpt: A book writing article about the release of a new mini-book, to document
-  an ongoing experiment on human-AI communication
 word_count_net: 619
 ---
 

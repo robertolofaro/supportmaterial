@@ -1,19 +1,12 @@
 ---
 id: 610
-asset_id: 799
 title: 'Wordbook: adaptive cultural and organizational change'
 alias: adaptive-cultural-organizational-change
-category: 23
 created: '2025-08-08 23:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 601
 id_next: 623
-key_excerpt: A dictionary item about resilience
 word_count_net: 1975
 ---
 

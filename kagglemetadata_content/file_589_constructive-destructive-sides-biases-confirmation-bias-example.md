@@ -1,21 +1,12 @@
 ---
 id: 589
-asset_id: 778
 title: 'The constructive and destructive sides of biases: the confirmation bias example'
 alias: constructive-destructive-sides-biases-confirmation-bias-example
-category: 18
 created: '2025-02-02 23:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the use of biases, first discussing conceptually and
-  through a taxonomy, the role of change in generating biases, and then using confirmation
-  bias as an example
 word_count_net: 2341
 ---
 

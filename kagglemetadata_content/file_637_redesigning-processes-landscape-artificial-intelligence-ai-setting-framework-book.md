@@ -1,22 +1,13 @@
 ---
 id: 637
-asset_id: 826
 title: 'Redesigning processes within a landscape that includes AI: setting the framework
   for a book'
 alias: redesigning-processes-landscape-artificial-intelligence-ai-setting-framework-book
-category: 18
 created: '2026-01-28 12:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about conceptual elements to be considered while redesigning
-  processes in organizations in a landscape that includes AI- this is the introduction
-  material of a forthcoming book
 word_count_net: 8299
 ---
 

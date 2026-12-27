@@ -1,21 +1,13 @@
 ---
 id: 624
-asset_id: 813
 title: 'A data storytelling retrospective about manufacturing #European #Union #automotive
   #defense'
 alias: data-storytelling-retrospective--manufacturing-eu-european-union-automotive-defense
-category: 30
 created: '2025-10-26 14:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article discussing manufacturing, specifically automotive, from a
-  data-centric perspective, but using a data storytelling approach with links to material
 word_count_net: 8486
 ---
 

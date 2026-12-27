@@ -1,21 +1,13 @@
 ---
 id: 629
-asset_id: 818
 title: Pointers- 2025 and scenarios 2026 - 3 Reforming the unreformable - section
   1 - EU
 alias: pointers-2025-scenarios-2026-reforming-unreformable-eu-european-union
-category: 30
 created: '2025-12-20 21:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;Pointers;
 id_previous: 628
 id_next: 630
-key_excerpt: 'A multi-part article within the Pointers series, focused on summarizing
-  2025 and sharing pointers for 2026; this part: reforming the European Union'
 word_count_net: 2783
 ---
 

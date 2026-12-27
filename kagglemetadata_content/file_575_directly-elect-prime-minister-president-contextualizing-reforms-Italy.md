@@ -1,23 +1,13 @@
 ---
 id: 575
-asset_id: 764
 title: directly elect a Prime Minister or the President? contextualizing reforms in
   Italy
 alias: directly-elect-prime-minister-president-contextualizing-reforms-Italy
-category: 11
 created: '2024-04-21 22:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about proposed reforms in Italy to have a directly elected
-  Prime Minister or President, contextualized within the Italian obsession for leaders
-  and leadership, and the local habit to assemble laws by importing bits from other
-  jurisdictions
 word_count_net: 2563
 ---
 

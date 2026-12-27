@@ -1,21 +1,12 @@
 ---
 id: 598
-asset_id: 787
 title: 'XXI century workplace from the talent side: mission-based talent blending'
 alias: xxi-century-workplace-from-talent-side-mission-based-talent-blending
-category: 18
 created: '2025-06-10 23:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about evolving our business environment in the XXI century
-  considering the perspective of talent that will not be anymore cradle to grave,
-  but mission-based
 word_count_net: 5459
 ---
 

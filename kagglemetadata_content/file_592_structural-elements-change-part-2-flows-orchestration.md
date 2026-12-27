@@ -1,20 +1,12 @@
 ---
 id: 592
-asset_id: 781
 title: 'the structural elements of change: part 2 - #flow s #orchestration'
 alias: structural-elements-change-part-2-flows-orchestration
-category: 11
 created: '2025-04-18 23:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 579
 id_next: 0
-key_excerpt: A two-parts article about change and its structural elements, first discussing
-  an example from Turin, then the orchestration of flows
 word_count_net: 1747
 ---
 

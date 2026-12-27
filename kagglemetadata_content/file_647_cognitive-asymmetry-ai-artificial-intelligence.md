@@ -1,20 +1,12 @@
 ---
 id: 647
-asset_id: 836
 title: The cognitive asymmetry of AI
 alias: cognitive-asymmetry-ai-artificial-intelligence
-category: 18
 created: '2026-04-02 23:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article on how adopting an asymmetric assessment of capabilities can
-  enhance integration of humans and AI in organizational contexts
 word_count_net: 5246
 ---
 

@@ -1,21 +1,12 @@
 ---
 id: 590
-asset_id: 779
 title: Organizational learning, Leviathan, and the XXI century industry of industries
 alias: organizational-learning-leviathan-xxi-century-industry-industries
-category: 18
 created: '2025-02-10 14:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about evolving our existing organizational learning and social
-  structural components in the XXI century, and a possible evolution of the concept
-  of industry of industries
 word_count_net: 7269
 ---
 

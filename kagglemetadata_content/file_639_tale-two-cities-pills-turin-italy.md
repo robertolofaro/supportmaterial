@@ -1,21 +1,12 @@
 ---
 id: 639
-asset_id: 828
 title: 'A tale of two cities and two pills #Turin #Italy'
 alias: tale-two-cities-pills-turin-italy
-category: 11
 created: '2026-02-19 23:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about some key issue in the transition of a former company
-  town, Turin Italy, considering both endogenous and exogenous impacts, including
-  AI on the work force composition and local mindset
 word_count_net: 5355
 ---
 

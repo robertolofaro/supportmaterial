@@ -1,19 +1,12 @@
 ---
 id: 618
-asset_id: 807
 title: BookBlog20250913 learning, sharing, publishing
 alias: 20250913-learning-sharing-publishing
-category: 15
 created: '2025-09-13 23:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 605
 id_next: 619
-key_excerpt: A book writing article discussing about other articles to be published
 word_count_net: 2398
 ---
 

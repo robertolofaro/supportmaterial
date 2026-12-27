@@ -1,20 +1,12 @@
 ---
 id: 588
-asset_id: 777
 title: 'Rethinking European industries: ideas about automotive banking '
 alias: rethinking-european-industries-ideas-about-automotive-banking
-category: 18
 created: '2025-01-12 23:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article that follows on the previous one about European Union industrial
-  policy, and focused on automotive and banking
 word_count_net: 6925
 ---
 

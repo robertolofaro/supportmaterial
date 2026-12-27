@@ -1,22 +1,13 @@
 ---
 id: 642
-asset_id: 831
 title: "Too Big To Fail 2 In Europe: 5- the #defence of the #realm #cultural #change\
   \ #European #Union\r\n\r\n"
 alias: too-big-to-fail-2-in-europe-5-defense-defence-realm-cultural-change-european-union-eu
-category: 18
 created: '2026-03-10 23:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 622
 id_next: 0
-key_excerpt: An article series on structural elements critical to the stability of
-  the European Union, or, using a theme from the 2008 financial crisis, those that
-  are Too Big To Fail (without a proper transition) for European Union to continue
 word_count_net: 9601
 ---
 

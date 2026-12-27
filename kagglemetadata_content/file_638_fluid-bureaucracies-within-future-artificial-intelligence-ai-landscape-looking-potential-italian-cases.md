@@ -1,23 +1,13 @@
 ---
 id: 638
-asset_id: 827
 title: Fluid bureaucracies within a (future) AI landscape- looking at (potential)
   Italian cases
 alias: fluid-bureaucracies-within-future-artificial-intelligence-ai-landscape-looking-potential-italian-cases
-category: 18
 created: '2026-02-07 21:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about adopting a different model of bureaucracy where the
-  boundaries between internal and external are linked to knowledge equalize by AI,
-  notably within the relationship between citizens and states or local authorities,
-  using Italy as a case study and identifying potential implementation paths
 word_count_net: 13976
 ---
 

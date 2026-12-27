@@ -1,22 +1,13 @@
 ---
 id: 628
-asset_id: 817
 title: Pointers- 2025 and scenarios 2026 - 2 Seizing structural opportunities in defense
   and space
 alias: pointers-2025-scenarios-2026-seizing-structural-opportunities-defense-space
-category: 30
 created: '2025-12-19 14:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;Pointers;
 id_previous: 627
 id_next: 629
-key_excerpt: 'A multi-part article within the Pointers series, focused on summarizing
-  2025 and sharing pointers for 2026; this part: defense and space industry transition
-  opportunity for companies'
 word_count_net: 3416
 ---
 

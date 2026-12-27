@@ -1,20 +1,12 @@
 ---
 id: 625
-asset_id: 814
 title: BookBlog20251029 Approaching another threshold and moving on platforms
 alias: 20251029-approaching-another-threshold-moving-platforms
-category: 15
 created: '2025-10-29 11:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 619
 id_next: 634
-key_excerpt: A book writing article about yet another publishing threshold about to
-  be reached
 word_count_net: 2079
 ---
 

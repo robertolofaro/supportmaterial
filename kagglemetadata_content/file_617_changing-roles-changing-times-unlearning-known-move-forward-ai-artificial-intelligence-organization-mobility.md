@@ -1,24 +1,13 @@
 ---
 id: 617
-asset_id: 806
 title: 'Changing roles for changing times: unlearning the known to move forward #AI
   #organization #mobility'
 alias: changing-roles-changing-times-unlearning-known-move-forward-ai-artificial-intelligence-organization-mobility
-category: 11
 created: '2025-09-09 10:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about a publishing experiment to accelerate release of drafts,
-  and using AI to help define the format of articles so that both humans and AIs will
-  have easier access, while keeping to write articles exclusively on the human side
-  (and disclosing if and when any material will have been co-generated with AI, and
-  with which role for human and AI)
 word_count_net: 9336
 ---
 

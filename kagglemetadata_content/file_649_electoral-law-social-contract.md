@@ -1,21 +1,12 @@
 ---
 id: 649
-asset_id: 838
 title: Electoral law and social contract
 alias: electoral-law-social-contract
-category: 11
 created: '2026-04-10 23:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article looking at the forthcoming further Italian electoral law reforms,
-  considering some potential cultural issues, plus material from an AI experiment
-  (accessible on GitHub)
 word_count_net: 7417
 ---
 

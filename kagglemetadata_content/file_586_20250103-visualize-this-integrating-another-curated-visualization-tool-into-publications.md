@@ -1,21 +1,13 @@
 ---
 id: 586
-asset_id: 775
 title: BookBlog20250103 Visualize this- integrating another curated visualization
   tool into publications
 alias: 20250103-visualize-this-integrating-another-curated-visualization-tool-into-publications
-category: 15
 created: '2025-01-03 23:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 548
 id_next: 596
-key_excerpt: A book writing article on integrating data analysis and presentation
-  tools within publications, from R to Python to various AI models
 word_count_net: 2861
 ---
 

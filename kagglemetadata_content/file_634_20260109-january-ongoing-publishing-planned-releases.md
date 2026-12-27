@@ -1,19 +1,12 @@
 ---
 id: 634
-asset_id: 823
 title: BookBlog20260109 January ongoing publishing and planned releases
 alias: 20260109-january-ongoing-publishing-planned-releases
-category: 15
 created: '2026-01-09 21:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 625
 id_next: 636
-key_excerpt: A book writing article about January ongoing and planned release activities
 word_count_net: 1662
 ---
 

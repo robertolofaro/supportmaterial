@@ -1,21 +1,13 @@
 ---
 id: 630
-asset_id: 819
 title: Pointers- 2025 and scenarios 2026 - 4 Reforming the unreformable - section
   2 - Italy
 alias: pointers-2025-scenarios-2026-reforming-unreformable-italy
-category: 30
 created: '2025-12-21 22:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;Pointers;
 id_previous: 629
 id_next: 631
-key_excerpt: 'A multi-part article within the Pointers series, focused on summarizing
-  2025 and sharing pointers for 2026; this part: reforming Italy'
 word_count_net: 3025
 ---
 

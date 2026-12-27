@@ -1,22 +1,13 @@
 ---
 id: 593
-asset_id: 782
 title: "From a palette of initiatives to an emerging convergence: industrial policy\
   \ and the Turin case\r\n"
 alias: palette-initiatives-emerging-convergence-industrial-policy-turin-case
-category: 30
 created: '2025-04-24 23:55:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article focused on data and discussing industrial policy within the
-  Turin context (i.e. a former automotive company town that had been nicknamed the
-  European Detroit)
 word_count_net: 1220
 ---
 

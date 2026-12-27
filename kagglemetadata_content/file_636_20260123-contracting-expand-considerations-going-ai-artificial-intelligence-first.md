@@ -1,21 +1,12 @@
 ---
 id: 636
-asset_id: 825
 title: BookBlog20260123 Contracting to expand and considerations on "going AI-First"
 alias: 20260123-contracting-expand-considerations-going-ai-artificial-intelligence-first
-category: 15
 created: '2026-01-23 10:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 634
 id_next: 641
-key_excerpt: 'A book writing article about changes on the website, and sharing some
-  experiments and considerations on integrating AI within business processes- with
-  practical reference (pre- and post-AI) cases '
 word_count_net: 3667
 ---
 

@@ -1,21 +1,12 @@
 ---
 id: 643
-asset_id: 832
 title: The cultural side of the Italian national debt- with data
 alias: cultural-side-italian-national-debt-data
-category: 11
 created: '2026-03-12 23:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article looking at the Italian national debt for a cultural and organizational
-  change perspective, sharing data and historical sources, plus material from an AI
-  experiment (accessible on GitHub)
 word_count_net: 8536
 ---
 

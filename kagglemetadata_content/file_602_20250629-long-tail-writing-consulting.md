@@ -1,19 +1,12 @@
 ---
 id: 602
-asset_id: 791
 title: BookBlog20250629 Long tail writing and consulting
 alias: 20250629-long-tail-writing-consulting
-category: 15
 created: '2025-06-29 08:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 596
 id_next: 605
-key_excerpt: A book writing article on structuring content to achieve long tail visibility
 word_count_net: 5965
 ---
 

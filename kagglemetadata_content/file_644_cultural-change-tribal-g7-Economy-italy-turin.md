@@ -1,20 +1,12 @@
 ---
 id: 644
-asset_id: 833
 title: 'Cultural change in a tribal G7 Economy #Italy #Turin'
 alias: cultural-change-tribal-g7-Economy-italy-turin
-category: 30
 created: '2026-03-15 22:50:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 631
 id_next: 633
-key_excerpt: An article with a collection of data pointers about cultural change in
-  Italy and Turin, in preparation of analysis articles
 word_count_net: 1762
 ---
 

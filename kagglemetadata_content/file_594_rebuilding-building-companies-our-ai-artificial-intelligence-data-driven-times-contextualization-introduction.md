@@ -1,22 +1,13 @@
 ---
 id: 594
-asset_id: 783
 title: '(re)building companies in our AI- and data-driven times: a contextualization
   and an introduction'
 alias: rebuilding-building-companies-our-ai-artificial-intelligence-data-driven-times-contextualization-introduction
-category: 18
 created: '2025-04-29 15:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about my view on the future of business, evolving on what
-  shared in 2003-2005 within my e-zine on change, and other mini-books on change and
-  talent management
 word_count_net: 5293
 ---
 

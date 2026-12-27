@@ -1,20 +1,12 @@
 ---
 id: 587
-asset_id: 776
 title: European Industrial policy by crash-landing
 alias: european-industrial-policy-by-crash-landing
-category: 18
 created: '2025-01-07 18:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the future of European Union industrial policy developed
-  via crisis management, and why a different approach is needed
 word_count_net: 1975
 ---
 

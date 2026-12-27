@@ -1,21 +1,13 @@
 ---
 id: 612
-asset_id: 801
 title: "From the past, the future: the relationship between #customers and #external\
   \ #expertise in the #diffused #AI era- part2- the past and transition\r\n"
 alias: from-past-future-relationship-customers-external-expertise-diffused-ai-era-2-past-transition
-category: 18
 created: '2025-08-18 23:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 611
 id_next: 613
-key_excerpt: A five-parts article on integrating AI with internal and external expertise
-  while dealing with customers
 word_count_net: 2927
 ---
 

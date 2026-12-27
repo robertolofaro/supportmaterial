@@ -1,21 +1,12 @@
 ---
 id: 607
-asset_id: 796
 title: 'The #human #side of #AI #adoption- where #funding should go'
 alias: human-side-ai-adoption-where-funding-should-go
-category: 18
 created: '2025-07-25 14:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about a proposal on where to focus funding to foster AI adoption,
-  considering its social impact and integration, and the new approach to workplace
-  and career design discussed in previous articles
 word_count_net: 6983
 ---
 

@@ -1,22 +1,13 @@
 ---
 id: 599
-asset_id: 788
 title: 'Too Big To Fail 2 In Europe: 1- introduction and the industry of industries
   #automotive'
 alias: too-big-to-fail-2-in-europe-1-introduction-industry-of-industries-automotive
-category: 18
 created: '2025-06-20 21:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 603
-key_excerpt: An article series on structural elements critical to the stability of
-  the European Union, or, using a theme from the 2008 financial crisis, those that
-  are Too Big To Fail (without a proper transition) for European Union to continue
 word_count_net: 10519
 ---
 

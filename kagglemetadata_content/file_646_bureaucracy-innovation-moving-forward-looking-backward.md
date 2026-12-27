@@ -1,20 +1,12 @@
 ---
 id: 646
-asset_id: 835
 title: 'The bureaucracy of innovation: moving forward and looking backward'
 alias: bureaucracy-innovation-moving-forward-looking-backward
-category: 18
 created: '2026-03-28 23:50:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article on the mindset changes required to refocus concepts such as
-  innovation and productivity considering also the impacts of AI
 word_count_net: 3375
 ---
 

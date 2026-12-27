@@ -1,20 +1,12 @@
 ---
 id: 579
-asset_id: 768
 title: 'the structural elements of change: part 1 - #Utopianhours #Turin'
 alias: structural-elements-change-part-1-utopian-hours-turin
-category: 11
 created: '2024-10-20 13:54:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 592
-key_excerpt: A two-parts article about change and its structural elements, first discussing
-  an example from Turin, then the orchestration of flows
 word_count_net: 1624
 ---
 

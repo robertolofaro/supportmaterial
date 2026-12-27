@@ -1,21 +1,13 @@
 ---
 id: 606
-asset_id: 795
 title: 'Change and communication: few lessons from the new #budget in #Brussels and
   #politics and #business in #Turin and #Italy'
 alias: change-communication-few-lessons-budget-Brussels-politics-business-turin-italy
-category: 18
 created: '2025-07-21 23:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article using the presentation of the draft budget in Brussels to
-  discuss change and communication, with cases about Turin and Italy
 word_count_net: 12950
 ---
 

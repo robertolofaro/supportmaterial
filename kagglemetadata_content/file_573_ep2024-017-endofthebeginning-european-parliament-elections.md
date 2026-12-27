@@ -1,21 +1,12 @@
 ---
 id: 573
-asset_id: 762
 title: 'EP2024_017: End of the Beginning - #European #Parliament #elections'
 alias: ep2024-017-endofthebeginning-european-parliament-elections
-category: 11
 created: '2025-02-17 08:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2024;'
 id_previous: 572
 id_next: 0
-key_excerpt: A multi-part article focused on the preparation, execution, and aftermath
-  of the European Parliament elections of 2024
 word_count_net: 1265
 ---
 

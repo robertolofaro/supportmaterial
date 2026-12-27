@@ -1,22 +1,13 @@
 ---
 id: 620
-asset_id: 809
 title: "Too Big To Fail 2 In Europe: 3- #democracy and the EU way to convergence #European\
   \ #Union\r\n"
 alias: too-big-to-fail-2-in-europe-3-democracy-european-union-eu-way-convergence
-category: 18
 created: '2025-09-25 21:55:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 603
 id_next: 622
-key_excerpt: An article series on structural elements critical to the stability of
-  the European Union, or, using a theme from the 2008 financial crisis, those that
-  are Too Big To Fail (without a proper transition) for European Union to continue
 word_count_net: 11585
 ---
 

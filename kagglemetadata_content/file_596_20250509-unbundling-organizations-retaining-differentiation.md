@@ -1,20 +1,12 @@
 ---
 id: 596
-asset_id: 775
 title: BookBlog20250509 Unbundling organizations while retaining differentiation
 alias: 20250509-unbundling-organizations-retaining-differentiation
-category: 15
 created: '2025-05-09 23:05:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 586
 id_next: 602
-key_excerpt: A book writing article collating and integrating posts on publishing
-  shared on social media
 word_count_net: 1648
 ---
 

@@ -1,22 +1,13 @@
 ---
 id: 597
-asset_id: 781
 title: 'Thinking your way out of cognitive dissonance while integrating current AI
   benefits #Turin #innovation #demographic #trends'
 alias: thinking-your-way-out-cognitive-dissonance-integrating-current-ai-benefits-turin-innovation-demographic-trends
-category: 11
 created: '2025-05-21 11:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the need to re-assess systemically the existing context
-  before starting to integrate AI, using Turin as a case study, integrating both technological
-  and demographic factors
 word_count_net: 7837
 ---
 

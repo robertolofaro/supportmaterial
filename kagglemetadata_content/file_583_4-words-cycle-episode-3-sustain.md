@@ -1,19 +1,12 @@
 ---
 id: 583
-asset_id: 772
 title: 'Wordbook: a 4-words cycle episode 3- sustain'
 alias: 4-words-cycle-episode-3-sustain
-category: 23
 created: '2024-12-29 18:35:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 582
 id_next: 584
-key_excerpt: A dictionary item within a 4/words cycle on sustainability
 word_count_net: 2114
 ---
 

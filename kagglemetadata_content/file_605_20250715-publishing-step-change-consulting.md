@@ -1,20 +1,12 @@
 ---
 id: 605
-asset_id: 794
 title: 'BookBlog20250715 Another publishing step #change #consulting'
 alias: 20250715-publishing-step-change-consulting
-category: 15
 created: '2025-07-15 12:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 602
 id_next: 618
-key_excerpt: A book writing article to discuss past and coming back publishing products
-  first started in 2003 with an e-zine on change
 word_count_net: 3618
 ---
 

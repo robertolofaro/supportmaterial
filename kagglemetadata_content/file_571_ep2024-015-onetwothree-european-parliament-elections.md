@@ -1,21 +1,12 @@
 ---
 id: 571
-asset_id: 760
 title: 'EP2024_015: One-two-three - #European #Parliament #elections'
 alias: ep2024-015-onetwothree-european-parliament-elections
-category: 11
 created: '2024-11-24 20:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2024;'
 id_previous: 570
 id_next: 572
-key_excerpt: A multi-part article focused on the preparation, execution, and aftermath
-  of the European Parliament elections of 2024
 word_count_net: 2129
 ---
 

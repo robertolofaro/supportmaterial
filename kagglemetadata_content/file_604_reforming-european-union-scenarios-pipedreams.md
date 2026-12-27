@@ -1,22 +1,12 @@
 ---
 id: 604
-asset_id: 793
 title: 'Reforming the European Union: scenarios vs. pipedreams'
 alias: reforming-european-union-scenarios-pipedreams
-category: 11
 created: '2025-07-11 12:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about reforming the European Union, looking at scenarios and
-  differentiating vs. concepts born out of cognitive dissonance, looking also a attempts
-  to reform via bilateral treaties, e.g. those between France and Germany, and between
-  France and Italy
 word_count_net: 1880
 ---
 

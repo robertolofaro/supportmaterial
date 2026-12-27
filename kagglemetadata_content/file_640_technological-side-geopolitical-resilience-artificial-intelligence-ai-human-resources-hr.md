@@ -1,22 +1,12 @@
 ---
 id: 640
-asset_id: 829
 title: 'The technological side of geopolitical #resilience #AI #HR'
 alias: technological-side-geopolitical-resilience-artificial-intelligence-ai-human-resources-hr
-category: 11
 created: '2026-02-24 16:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the concept to look at technology from a systemic perspective-
-  and in this article share an expanded discussion on posts that shared over the last
-  couple of weeks on Linkedin and Facebook (and will keep to share), plus material
-  from two AI experiments (accessible on GitHub)
 word_count_net: 9560
 ---
 

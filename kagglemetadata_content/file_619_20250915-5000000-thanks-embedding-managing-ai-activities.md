@@ -1,20 +1,12 @@
 ---
 id: 619
-asset_id: 808
 title: BookBlog20250915 5,000,000 thanks and embedding and managing AI activities
 alias: 20250915-5000000-thanks-embedding-managing-ai-activities
-category: 15
 created: '2025-09-15 23:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 618
 id_next: 625
-key_excerpt: A book writing article celebrating 5,000,000 read of the articles on
-  this website
 word_count_net: 3898
 ---
 

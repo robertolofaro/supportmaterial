@@ -1,19 +1,12 @@
 ---
 id: 600
-asset_id: 789
 title: 'Wordbook: corporate strategy and industrial policy'
 alias: corporate-strategy-industrial-policy
-category: 23
 created: '2025-06-22 20:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 584
 id_next: 601
-key_excerpt: A dictionary item about corporate strategy and industrial policy
 word_count_net: 906
 ---
 

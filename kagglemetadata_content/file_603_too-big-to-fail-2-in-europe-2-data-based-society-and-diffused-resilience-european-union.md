@@ -1,22 +1,13 @@
 ---
 id: 603
-asset_id: 792
 title: 'Too Big To Fail 2 In Europe: 2- #data-based society and diffused resilience
   #European #Union'
 alias: too-big-to-fail-2-in-europe-2-data-based-society-and-diffused-resilience-european-union
-category: 18
 created: '2025-07-04 15:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 599
 id_next: 620
-key_excerpt: An article series on structural elements critical to the stability of
-  the European Union, or, using a theme from the 2008 financial crisis, those that
-  are Too Big To Fail (without a proper transition) for European Union to continue
 word_count_net: 5805
 ---
 

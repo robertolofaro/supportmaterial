@@ -1,21 +1,12 @@
 ---
 id: 574
-asset_id: 763
 title: 'transitions, transformations, lifecycles: shifting Weltanschauung and roles'
 alias: transitions-transformations-lifecycles-shifting-weltanschauung-roles
-category: 18
 created: '2024-04-07 22:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: A book writing article about discussing the publishing approach used
-  for the EP2024 series, and other elements, including lifecycle management and contextualization,
-  and referencing approaches from PMI
 word_count_net: 3138
 ---
 

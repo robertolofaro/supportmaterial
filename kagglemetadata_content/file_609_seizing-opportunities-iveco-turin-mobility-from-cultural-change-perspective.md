@@ -1,22 +1,13 @@
 ---
 id: 609
-asset_id: 798
 title: 'Seizing opportunities: #Iveco, #Turin, #Mobility from a #cultural #change
   perspective'
 alias: seizing-opportunities-iveco-turin-mobility-from-cultural-change-perspective
-category: 18
 created: '2025-08-03 23:55:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the potential opportunities for Turin after the sale
-  of Iveco to Tata and Leonardo, and the foreseen further contraction of Stellantis
-  in Turin and Italy, considering the overall mobility context
 word_count_net: 4893
 ---
 

@@ -1,19 +1,12 @@
 ---
 id: 601
-asset_id: 790
 title: 'Wordbook: transition and transformation within change'
 alias: transition-transformation-change
-category: 23
 created: '2025-06-27 11:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 600
 id_next: 610
-key_excerpt: A dictionary item about managing transition in change
 word_count_net: 1877
 ---
 

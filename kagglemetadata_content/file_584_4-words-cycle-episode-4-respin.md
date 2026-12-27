@@ -1,19 +1,12 @@
 ---
 id: 584
-asset_id: 773
 title: 'Wordbook: a 4-words cycle episode 4- respin'
 alias: 4-words-cycle-episode-4-respin
-category: 23
 created: '2024-12-30 11:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 583
 id_next: 600
-key_excerpt: A dictionary item within a 4/words cycle on sustainability
 word_count_net: 1444
 ---
 

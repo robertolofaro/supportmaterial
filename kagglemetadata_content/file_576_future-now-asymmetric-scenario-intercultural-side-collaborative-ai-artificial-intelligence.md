@@ -1,22 +1,13 @@
 ---
 id: 576
-asset_id: 765
 title: 'The future is now: an asymmetric scenario on the intercultural side of collaborative
   AI'
 alias: future-now-asymmetric-scenario-intercultural-side-collaborative-ai-artificial-intelligence
-category: 18
 created: '2024-05-26 18:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the conceptual integration of AI as a collaborative
-  approach integrating both humans and AI, leveraging on cultural and organizational
-  change experience and studies
 word_count_net: 3717
 ---
 

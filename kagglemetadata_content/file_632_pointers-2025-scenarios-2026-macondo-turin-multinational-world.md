@@ -1,20 +1,12 @@
 ---
 id: 632
-asset_id: 821
 title: Pointers- 2025 and scenarios 2026 - 6 Macondo-am-Po in a multinational world
 alias: pointers-2025-scenarios-2026-macondo-turin-multinational-world
-category: 30
 created: '2025-12-24 10:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;Pointers;
 id_previous: 631
 id_next: 633
-key_excerpt: 'A multi-part article within the Pointers series, focused on summarizing
-  2025 and sharing pointers for 2026; this part: the future of Turin'
 word_count_net: 4597
 ---
 

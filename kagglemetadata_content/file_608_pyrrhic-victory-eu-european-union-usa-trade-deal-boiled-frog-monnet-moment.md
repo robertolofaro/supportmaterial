@@ -1,21 +1,12 @@
 ---
 id: 608
-asset_id: 797
 title: 'The Pyrrhic victory of a EU/USA trade deal: "boiled frog" or a Monnet moment?'
 alias: pyrrhic-victory-eu-european-union-usa-trade-deal-boiled-frog-monnet-moment
-category: 11
 created: '2025-07-28 16:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article criticizing the European Union approach to negotiating with
-  the USA on trade tariffs, while ignoring how actually the focus on the USA requests
-  is not on tariffs, but on regulatory oversight
 word_count_net: 3806
 ---
 

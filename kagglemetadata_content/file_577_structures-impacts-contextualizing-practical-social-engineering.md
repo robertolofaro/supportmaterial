@@ -1,19 +1,12 @@
 ---
 id: 577
-asset_id: 766
 title: 'Structures and impacts: contextualizing social engineering in practice'
 alias: structures-impacts-contextualizing-practical-social-engineering
-category: 18
 created: '2024-06-09 23:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about applied social engineering approaches
 word_count_net: 3080
 ---
 

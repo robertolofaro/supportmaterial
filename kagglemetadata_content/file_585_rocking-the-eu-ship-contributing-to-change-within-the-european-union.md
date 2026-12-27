@@ -1,20 +1,12 @@
 ---
 id: 585
-asset_id: 774
 title: 'Rocking the EU ship: contributing to change within the European Union'
 alias: rocking-the-eu-ship-contributing-to-change-within-the-european-union
-category: 30
 created: '2024-12-31 19:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article looking at data but discussing mainly the role of the European
-  Union- perceived vs. real
 word_count_net: 1328
 ---
 

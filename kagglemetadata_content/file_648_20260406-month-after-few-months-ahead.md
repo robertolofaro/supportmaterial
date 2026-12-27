@@ -1,22 +1,12 @@
 ---
 id: 648
-asset_id: 837
 title: BookBlog20260406 A month after, few months ahead
 alias: 20260406-month-after-few-months-ahead
-category: 15
 created: '2026-04-06 16:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 641
 id_next: 650
-key_excerpt: A book writing article about publication plans, with considerations about
-  the impact of AI on organizational culture during the transition phase, i.e. when
-  AI becomes embedded within an organization, and the need to adopt a product lifecycle
-  management approach; the concept will be developed later this year
 word_count_net: 1645
 ---
 

@@ -1,19 +1,12 @@
 ---
 id: 623
-asset_id: 812
 title: 'Wordbook: the dark side of corporate "low-hanging fruits"'
 alias: dark-side-corporate-low-hanging-fruits
-category: 23
 created: '2025-10-22 17:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Glossary: Common sense;'
 id_previous: 610
 id_next: 0
-key_excerpt: A dictionary item about the risk of focusing on quick successes
 word_count_net: 1656
 ---
 

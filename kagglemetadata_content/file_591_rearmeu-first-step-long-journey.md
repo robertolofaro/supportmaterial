@@ -1,21 +1,12 @@
 ---
 id: 591
-asset_id: 780
 title: ReArmEU as a first step of a long journey
 alias: rearmeu-first-step-long-journey
-category: 11
 created: '2025-03-18 23:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article discussing the European Union initiative ReArmEU within the
-  overall context of repositioning and not just focusing on its defense posture, but
-  also associated impacts
 word_count_net: 1795
 ---
 

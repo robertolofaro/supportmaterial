@@ -1,20 +1,12 @@
 ---
 id: 631
-asset_id: 820
 title: Pointers- 2025 and scenarios 2026 - 5 Changing attitudes about automotive
 alias: pointers-2025-scenarios-2026-changing-attitudes-automotive
-category: 30
 created: '2025-12-22 22:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;Pointers;
 id_previous: 630
 id_next: 632
-key_excerpt: 'A multi-part article within the Pointers series, focused on summarizing
-  2025 and sharing pointers for 2026; this part: the future of automotive'
 word_count_net: 3351
 ---
 
