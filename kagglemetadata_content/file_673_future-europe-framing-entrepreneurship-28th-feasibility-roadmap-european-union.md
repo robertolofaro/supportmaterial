@@ -1,19 +1,12 @@
 ---
 id: 673
-asset_id: 862
 title: 'The future of Europe: framing entrepreneurship- 28th feasibility and roadmap'
 alias: future-europe-framing-entrepreneurship-28th-feasibility-roadmap-european-union
-category: 18
 created: '2026-09-21 21:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 668
 id_next: 0
-key_excerpt: An article within the Future of Europe series
 word_count_net: 6265
 ---
 

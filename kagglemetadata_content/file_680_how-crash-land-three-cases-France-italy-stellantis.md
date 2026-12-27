@@ -1,20 +1,12 @@
 ---
 id: 680
-asset_id: 867
 title: "How to crash land: three cases- France, Italy, Stellantis\r\n"
 alias: how-crash-land-three-cases-France-italy-stellantis
-category: 11
 created: '2026-10-04 07:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about France, Italy, Stellantis within the European Union
-  context
 word_count_net: 5370
 ---
 

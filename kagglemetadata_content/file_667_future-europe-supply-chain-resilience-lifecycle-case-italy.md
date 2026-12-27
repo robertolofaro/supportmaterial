@@ -1,20 +1,13 @@
 ---
 id: 667
-asset_id: 856
 title: 'The future of Europe: the supply chain of resilience and its lifecycle - the
   case of #Italy'
 alias: future-europe-supply-chain-resilience-lifecycle-case-italy
-category: 18
 created: '2026-08-10 08:05:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 666
 id_next: 668
-key_excerpt: An article within the Future of Europe series
 word_count_net: 6032
 ---
 

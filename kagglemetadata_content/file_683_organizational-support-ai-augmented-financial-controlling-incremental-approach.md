@@ -1,22 +1,13 @@
 ---
 id: 683
-asset_id: 872
 title: 'Organizational Support 20: AI-augmented Financial Controlling - an incremental
   approach '
 alias: organizational-support-ai-augmented-financial-controlling-incremental-approach
-category: 31
 created: '2026-10-14 18:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Organizational Support;
 id_previous: 671
 id_next: 686
-key_excerpt: An article within the Organizational Support series, i.e. sharing pragmatic
-  approaches to reuse lessons learned, or using products/services as case studies
-  to inspire reuses
 word_count_net: 5698
 ---
 

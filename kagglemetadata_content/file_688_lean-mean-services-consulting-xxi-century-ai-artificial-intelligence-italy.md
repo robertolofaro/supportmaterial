@@ -1,20 +1,12 @@
 ---
 id: 688
-asset_id: 877
 title: 'Lean, not mean: services and consulting in the XXI AI-Century'
 alias: lean-mean-services-consulting-xxi-century-ai-artificial-intelligence-italy
-category: 18
 created: '2026-11-22 21:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about integrating AI within services and consulting from a
-  lean perspective
 word_count_net: 11260
 ---
 

@@ -1,21 +1,12 @@
 ---
 id: 686
-asset_id: 875
 title: 'Organizational Support 21: a month with Claude- it''s the method'
 alias: organizational-support-one-month-with-claude-it-is-the-method
-category: 31
 created: '2026-11-01 23:10:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Organizational Support;
 id_previous: 683
 id_next: 692
-key_excerpt: An article within the Organizational Support series, i.e. sharing pragmatic
-  approaches to reuse lessons learned, or using products/services as case studies
-  to inspire reuses
 word_count_net: 2041
 ---
 

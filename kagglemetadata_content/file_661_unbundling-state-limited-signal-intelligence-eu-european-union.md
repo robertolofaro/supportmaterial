@@ -1,20 +1,12 @@
 ---
 id: 661
-asset_id: 850
 title: 'Unbundling the State and (limited) signal intelligence #Turin #Italy #EU'
 alias: unbundling-state-limited-signal-intelligence-eu-european-union
-category: 11
 created: '2026-07-01 23:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article looking at the consequences of the 1980s drive on privatization
-  and unbundling of the State, and the link with signal intelligence
 word_count_net: 16032
 ---
 

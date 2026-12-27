@@ -1,20 +1,12 @@
 ---
 id: 693
-asset_id: 882
 title: Reading the Italian political tea leaves with AI
 alias: reading-italian-political-tea-leaves-ai-artificial-intelligence
-category: 30
 created: '2026-12-19 18:00:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article reviewing the first eight issues of The Italian Observer reporting
-  on Italian political news, using AI to visualize emerging trends and recurring themes
 word_count_net: 1047
 ---
 

@@ -1,19 +1,12 @@
 ---
 id: 678
-asset_id: 867
 title: 'The Cospaia of Europe: gearing up'
 alias: cospaia-europe-gearing-up
-category: 11
 created: '2026-09-30 09:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 672
 id_next: 689
-key_excerpt: An article introducing a new series on the forthcoming 2027 elections
 word_count_net: 2730
 ---
 

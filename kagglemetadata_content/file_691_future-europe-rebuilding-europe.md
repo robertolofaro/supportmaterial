@@ -1,19 +1,12 @@
 ---
 id: 691
-asset_id: 880
 title: 'The future of Europe: rebuilding Europe'
 alias: future-europe-rebuilding-europe
-category: 18
 created: '2026-12-05 14:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 684
 id_next: 0
-key_excerpt: An article within the Future of Europe series
 word_count_net: 5140
 ---
 

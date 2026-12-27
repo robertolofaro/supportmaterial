@@ -1,20 +1,12 @@
 ---
 id: 674
-asset_id: 863
 title: 'The Weltanschauung of continuous organizational change: pay-per-use society'
 alias: weltanschauung-continuous-organizational-change-pay-per-use-society
-category: 18
 created: '2026-09-23 19:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 675
-key_excerpt: An article within the Weltanschauung of continuous organizational change
-  series
 word_count_net: 5581
 ---
 

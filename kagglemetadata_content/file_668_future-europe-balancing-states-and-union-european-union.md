@@ -1,19 +1,12 @@
 ---
 id: 668
-asset_id: 857
 title: 'The future of Europe: balancing States and Union'
 alias: future-europe-balancing-states-and-union-european-union
-category: 18
 created: '2026-08-21 10:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 667
 id_next: 673
-key_excerpt: An article within the Future of Europe series
 word_count_net: 8854
 ---
 

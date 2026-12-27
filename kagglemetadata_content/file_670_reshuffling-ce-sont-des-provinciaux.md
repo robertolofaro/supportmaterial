@@ -1,22 +1,12 @@
 ---
 id: 670
-asset_id: 859
 title: Reshuffling- ce sont des provinciaux
 alias: reshuffling-ce-sont-des-provinciaux
-category: 11
 created: '2026-09-05 23:55:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article with a narrative through news discussing the cognitive dissonance
-  between expectations and reality when analysis is carried out as a projection on
-  the organizational culture of those making the analysis, not as an evidence-based
-  activity
 word_count_net: 6045
 ---
 

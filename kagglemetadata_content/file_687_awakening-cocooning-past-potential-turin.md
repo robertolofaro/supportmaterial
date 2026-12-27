@@ -1,20 +1,12 @@
 ---
 id: 687
-asset_id: 876
 title: 'Awakening from cocooning into its past: the potential of Turin'
 alias: awakening-cocooning-past-potential-turin
-category: 11
 created: '2026-11-09 17:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about awakening Turin from its cognitive dissonance and leverage
-  on its past to build attractiveness and a new potential
 word_count_net: 10137
 ---
 

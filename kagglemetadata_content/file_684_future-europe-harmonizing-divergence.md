@@ -1,19 +1,12 @@
 ---
 id: 684
-asset_id: 873
 title: 'The future of Europe: harmonizing divergence'
 alias: future-europe-harmonizing-divergence
-category: 18
 created: '2026-10-17 13:10:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 679
 id_next: 691
-key_excerpt: An article within the Future of Europe series
 word_count_net: 1977
 ---
 

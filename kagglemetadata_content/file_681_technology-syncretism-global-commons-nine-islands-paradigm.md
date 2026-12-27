@@ -1,20 +1,12 @@
 ---
 id: 681
-asset_id: 870
 title: 'Techno-syncretism and global commons: the nine islands paradigm'
 alias: technology-syncretism-global-commons-nine-islands-paradigm
-category: 18
 created: '2026-10-09 07:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 668
 id_next: 0
-key_excerpt: An article on recovering the concept of commons on a global scale without
-  being carried out by our tools
 word_count_net: 2248
 ---
 

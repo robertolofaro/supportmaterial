@@ -1,20 +1,12 @@
 ---
 id: 656
-asset_id: 845
 title: 'ConnectingTheDots - #FutureWeek - segment 03: 2026-05-27'
 alias: connectingthedots-future-week-segment-03-2026-05-27
-category: 18
 created: '2026-05-27 23:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 655
 id_next: 657
-key_excerpt: 'A segment on the #FutureWeekTurin 2026 - will be replaced by an article
-  including all the segments'
 word_count_net: 4742
 ---
 

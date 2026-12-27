@@ -1,20 +1,12 @@
 ---
 id: 690
-asset_id: 879
 title: 'BooksBlog20261203 Old lessons, new tools: AI as a resilience vehicle'
 alias: 20261203-old-lessons-new-tools-ai-resilience-vehicle
-category: 15
 created: '2026-12-03 09:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 669
 id_next: 0
-key_excerpt: A book writing article about ongoing activities and an expansion of data
-  projects, plus new material releases and forthcoming publications
 word_count_net: 3181
 ---
 

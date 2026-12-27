@@ -1,20 +1,12 @@
 ---
 id: 665
-asset_id: 854
 title: BookBlog20260801 The Weltanschauung of evidence-based publishing
 alias: 20260801-weltanschauung-evidence-based-publishing
-category: 15
 created: '2026-08-01 23:55:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 659
 id_next: 669
-key_excerpt: A book writing article about forthcoming publications, and developing
-  a PESTEL attitude to connecting the dots
 word_count_net: 1482
 ---
 

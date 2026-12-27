@@ -1,21 +1,13 @@
 ---
 id: 676
-asset_id: 865
 title: 'The Weltanschauung of continuous organizational change: post-M&A integration
   dynamics'
 alias: weltanschauung-continuous-organizational-change-post-merger-acquisition-integration-dynamics
-category: 18
 created: '2026-09-25 22:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 675
 id_next: 0
-key_excerpt: An article within the Weltanschauung of continuous organizational change
-  series
 word_count_net: 5007
 ---
 

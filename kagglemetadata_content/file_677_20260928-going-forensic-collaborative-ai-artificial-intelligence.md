@@ -1,20 +1,12 @@
 ---
 id: 677
-asset_id: 866
 title: BooksBlog20260928 Going forensic and collaborative AI
 alias: 20260928-going-forensic-collaborative-ai-artificial-intelligence
-category: 15
 created: '2026-09-28 09:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 669
 id_next: 0
-key_excerpt: A book writing article about ongoing activities and an expansion of data
-  projects, plus concepts of applied collaborative AI and Edge AI
 word_count_net: 4013
 ---
 

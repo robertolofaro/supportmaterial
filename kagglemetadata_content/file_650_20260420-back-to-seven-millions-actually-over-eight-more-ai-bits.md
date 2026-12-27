@@ -1,21 +1,12 @@
 ---
 id: 650
-asset_id: 839
 title: BookBlog20260420 Back to seven millions, actually over eight, and more AI bits
 alias: 20260420-back-to-seven-millions-actually-over-eight-more-ai-bits
-category: 15
 created: '2026-04-20 11:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 648
 id_next: 659
-key_excerpt: A book writing article about my publication process, new features release
-  on this website to ease access to material, and integration of AI within the classification
-  and publication release formatting process
 word_count_net: 5186
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 663
-asset_id: 852
 title: The ethical side of organizational reforms in AI times
 alias: ethical-side-organizational-reforms-ai-artificial-intelligence-times
-category: 18
 created: '2026-07-19 22:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the integrating ethics and AI within a different concept
-  of organizational design for future organizations
 word_count_net: 4524
 ---
 

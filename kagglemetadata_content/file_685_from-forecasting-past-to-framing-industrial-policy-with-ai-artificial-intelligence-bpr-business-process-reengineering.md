@@ -1,20 +1,12 @@
 ---
 id: 685
-asset_id: 874
 title: From forecasting the past to framing industrial policy with AI and BPR
 alias: from-forecasting-past-to-framing-industrial-policy-with-ai-artificial-intelligence-bpr-business-process-reengineering
-category: 18
 created: '2026-10-25 21:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about how AI and BPR could help in rethinking industrial policy
-  development
 word_count_net: 11921
 ---
 

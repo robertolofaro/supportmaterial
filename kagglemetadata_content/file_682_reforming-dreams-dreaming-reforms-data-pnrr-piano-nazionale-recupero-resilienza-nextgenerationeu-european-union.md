@@ -1,20 +1,12 @@
 ---
 id: 682
-asset_id: 871
 title: 'Reforming dreams, dreaming reforms- the data #PNRR #NextGenerationEU #RRF'
 alias: reforming-dreams-dreaming-reforms-data-pnrr-piano-nazionale-recupero-resilienza-nextgenerationeu-european-union
-category: 24
 created: '2026-10-11 16:45:00'
 modified: '2026-10-11 16:45:00'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Data Democracy;
 id_previous: 500
 id_next: 0
-key_excerpt: An article about the PNRR status, using data retrieved 2026-10-08 from
-  openpnrr.it, updated at 2026-06-13
 word_count_net: 4625
 ---
 

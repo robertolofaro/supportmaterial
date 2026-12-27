@@ -1,19 +1,12 @@
 ---
 id: 679
-asset_id: 868
 title: 'The future of Europe: defence of the realm'
 alias: future-europe-defence-realm
-category: 18
 created: '2026-10-01 09:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 668
 id_next: 684
-key_excerpt: An article within the Future of Europe series
 word_count_net: 1033
 ---
 

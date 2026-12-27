@@ -1,19 +1,12 @@
 ---
 id: 689
-asset_id: 878
 title: 'The Cospaia of Europe: a gardener''s view'
 alias: cospaia-europe-gardener-view
-category: 11
 created: '2026-11-23 22:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 678
 id_next: 0
-key_excerpt: An article within a new series on the forthcoming 2027 elections
 word_count_net: 3769
 ---
 

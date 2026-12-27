@@ -1,22 +1,13 @@
 ---
 id: 660
-asset_id: 849
 title: 'Organizational Support 18: Measuring in a data-centric world, or: pragmatic
   KPIs within an AI landscape'
 alias: organizational-support-measuring-data-centric-world-pragmatic-kpi-key-performance-indicator
-category: 31
 created: '2026-06-09 09:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Organizational Support;
 id_previous: 0
 id_next: 0
-key_excerpt: An article within the Organizational Support series, i.e. sharing pragmatic
-  approaches to reuse lessons learned, or using products/services as case studies
-  to inspire reuses
 word_count_net: 12073
 ---
 

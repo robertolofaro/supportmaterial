@@ -1,21 +1,12 @@
 ---
 id: 659
-asset_id: 848
 title: BookBlog20260602 Fostering a grassroots innovation ecosystem
 alias: 20260602-fostering-grassroots-innovation-ecosystem
-category: 15
 created: '2026-06-02 21:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 650
 id_next: 665
-key_excerpt: 'A book writing article about forthcoming publications, the main lessons
-  about integrating AI, and a potential way forward for Turin as an innovation center
-  following the #FutureWeek Turin 2026'
 word_count_net: 3595
 ---
 

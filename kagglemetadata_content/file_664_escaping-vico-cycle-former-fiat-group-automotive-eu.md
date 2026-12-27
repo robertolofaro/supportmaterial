@@ -1,21 +1,12 @@
 ---
 id: 664
-asset_id: 853
 title: 'Escaping the Vico cycle for the former FIAT group #automotive #EU'
 alias: escaping-vico-cycle-former-fiat-group-automotive-eu
-category: 30
 created: '2026-07-29 23:45:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article with sharing some news- and data-based considerations on Stellantis
-  and its main shareholder, Exor, and overall the former FIAT group companies, considering
-  the current review of its rating, expected by the end of this week
 word_count_net: 4068
 ---
 

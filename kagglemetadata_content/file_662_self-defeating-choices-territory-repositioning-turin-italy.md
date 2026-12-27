@@ -1,20 +1,12 @@
 ---
 id: 662
-asset_id: 851
 title: 'Self-defeating choices and repositioning a territory #Turin #Italy'
 alias: self-defeating-choices-territory-repositioning-turin-italy
-category: 18
 created: '2026-07-15 10:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the repositioning a territory within a context with
-  external and internal shifting ground
 word_count_net: 6127
 ---
 

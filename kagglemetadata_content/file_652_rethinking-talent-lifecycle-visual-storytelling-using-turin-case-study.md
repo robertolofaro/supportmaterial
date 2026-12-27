@@ -1,21 +1,12 @@
 ---
 id: 652
-asset_id: 841
 title: 'Rethinking talent lifecycle: a visual storytelling using Turin as a case study'
 alias: rethinking-talent-lifecycle-visual-storytelling-using-turin-case-study
-category: 18
 created: '2026-05-07 17:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article on reconsidering talent and talent lifecycle including AI
-  within the landscape, using the evolution of a company town (Turin, Italy) as a
-  case study
 word_count_net: 6497
 ---
 

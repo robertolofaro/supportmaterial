@@ -1,20 +1,12 @@
 ---
 id: 669
-asset_id: 858
 title: BookBlog20260901 It takes a hamster team & citizen audit
 alias: 20260901-it-takes-a-hamster-team-citizen-audit
-category: 15
 created: '2026-09-01 11:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 665
 id_next: 677
-key_excerpt: A book writing article about a recently released book and a new comic
-  book, plus forthcoming publications
 word_count_net: 1474
 ---
 

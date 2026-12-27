@@ -1,21 +1,12 @@
 ---
 id: 666
-asset_id: 855
 title: 'The future of Europe: a new "dual use" concept #Italy #European #Union #defense'
 alias: future-europe-new-dual-use-concept-italy-european-union-defense
-category: 18
 created: '2026-08-04 22:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 667
-key_excerpt: An article about the need to evolve the European Union security posture
-  including accepting to create a new concept of "dual use" and associated structural
-  reforms
 word_count_net: 4742
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 675
-asset_id: 864
 title: 'The Weltanschauung of continuous organizational change: make-or-buy'
 alias: weltanschauung-continuous-organizational-change-make-buy
-category: 18
 created: '2026-09-24 22:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 674
 id_next: 676
-key_excerpt: An article within the Weltanschauung of continuous organizational change
-  series
 word_count_net: 5641
 ---
 
