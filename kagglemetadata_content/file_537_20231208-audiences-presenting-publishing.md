@@ -1,20 +1,12 @@
 ---
 id: 537
-asset_id: 726
 title: BookBlog20231208 audiences, presenting, publishing
 alias: 20231208-audiences-presenting-publishing
-category: 15
 created: '2023-12-08 15:30:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 511
 id_next: 548
-key_excerpt: A three-parts informal article series (different sections), this one
-  a book writing article about a new video release on youtube.com/@changerulebook
 word_count_net: 5387
 ---
 

@@ -1,22 +1,13 @@
 ---
 id: 534
-asset_id: 723
 title: 'The human side of supply chains: adapting to a changing social structure #Italy
   #Turin #automotive'
 alias: human-side-supply-chains-adapting-changing-social-structure-italy-turin-automotive
-category: 11
 created: '2023-11-09 23:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about evolving our society in a 24/7 data-centric context,
-  reviewing the concept and structure of contracts, using the case of Italy due to
-  its regulatory framework with contracts by industry, role, etc
 word_count_net: 6527
 ---
 

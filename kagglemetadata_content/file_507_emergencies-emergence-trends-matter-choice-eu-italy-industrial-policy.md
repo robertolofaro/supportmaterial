@@ -1,22 +1,13 @@
 ---
 id: 507
-asset_id: 696
 title: 'Emergencies or emergence? Trends are a matter of choice #EU #Italy #industrial
   #policy'
 alias: emergencies-emergence-trends-matter-choice-eu-italy-industrial-policy
-category: 18
 created: '2023-04-26 17:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about memory and knowledge, and the steps across trends to
-  embed crises as catalysts for emergence, looking at Italy (and Turin) and its industrial
-  policy, with a look at demographic trends
 word_count_net: 7289
 ---
 

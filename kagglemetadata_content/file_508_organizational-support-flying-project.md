@@ -1,21 +1,12 @@
 ---
 id: 508
-asset_id: 697
 title: 'Organizational Support 05: A flying project'
 alias: organizational-support-flying-project
-category: 31
 created: '2023-04-29 22:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Organizational Support;
 id_previous: 0
 id_next: 0
-key_excerpt: An article within the Organizational Support series, i.e. sharing pragmatic
-  approaches to reuse lessons learned, or using products/services as case studies
-  to inspire reuses
 word_count_net: 3230
 ---
 

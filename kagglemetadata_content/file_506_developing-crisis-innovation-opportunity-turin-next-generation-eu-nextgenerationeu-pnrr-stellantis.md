@@ -1,22 +1,13 @@
 ---
 id: 506
-asset_id: 695
 title: 'Developing a crisis into an innovation opportunity #Turin #NextGenerationEU
   #PNRR #Stellantis'
 alias: developing-crisis-innovation-opportunity-turin-next-generation-eu-nextgenerationeu-pnrr-stellantis
-category: 11
 created: '2023-02-28 17:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about transforming an automotive company town (Turin) and
-  converting the Stellantis detachment, a crisis for a business and social ecosystem
-  built around automotive, into an opportunity
 word_count_net: 4542
 ---
 

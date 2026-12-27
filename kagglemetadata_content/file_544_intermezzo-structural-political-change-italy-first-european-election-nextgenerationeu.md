@@ -1,21 +1,13 @@
 ---
 id: 544
-asset_id: 733
 title: 'Intermezzo: structural political change in Italy in the first European election
   with NextGenerationEU'
 alias: intermezzo-structural-political-change-italy-first-european-election-nextgenerationeu
-category: 11
 created: '2024-01-31 22:10:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the first European Parliament election after the inception
-  of NextGenerationEU (and the COVID crisis), and its structural impacts
 word_count_net: 4756
 ---
 

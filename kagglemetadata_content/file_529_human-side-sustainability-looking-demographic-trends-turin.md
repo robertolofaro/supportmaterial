@@ -1,20 +1,12 @@
 ---
 id: 529
-asset_id: 718
 title: 'The human side of sustainability: looking at the demographic trends of Turin'
 alias: human-side-sustainability-looking-demographic-trends-turin
-category: 30
 created: '2023-10-10 22:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article looking at demographic trends data about Turin, and discussing
-  what this potentially implies in terms of impacts and repositioning of the town
 word_count_net: 3352
 ---
 

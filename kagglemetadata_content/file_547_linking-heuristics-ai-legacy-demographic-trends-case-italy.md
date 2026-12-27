@@ -1,21 +1,12 @@
 ---
 id: 547
-asset_id: 736
 title: Linking heuristics, AI, legacy, and... demographic trends - the case of Italy
 alias: linking-heuristics-ai-legacy-demographic-trends-case-italy
-category: 18
 created: '2024-02-22 17:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about looking systemically at transformation, looking at lessons
-  from past cases, and integrating AI toward a path on a data-centric society that
-  is aligned with demographic trends
 word_count_net: 10582
 ---
 

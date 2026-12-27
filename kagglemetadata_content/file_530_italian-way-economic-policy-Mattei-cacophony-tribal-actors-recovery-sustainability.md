@@ -1,22 +1,13 @@
 ---
 id: 530
-asset_id: 719
 title: 'The Italian way to economic policy: from Mattei to a cacophony of tribal actors
   #recovery #sustainability'
 alias: italian-way-economic-policy-Mattei-cacophony-tribal-actors-recovery-sustainability
-category: 11
 created: '2023-10-28 10:35:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the Italian decision-making approach used in economic
-  policy, from the 1950s to more recent times, discussing the Turin case and how a
-  tribal society is (un)able to cope with and survive in the XXI century
 word_count_net: 7038
 ---
 

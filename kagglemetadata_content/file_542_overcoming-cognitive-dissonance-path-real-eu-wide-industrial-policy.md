@@ -1,21 +1,12 @@
 ---
 id: 542
-asset_id: 731
 title: Overcoming cognitive dissonance on the path to a real EU-wide industrial policy
 alias: overcoming-cognitive-dissonance-path-real-eu-wide-industrial-policy
-category: 11
 created: '2024-01-21 22:10:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about European Union industrial policy as a potential future
-  shared whole, sharing cases about thinking systemically in 2024, and how COVID impacted,
-  and the path to 2030
 word_count_net: 8023
 ---
 

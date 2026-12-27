@@ -1,22 +1,12 @@
 ---
 id: 523
-asset_id: 712
 title: Enablers vs. extractors - shifting the airpods social model toward value generation
 alias: enablers-extractors-shifting-airpods-social-model-toward-value-generation
-category: 18
 created: '2023-09-08 23:55:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about value generation, starting with a section remembering
-  the change in Italy in September 1943, and moving discussing concepts about oversight,
-  value extraction vs. value generation, and lessons learned from the tulip mania
-  of few centuries ago
 word_count_net: 6844
 ---
 

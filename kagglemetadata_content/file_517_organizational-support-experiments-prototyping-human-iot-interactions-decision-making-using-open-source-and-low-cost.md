@@ -1,22 +1,13 @@
 ---
 id: 517
-asset_id: 706
 title: 'Organizational Support 07: Experiments in prototyping human-IoT interactions
   in decision-making using open source and low-cost'
 alias: organizational-support-experiments-prototyping-human-iot-interactions-decision-making-using-open-source-and-low-cost
-category: 31
 created: '2023-08-08 22:50:00'
 modified: '2023-08-09 07:30:00'
 version: 3
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Organizational Support;
 id_previous: 0
 id_next: 0
-key_excerpt: An article within the Organizational Support series, i.e. sharing pragmatic
-  approaches to reuse lessons learned, or using products/services as case studies
-  to inspire reuses
 word_count_net: 4477
 ---
 

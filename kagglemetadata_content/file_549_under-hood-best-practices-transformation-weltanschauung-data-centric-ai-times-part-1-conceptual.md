@@ -1,21 +1,13 @@
 ---
 id: 549
-asset_id: 738
 title: 'Under the hood: best practices, transformation, and Weltanschauung in data-centric
   and AI times- part 1 conceptual'
 alias: under-hood-best-practices-transformation-weltanschauung-data-centric-ai-times-part-1-conceptual
-category: 18
 created: '2024-03-10 23:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 554
-key_excerpt: A two-parts article about the conceptual and structural side of becoming
-  data-centric
 word_count_net: 4989
 ---
 

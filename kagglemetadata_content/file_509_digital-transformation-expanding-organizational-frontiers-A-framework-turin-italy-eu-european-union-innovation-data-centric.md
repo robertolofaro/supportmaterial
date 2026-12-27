@@ -1,22 +1,13 @@
 ---
 id: 509
-asset_id: 698
 title: 'Digital transformation and expanding organizational frontiers - part A: framework
   #Turin #Italy #EU #innovation #data #centric'
 alias: digital-transformation-expanding-organizational-frontiers-A-framework-turin-italy-eu-european-union-innovation-data-centric
-category: 11
 created: '2023-05-15 20:00:00'
 modified: '2023-06-01 20:45:00'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 510
-key_excerpt: A two-parts article about the concept and framework of repositioning
-  a territory, focusing on Turin, Italy, and European Union cases, and the components
-  of change
 word_count_net: 5502
 ---
 

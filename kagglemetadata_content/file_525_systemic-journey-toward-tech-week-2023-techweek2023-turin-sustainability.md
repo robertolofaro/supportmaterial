@@ -1,21 +1,12 @@
 ---
 id: 525
-asset_id: 714
 title: 'A systemic journey toward TechWeek2023 in Turin: 1 of 4 - sustainability'
 alias: systemic-journey-toward-tech-week-2023-techweek2023-turin-sustainability
-category: 11
 created: '2023-09-20 13:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 526
-key_excerpt: A four-parts article sharing consideration from a systemic perspective
-  while preparing for the TechWeek2023 in Turin, across sustainability technology
-  society, to finally close on connecting the dots
 word_count_net: 6661
 ---
 

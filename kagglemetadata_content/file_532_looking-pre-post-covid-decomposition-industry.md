@@ -1,21 +1,12 @@
 ---
 id: 532
-asset_id: 721
 title: 'Looking at pre- and post-COVID : decomposition by industry'
 alias: looking-pre-post-covid-decomposition-industry
-category: 30
 created: '2023-11-03 23:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about an ongoing data project about companies listed on the
-  Italian stock exchange Borsa Italiana, pre- and post-COVID, this time focusing on
-  the decomposition by industry
 word_count_net: 3294
 ---
 

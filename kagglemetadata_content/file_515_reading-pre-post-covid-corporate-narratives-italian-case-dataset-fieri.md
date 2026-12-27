@@ -1,22 +1,13 @@
 ---
 id: 515
-asset_id: 704
 title: 'Reading pre- and post-COVID corporate narratives, the Italian case: a dataset
   in fieri'
 alias: reading-pre-post-covid-corporate-narratives-italian-case-dataset-fieri
-category: 30
 created: '2023-07-26 14:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about an ongoing data project (partially already released
-  since 2022 on Kaggle) looking at the impacts of COVID through the balance sheets
-  of companies listed on Borsa Italiana (which are not necessarily just Italian companies)
 word_count_net: 1847
 ---
 

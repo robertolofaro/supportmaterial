@@ -1,20 +1,12 @@
 ---
 id: 552
-asset_id: 741
 title: European Parliament and Regional Election 2019
 alias: european-parliament-regional-elections-2019
-category: 2
 created: '2023-03-13 18:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 0
-key_excerpt: A page presenting a series of articles about the 2019 regional and European
-  Parliament elections in Italy
 word_count_net: 94
 ---
 

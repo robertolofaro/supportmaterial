@@ -1,20 +1,12 @@
 ---
 id: 521
-asset_id: 710
 title: Efficient organizational continuous learning
 alias: efficient-organizational-continuous-learning
-category: 18
 created: '2023-08-15 23:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the evolution needed in continuous learning within organizations,
-  to adapt to a more flexible workforce, starting from a concept about Pavlovian reflexes
 word_count_net: 2968
 ---
 

@@ -1,19 +1,12 @@
 ---
 id: 550
-asset_id: 739
 title: Elections, elections, ...
 alias: elections-elections
-category: 2
 created: '2024-03-13 18:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 0
-key_excerpt: A page listing all the series of articles about elections
 word_count_net: 452
 ---
 

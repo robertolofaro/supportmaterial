@@ -1,21 +1,12 @@
 ---
 id: 528
-asset_id: 717
 title: 'A systemic journey toward TechWeek2023 in Turin: 4 of 4 - connecting the dots'
 alias: systemic-journey-toward-tech-week-2023-techweek2023-turin-connecting-dots
-category: 11
 created: '2023-10-07 18:25:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 527
 id_next: 0
-key_excerpt: A four-parts article sharing consideration from a systemic perspective
-  while preparing for the TechWeek2023 in Turin, across sustainability technology
-  society, to finally close on connecting the dots
 word_count_net: 7346
 ---
 

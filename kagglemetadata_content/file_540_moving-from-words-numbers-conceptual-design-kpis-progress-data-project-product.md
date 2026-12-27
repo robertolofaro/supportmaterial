@@ -1,21 +1,12 @@
 ---
 id: 540
-asset_id: 729
 title: 'Moving from words to numbers: conceptual design of KPIs / progress on a data-project/data-product'
 alias: moving-from-words-numbers-conceptual-design-kpis-progress-data-project-product
-category: 30
 created: '2024-01-02 23:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article an ongoing data project and the release of an associated dataset
-  on Kaggle, on companies listed on the Italian stock exchange Borsa Italiana as represented
-  by their annual reports pre- and post-COVID
 word_count_net: 2466
 ---
 

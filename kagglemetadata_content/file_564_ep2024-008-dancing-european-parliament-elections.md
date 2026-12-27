@@ -1,21 +1,12 @@
 ---
 id: 564
-asset_id: 753
 title: 'EP2024_008: Dancing - #European #Parliament #elections'
 alias: ep2024-008-dancing-european-parliament-elections
-category: 11
 created: '2024-07-12 22:54:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2024;'
 id_previous: 563
 id_next: 565
-key_excerpt: A multi-part article focused on the preparation, execution, and aftermath
-  of the European Parliament elections of 2024
 word_count_net: 1609
 ---
 

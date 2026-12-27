@@ -1,20 +1,12 @@
 ---
 id: 551
-asset_id: 740
 title: Elezioni amministrative 2016 in Torino
 alias: elezioni-amministrative-2016-in-turin-torino
-category: 2
 created: '2023-03-13 18:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 0
-key_excerpt: A page presenting a series of articles about the 2016 local elections
-  in Turin
 word_count_net: 120
 ---
 

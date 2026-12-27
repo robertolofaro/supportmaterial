@@ -1,21 +1,12 @@
 ---
 id: 516
-asset_id: 705
 title: Market failure, State remedy, and citizenship in a data-centric society
 alias: market-failure-state-remedy-citizenship-data-centric-society
-category: 11
 created: '2023-08-02 15:03:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the relationship between market and State from a citizen's
-  perspective, considering that we are moving toward a data-centric society, and referencing
-  the Italian Constitution on the roles of citizens
 word_count_net: 12329
 ---
 

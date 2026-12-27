@@ -1,22 +1,13 @@
 ---
 id: 531
-asset_id: 720
 title: 'Organizational Support 08: blending physical and digital- starting with an
   existing need'
 alias: organizational-support-blending-physical-digital-starting-existing-need
-category: 31
 created: '2023-10-29 21:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Organizational Support;
 id_previous: 0
 id_next: 0
-key_excerpt: An article within the Organizational Support series, i.e. sharing pragmatic
-  approaches to reuse lessons learned, or using products/services as case studies
-  to inspire reuses
 word_count_net: 3558
 ---
 

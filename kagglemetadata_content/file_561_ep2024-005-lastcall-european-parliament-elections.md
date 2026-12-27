@@ -1,21 +1,12 @@
 ---
 id: 561
-asset_id: 750
 title: 'EP2024_005: Last call - #European #Parliament #elections'
 alias: ep2024-005-lastcall-european-parliament-elections
-category: 11
 created: '2024-05-31 20:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2024;'
 id_previous: 560
 id_next: 562
-key_excerpt: A multi-part article focused on the preparation, execution, and aftermath
-  of the European Parliament elections of 2024
 word_count_net: 1776
 ---
 

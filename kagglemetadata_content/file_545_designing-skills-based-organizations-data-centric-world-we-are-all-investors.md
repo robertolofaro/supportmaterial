@@ -1,20 +1,12 @@
 ---
 id: 545
-asset_id: 734
 title: 'Designing skills-based organizations in a data-centric world: we are all investors'
 alias: designing-skills-based-organizations-data-centric-world-we-are-all-investors
-category: 18
 created: '2024-02-07 17:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article that is really about writing the new version of my QuPlan
-  2015 book, and what's coming next in data-centric
 word_count_net: 5959
 ---
 

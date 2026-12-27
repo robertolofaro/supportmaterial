@@ -1,21 +1,13 @@
 ---
 id: 539
-asset_id: 728
 title: 'Business, policy, audiences in a data-centric society: the case of non-profit
   investments'
 alias: business-policy-audiences-data-centric-society-case-non-profit-investments
-category: 18
 created: '2023-12-28 22:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 538
 id_next: 0
-key_excerpt: A three-parts informal article series (different sections), this part
-  about the business side
 word_count_net: 9196
 ---
 

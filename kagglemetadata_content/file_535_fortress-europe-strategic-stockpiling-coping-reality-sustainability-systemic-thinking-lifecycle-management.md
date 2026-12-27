@@ -1,22 +1,13 @@
 ---
 id: 535
-asset_id: 724
 title: 'Fortress Europe, strategic stockpiling, and coping with reality #sustainability
   #systemic #thinking #lifecycle #management'
 alias: fortress-europe-strategic-stockpiling-coping-reality-sustainability-systemic-thinking-lifecycle-management
-category: 18
 created: '2023-11-23 13:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article discussing some concepts about the European Union defense
-  posture including an industrial policy perspective, and starting from sharing feed-back
-  from webinars adn events
 word_count_net: 3952
 ---
 

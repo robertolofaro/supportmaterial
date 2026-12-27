@@ -1,21 +1,12 @@
 ---
 id: 566
-asset_id: 755
 title: 'EP2024_010: Preparing2 - #European #Parliament #elections'
 alias: ep2024-010-preparing2-european-parliament-elections
-category: 11
 created: '2024-08-11 23:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2024;'
 id_previous: 565
 id_next: 567
-key_excerpt: A multi-part article focused on the preparation, execution, and aftermath
-  of the European Parliament elections of 2024
 word_count_net: 2395
 ---
 

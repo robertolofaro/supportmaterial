@@ -1,21 +1,12 @@
 ---
 id: 543
-asset_id: 732
 title: 'Change Vs Tinkering - evolving data centric project, program, portfolio frameworks '
 alias: change-vs-tinkering-evolving-data-centric-project-program-portfolio-frameworks
-category: 18
 created: '2024-01-26 15:35:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article differentiating change from mere adjusting, and the role of
-  information both in terms of neutrality and contextualization, with the role played
-  by collective learning, and a brief discussion on the gamification of social change
 word_count_net: 4861
 ---
 

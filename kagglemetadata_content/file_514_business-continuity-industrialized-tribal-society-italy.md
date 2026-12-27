@@ -1,22 +1,12 @@
 ---
 id: 514
-asset_id: 703
 title: 'Business continuity in an industrialized tribal society #Italy'
 alias: business-continuity-industrialized-tribal-society-italy
-category: 11
 created: '2023-07-21 08:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about uncertainty and information as part of the cultural
-  side of industrialization, and how tribal tinkering influencing law-making in Italy
-  extends to more than the usual lobbying, and its side-effects- starting from quoting
-  an article on Jstor referencing Polybius for the beginnings of Roman Naval Power
 word_count_net: 3010
 ---
 

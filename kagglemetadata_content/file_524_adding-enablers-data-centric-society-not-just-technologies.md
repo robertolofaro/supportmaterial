@@ -1,21 +1,12 @@
 ---
 id: 524
-asset_id: 713
 title: 'Adding enablers to a data-centric society: it is not just about technologies'
 alias: adding-enablers-data-centric-society-not-just-technologies
-category: 11
 created: '2023-09-12 17:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: 'An article about enabling a data-centric society through capabilities
-  building, looking at the current status of the Italian digital transformation, and
-  reusing lessons learned '
 word_count_net: 5691
 ---
 

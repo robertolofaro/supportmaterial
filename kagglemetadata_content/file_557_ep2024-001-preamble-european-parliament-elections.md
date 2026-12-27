@@ -1,21 +1,12 @@
 ---
 id: 557
-asset_id: 746
 title: 'EP2024_001: Preamble - #European #Parliament #elections'
 alias: ep2024-001-preamble-european-parliament-elections
-category: 11
 created: '2024-04-01 07:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2024;'
 id_previous: 555
 id_next: 558
-key_excerpt: A multi-part article focused on the preparation, execution, and aftermath
-  of the European Parliament elections of 2024
 word_count_net: 1970
 ---
 

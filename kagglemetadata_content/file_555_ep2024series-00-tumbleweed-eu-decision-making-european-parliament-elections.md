@@ -1,21 +1,12 @@
 ---
 id: 555
-asset_id: 744
 title: EP2024Series_00 The tumbleweed of EU decision-making European Parliament elections
 alias: ep2024series-00-tumbleweed-eu-decision-making-european-parliament-elections
-category: 11
 created: '2024-03-17 14:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; European Parliament and Regional
-  Election 2024;'
 id_previous: 0
 id_next: 557
-key_excerpt: A multi-part article focused on the preparation, execution, and aftermath
-  of the European Parliament elections of 2024
 word_count_net: 4111
 ---
 

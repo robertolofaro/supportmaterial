@@ -1,21 +1,13 @@
 ---
 id: 548
-asset_id: 737
 title: BookBlog20240303 Converging data products, projects, and publications- a progress
   report
 alias: 20240303-converging-data-products-projects-publications-progress-report
-category: 15
 created: '2024-03-03 22:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 537
 id_next: 586
-key_excerpt: A book writing article sharing some lessons learned while building data
-  products accessible via this website
 word_count_net: 3567
 ---
 

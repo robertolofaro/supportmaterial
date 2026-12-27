@@ -1,21 +1,13 @@
 ---
 id: 533
-asset_id: 722
 title: 'Of reforms and cultural / organizational change in politics and society #Italy
   #EU #business'
 alias: reforms-cultural-organizational-change-politics-society-italy-eu-business
-category: 18
 created: '2023-11-06 23:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about cultural and organizational change in Italy, both in
-  politics, society, and business, focused on reforms
 word_count_net: 4646
 ---
 

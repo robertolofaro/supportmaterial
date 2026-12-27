@@ -1,22 +1,13 @@
 ---
 id: 522
-asset_id: 711
 title: 'Accelerating European Union rights integration: from directive- to regulation-based
   harmonization (with cameos since 1990s)'
 alias: accelerating-eu-european-union-rights-integration-from-directive-regulation-based-harmonization-cameos-since-1990s
-category: 11
 created: '2023-08-24 15:53:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about bridging the democratic deficit of the European Union,
-  looking at specific cases about politicians, harmonization since the 1990s, with
-  some proposals for change
 word_count_net: 8993
 ---
 

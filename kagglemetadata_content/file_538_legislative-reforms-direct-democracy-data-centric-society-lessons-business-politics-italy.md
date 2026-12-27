@@ -1,23 +1,13 @@
 ---
 id: 538
-asset_id: 727
 title: 'Legislative reforms and direct democracy in a data-centric society: lessons
   from business and politics in Italy'
 alias: legislative-reforms-direct-democracy-data-centric-society-lessons-business-politics-italy
-category: 11
 created: '2023-12-19 23:10:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 537
 id_next: 539
-key_excerpt: A three-parts informal article series (different sections), this part
-  about the links between law-making and data democracy in a data-centric context,
-  sharing lessons from business and politics in Italy, looking again at the Italian
-  Constitution but in evolutionary terms
 word_count_net: 10584
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 536
-asset_id: 725
 title: 'Converting an issue and a need into an opportunity: the Turin case'
 alias: converting-issue-need-opportunity-turin-case
-category: 11
 created: '2023-11-28 13:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about (again) turning a crisis and an issue into an opportunity
-  to reposition a former company town, Turin
 word_count_net: 7946
 ---
 

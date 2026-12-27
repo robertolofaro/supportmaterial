@@ -1,24 +1,13 @@
 ---
 id: 512
-asset_id: 701
 title: '#sustainability after #COVID and beyond #NextGenerationEU: #compliance and
   fostering an #ecosystem - with notes and links on #Turin #Italy #EU'
 alias: sustainability-after-covid-beyond-next-generation-eu-nextgenerationeu-compliance-fostering-ecosystem-notes-links-turin-italy-eu
-category: 11
 created: '2023-06-29 22:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article starting by the definition of Linkedin of my profile as talking
-  about data banking business automotive nextgenerationeu, and moving cultural references
-  while sharing links to material to rethink compliance starting from a geopolitical
-  perspective, and looking at the IFRS case, with a discussion about Italy and Turin
-  potential
 word_count_net: 8507
 ---
 

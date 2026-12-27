@@ -1,21 +1,13 @@
 ---
 id: 511
-asset_id: 700
 title: "BookBlog20230609 Testing the ground on a different approach and a public service\
   \ announce on Turin\r\n"
 alias: 20230609-testing-ground-different-approach-public-service-announce-Turin
-category: 15
 created: '2023-06-09 23:57:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 453
 id_next: 537
-key_excerpt: A book writing article on the publishing material being released and
-  its distribution channels
 word_count_net: 4736
 ---
 
