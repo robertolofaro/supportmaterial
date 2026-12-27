@@ -1,22 +1,14 @@
 ---
 id: 481
-asset_id: 670
 title: "Going practical: contextualizing the #Quirinale #Treaty and sketching a way\
   \ forward during a government crisis  #Italy #France #NextGenerationEU #PNRR #SDG\r\
   \n"
 alias: going-practical-contextualizing-quirinale-treaty-sketching-way-forward-during-government-crisis-italy-france-next-generation-eu-nextgenerationeu-pnrr-sdg
-category: 11
 created: '2022-07-21 14:25:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the Quirinale Treaty between France and Italy and its
-  past, present, future potential
 word_count_net: 7396
 ---
 

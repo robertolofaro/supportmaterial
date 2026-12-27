@@ -1,20 +1,12 @@
 ---
 id: 456
-asset_id: 645
 title: 'Another step ahead/05 2021-08-19 #Italy #Government #COVID19 #NextGenerationEU'
 alias: another-step-ahead-05-2021-08-19-italy-government-covid19-nextgenerationeu-next-generation-eu
-category: 30
 created: '2021-08-19 18:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 444
 id_next: 0
-key_excerpt: A five-parts article on NextGenerationEU in Italy that started as commentary
-  on online posts, and then followed the evolution of Italian Government approaches
 word_count_net: 3389
 ---
 

@@ -1,19 +1,12 @@
 ---
 id: 446
-asset_id: 635
 title: 'Going smart: intermezzo on the future of compliance and regulation'
 alias: going-smart-intermezzo-future-compliance-regulation
-category: 18
 created: '2021-05-30 16:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 437
 id_next: 447
-key_excerpt: An article linking different series of articles about Going smart
 word_count_net: 9225
 ---
 

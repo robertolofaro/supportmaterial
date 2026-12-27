@@ -1,20 +1,12 @@
 ---
 id: 487
-asset_id: 676
 title: 'change and harmonization vs. assimilation #nextgenerationeu #data #culture'
 alias: change-harmonization-assimilation-next-generation-eu-nextgenerationeu-data-culture
-category: 18
 created: '2022-09-08 16:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the dynamics of change and its frameworking, using NextGenerationEU
-  as an organizational change case
 word_count_net: 4967
 ---
 

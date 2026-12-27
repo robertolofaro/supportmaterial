@@ -1,20 +1,12 @@
 ---
 id: 497
-asset_id: 686
 title: 'data-centric human capital and policy sustainability: part 1- the context'
 alias: data-centric-human-capital-policy-sustainability-part-1-context
-category: 18
 created: '2022-10-28 08:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 498
-key_excerpt: A two-parts article on altering organizational approaches in a data-centric
-  future, focusing firs ton the context and then on the process
 word_count_net: 6238
 ---
 

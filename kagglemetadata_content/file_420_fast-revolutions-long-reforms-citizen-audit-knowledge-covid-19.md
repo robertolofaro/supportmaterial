@@ -1,20 +1,12 @@
 ---
 id: 420
-asset_id: 608
 title: 'Fast revolutions, long reforms: citizen audit and knowledge after COVID-19'
 alias: fast-revolutions-long-reforms-citizen-audit-knowledge-covid-19
-category: 30
 created: '2020-07-12 11:25:48'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the concept of citizen audit revisited after the COVID
-  crisis
 word_count_net: 3774
 ---
 

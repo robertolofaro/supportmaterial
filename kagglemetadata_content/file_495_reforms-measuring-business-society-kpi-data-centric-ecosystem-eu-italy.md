@@ -1,22 +1,13 @@
 ---
 id: 495
-asset_id: 684
 title: 'reforms and measuring business and society: #KPIs in a #data - #centric #ecosystem
   #EU #Italy'
 alias: reforms-measuring-business-society-kpi-data-centric-ecosystem-eu-italy
-category: 11
 created: '2022-10-08 23:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the measurement concept linked to reforms within the
-  European Union, and KPIs in business, society, the forthcoming data-centric ecosystem
-  and, of course, how Italy is approaching it
 word_count_net: 4581
 ---
 

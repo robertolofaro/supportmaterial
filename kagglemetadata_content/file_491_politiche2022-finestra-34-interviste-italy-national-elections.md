@@ -1,19 +1,12 @@
 ---
 id: 491
-asset_id: 680
 title: 'politiche2022_05: una finestra di 34 interviste #Italy #national #elections'
 alias: politiche2022-finestra-34-interviste-italy-national-elections
-category: 11
 created: '2022-09-23 11:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; Politiche 2022;'
 id_previous: 490
 id_next: 493
-key_excerpt: An article series about the 2022 Italian national elections
 word_count_net: 3325
 ---
 

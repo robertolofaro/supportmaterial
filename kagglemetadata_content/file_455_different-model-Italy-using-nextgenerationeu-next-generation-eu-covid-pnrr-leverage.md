@@ -1,20 +1,12 @@
 ---
 id: 455
-asset_id: 644
 title: 'A different model of #Italy - using #NextGenerationEU, #COVID, #PNRR as #leverage'
 alias: different-model-Italy-using-nextgenerationeu-next-generation-eu-covid-pnrr-leverage
-category: 11
 created: '2021-08-17 07:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about using the NextGenerationEU funding delivered for the
-  national plan PNRR to generate real change in Italy
 word_count_net: 3593
 ---
 

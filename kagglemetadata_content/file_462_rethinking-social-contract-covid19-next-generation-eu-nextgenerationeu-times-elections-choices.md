@@ -1,21 +1,13 @@
 ---
 id: 462
-asset_id: 651
 title: 'Rethinking the social contract in #COVID19 and #NextGenerationEU times - elections
   and choices'
 alias: rethinking-social-contract-covid19-next-generation-eu-nextgenerationeu-times-elections-choices
-category: 11
 created: '2021-11-20 13:35:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article on further impacts of COVID and Italy's national plan as well
-  as NextGenerationEU on the relationship between citizens and State
 word_count_net: 2267
 ---
 

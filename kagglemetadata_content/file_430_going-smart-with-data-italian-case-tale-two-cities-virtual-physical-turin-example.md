@@ -1,21 +1,13 @@
 ---
 id: 430
-asset_id: 618
 title: 'Going smart (with data): the Italian case - a tale of two cities, virtual
   and physical - Turin example'
 alias: going-smart-with-data-italian-case-tale-two-cities-virtual-physical-turin-example
-category: 18
 created: '2020-11-20 15:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 429
 id_next: 431
-key_excerpt: A multi-part article about introducing smart city approaches within the
-  Italian context, using examples notably about Turin and the automotive industry
 word_count_net: 6541
 ---
 

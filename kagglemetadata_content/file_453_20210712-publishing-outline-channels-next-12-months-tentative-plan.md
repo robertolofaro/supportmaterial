@@ -1,21 +1,13 @@
 ---
 id: 453
-asset_id: 642
 title: 'BookBlog20210712 Publishing outline and channels for the next 12 months: a
   tentative plan'
 alias: 20210712-publishing-outline-channels-next-12-months-tentative-plan
-category: 15
 created: '2021-07-12 21:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 443
 id_next: 511
-key_excerpt: A book writing article about guidelines for publication over the next
-  12 months
 word_count_net: 4356
 ---
 

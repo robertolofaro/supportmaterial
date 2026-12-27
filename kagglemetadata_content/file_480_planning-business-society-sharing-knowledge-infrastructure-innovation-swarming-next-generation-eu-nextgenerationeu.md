@@ -1,21 +1,13 @@
 ---
 id: 480
-asset_id: 669
 title: 'Planning a business, planning a society - #sharing #knowledge #infrastructure
   and #innovation #swarming #NextGenerationEU '
 alias: planning-business-society-sharing-knowledge-infrastructure-innovation-swarming-next-generation-eu-nextgenerationeu
-category: 11
 created: '2022-06-05 12:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about war, industrial policy, business planning, and of course
-  Turin future
 word_count_net: 5862
 ---
 

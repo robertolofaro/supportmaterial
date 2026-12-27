@@ -1,22 +1,13 @@
 ---
 id: 502
-asset_id: 691
 title: 'Year end and implement(ing) sustainable reforms in a tribal society #PNRR
   #NextGenerationEU #RRF'
 alias: year-end-and-implementing-sustainable-reforms-in-a-tribal-society-pnrr-next-generation-eu-nextgenerationeu-recovery-resilience-facility-rrf
-category: 30
 created: '2022-12-31 20:00:00'
 modified: '2022-12-31 20:00:00'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article to summarize the year and share consideration on implementing
-  reforms within a country struggling to retain its tribal structure while integrating
-  within the European Union approach forced through NextGenerationEU
 word_count_net: 2782
 ---
 

@@ -1,21 +1,13 @@
 ---
 id: 447
-asset_id: 636
 title: 'Going smart: financial industry and our data-centric future turning systemic
   post-COVID19 #NextGenerationEU'
 alias: going-smart-financial-industry-our-data-centric-future-turning-systemic-post-covid19-nextgenerationeu-next-generation-eu
-category: 18
 created: '2021-06-04 22:22:00'
 modified: '2021-06-05 07:35:00'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 446
 id_next: 0
-key_excerpt: An article applying the concept of the Going smart series to the financial
-  industry
 word_count_net: 3043
 ---
 

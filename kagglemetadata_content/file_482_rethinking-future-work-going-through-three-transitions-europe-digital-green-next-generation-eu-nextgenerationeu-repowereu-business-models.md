@@ -1,22 +1,13 @@
 ---
 id: 482
-asset_id: 671
 title: 'Rethinking the future of work while going through the three transitions in
   Europe #digital #green #NextGenerationEU #repowerEU #business #models'
 alias: rethinking-future-work-going-through-three-transitions-europe-digital-green-next-generation-eu-nextgenerationeu-repowereu-business-models
-category: 18
 created: '2022-07-24 12:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the ongoing transitions within the European Union and
-  their overall context, the future of work, and the twin transitions (neither the
-  digital nor the green)
 word_count_net: 4261
 ---
 

@@ -1,21 +1,13 @@
 ---
 id: 435
-asset_id: 624
 title: Intelligent cut and trust toward a systemically sustainable NextGenerationEU
   in Italy
 alias: intelligent-cut-trust-toward-systemically-sustainable-nextgenerationeu-next-generation-eu-italy
-category: 11
 created: '2021-02-05 21:30:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about AI and implementing NextGenerationEU in Italy in a sustainable
-  way
 word_count_net: 4136
 ---
 

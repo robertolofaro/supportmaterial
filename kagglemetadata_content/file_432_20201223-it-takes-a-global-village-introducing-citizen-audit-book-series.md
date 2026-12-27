@@ -1,21 +1,13 @@
 ---
 id: 432
-asset_id: 621
 title: BookBlog20201223 It takes a (global) village - introducing the CitizenAudit
   book series
 alias: 20201223-it-takes-a-global-village-introducing-citizen-audit-book-series
-category: 15
 created: '2020-12-23 15:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 384
 id_next: 443
-key_excerpt: A book writing article, presenting the citizen audit book series and
-  its first volume
 word_count_net: 2038
 ---
 

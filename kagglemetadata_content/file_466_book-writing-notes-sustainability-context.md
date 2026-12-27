@@ -1,21 +1,12 @@
 ---
 id: 466
-asset_id: 655
 title: Book writing notes on sustainability and its context
 alias: book-writing-notes-sustainability-context
-category: 11
 created: '2022-01-05 22:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: A book writing article sharing notes about sustainability, UN SDGs, related
-  datasets published on Kaggle, and concepts about Italian national and local (Turin)
-  politics
 word_count_net: 4345
 ---
 

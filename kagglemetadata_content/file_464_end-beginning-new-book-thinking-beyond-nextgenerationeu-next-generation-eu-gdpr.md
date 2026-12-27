@@ -1,21 +1,13 @@
 ---
 id: 464
-asset_id: 653
 title: 'The end of the beginning - a new book and thinking beyond #NextGenerationEU
   and #GDPR'
 alias: end-beginning-new-book-thinking-beyond-nextgenerationeu-next-generation-eu-gdpr
-category: 11
 created: '2021-12-31 17:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: A book writing article about a new book, GDPR, and Italy's national plan
-  PNRR
 word_count_net: 3302
 ---
 

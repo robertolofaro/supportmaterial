@@ -1,22 +1,13 @@
 ---
 id: 468
-asset_id: 657
 title: 'Taking sides: a couple of thousand of years of tribal bipartisanship- lessons
   from #Italy to the #European #Union'
 alias: taking-sides-couple-thousand-years-tribal-bipartisanship-lessons-italy-european-union
-category: 11
 created: '2022-01-24 07:35:00'
 modified: '2022-01-16 08:45:00'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about some lessons learned by observing and studying social
-  culture elements from Italy that could be useful within the evolution of the European
-  Union
 word_count_net: 5103
 ---
 

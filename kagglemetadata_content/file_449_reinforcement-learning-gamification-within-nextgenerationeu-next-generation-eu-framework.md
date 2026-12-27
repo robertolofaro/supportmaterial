@@ -1,20 +1,12 @@
 ---
 id: 449
-asset_id: 638
 title: 'Reinforcement learning and gamification within the #NextGenerationEU framework'
 alias: reinforcement-learning-gamification-within-nextgenerationeu-next-generation-eu-framework
-category: 18
 created: '2021-06-19 22:22:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article discussing some conceptual elements of the checks and balances
-  within the NextGenerationEU framework
 word_count_net: 7723
 ---
 

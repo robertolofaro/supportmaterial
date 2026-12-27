@@ -1,22 +1,13 @@
 ---
 id: 448
-asset_id: 628
 title: 'A visual journey: from #NextGenerationEU to #PNRR (piano nazionale ripresa
   e resilienza) to #NextGenerationItalia - part 2'
 alias: visual-journey-nextgenerationeu-next-generation-eu-italia-pnrr-nextgenerationitalia-part-2
-category: 30
 created: '2021-06-09 20:00:00'
 modified: '2021-04-26 09:30:00'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 439
 id_next: 0
-key_excerpt: An article about the first release of funding for the PNRR from funding
-  associated with the NextGenerationEU, and presents a visual summary of the journey
-  from concept to initial disbursement
 word_count_net: 1087
 ---
 

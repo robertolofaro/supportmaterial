@@ -1,21 +1,12 @@
 ---
 id: 479
-asset_id: 668
 title: 'Let''s be serious about European Union integration and its future #NextGenerationEU '
 alias: let-be-serious-about-european-union-integration-its-future-next-generation-eu-pnrr-nextgenerationeu
-category: 11
 created: '2022-05-24 21:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the future of European Union after the NextGenerationEU
-  funding will end, and some industrial policy consequences of the proposed Ukraine
-  reconstruction approach
 word_count_net: 2956
 ---
 

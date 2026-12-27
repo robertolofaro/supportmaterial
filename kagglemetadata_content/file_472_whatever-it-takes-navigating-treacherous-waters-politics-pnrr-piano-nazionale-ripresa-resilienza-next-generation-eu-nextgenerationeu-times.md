@@ -1,21 +1,13 @@
 ---
 id: 472
-asset_id: 661
 title: 'Whatever it takes- #navigating the treacherous waters of #politics in #PNRR
   and #NextGenerationEU times'
 alias: whatever-it-takes-navigating-treacherous-waters-politics-pnrr-piano-nazionale-ripresa-resilienza-next-generation-eu-nextgenerationeu-times
-category: 11
 created: '2022-02-26 12:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about change and politics, and some processes inherent to
-  cultural change
 word_count_net: 6521
 ---
 

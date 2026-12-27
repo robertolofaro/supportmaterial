@@ -1,20 +1,12 @@
 ---
 id: 434
-asset_id: 623
 title: For a forward-looking NextGenerationEU based on UN SDGs in Italy
 alias: forward-looking_nextgenerationeu-next-generation-eu-un-sdg-italy
-category: 24
 created: '2021-01-31 13:00:00'
 modified: '2021-01-31 13:00:00'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Data Democracy;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about NextGenerationEU and UN SDGs and the positioning of
-  Italy, sharing data sources for further reading
 word_count_net: 1614
 ---
 

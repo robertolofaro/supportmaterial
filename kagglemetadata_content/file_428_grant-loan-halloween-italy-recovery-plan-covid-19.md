@@ -1,21 +1,12 @@
 ---
 id: 428
-asset_id: 616
 title: Grant or loan? The Halloween of Italy Recovery Plan COVID19
 alias: grant-loan-halloween-italy-recovery-plan-covid-19
-category: 30
 created: '2020-10-30 20:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the common misunderstanding in Italy on what really
-  implies "grant" or "loan" within the context of the European Recovery and Resilience
-  Facility and the associated Italian PNRR
 word_count_net: 5522
 ---
 

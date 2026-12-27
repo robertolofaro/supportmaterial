@@ -1,20 +1,12 @@
 ---
 id: 463
-asset_id: 652
 title: 'Moving ahead- the narrative of political change #Italy #France #EU #integration'
 alias: moving-ahead-narrative-political-change-italy-france-eu-european-union-integration
-category: 11
 created: '2021-12-17 22:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article starting from the Quirinale Treaty between France and Rome,
-  and discussing the Italian Constitution evolution from the Costituente
 word_count_net: 5329
 ---
 

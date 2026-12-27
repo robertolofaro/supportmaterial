@@ -1,21 +1,13 @@
 ---
 id: 496
-asset_id: 685
 title: 'Not only blockchain: financial data disintermediation and transparency, as
   continuous risk monitoring democratization'
 alias: not-only-blockchain-financial-data-disintermediation-transparency-continuous-risk-monitoring-democratization
-category: 30
 created: '2022-10-20 11:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article on data, data ownership, data traceability, and data custodians,
-  discussing examples on transparency and data visibility in Italy
 word_count_net: 2652
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 475
-asset_id: 664
 title: The Phoenix town Turin PNRR NextGenerationEU transition
 alias: phoenix-town-turin-pnrr-next-generation-eu-nextgenerationeu-transition
-category: 30
 created: '2022-03-20 19:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about repositioning Turin during a transition phase, starting
-  with references to a 2015 article
 word_count_net: 4262
 ---
 

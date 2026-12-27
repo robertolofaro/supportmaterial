@@ -1,20 +1,13 @@
 ---
 id: 421
-asset_id: 609
 title: 'Recovery plan and Legge 77/2020: a tale of two worlds- converging #EU and
   #Italy'
 alias: recovery-plan-and-legge-77-2020-a-tale-of-two-worlds-converging-eu-and-italy
-category: 30
 created: '2020-07-31 15:50:02'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article commenting an Italian law and its structure
 word_count_net: 5539
 ---
 

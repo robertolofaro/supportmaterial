@@ -1,20 +1,13 @@
 ---
 id: 490
-asset_id: 677
 title: 'politiche2022_04: il dopo elezioni &egrave; gi&agrave; iniziato #Italy #national
   #elections'
 alias: politiche2022-dopo-elezioni-gia-iniziato
-category: 11
 created: '2022-09-17 09:00:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; Politiche 2022;'
 id_previous: 488
 id_next: 491
-key_excerpt: An article series about the 2022 Italian national elections
 word_count_net: 4299
 ---
 

@@ -1,20 +1,13 @@
 ---
 id: 445
-asset_id: 634
 title: 'Amministrative 2021/00- introducing - politics in Italy in the era of #COVID19
   #NextGenerationEU #PNRR'
 alias: amministrative-2021-00-introducing-politics-in-Italy-in-the-era-of-COVID19-next-generation-eu-nextgenerationeu-pnrr
-category: 11
 created: '2021-05-27 10:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the 2021 local elections in Italy
 word_count_net: 4623
 ---
 

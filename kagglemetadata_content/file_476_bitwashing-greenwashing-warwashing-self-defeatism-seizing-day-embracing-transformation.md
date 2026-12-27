@@ -1,22 +1,13 @@
 ---
 id: 476
-asset_id: 665
 title: 'bitwashing, greenwashing, warwashing: the self-defeatism of seizing the day
   vs. embracing transformation'
 alias: bitwashing-greenwashing-warwashing-self-defeatism-seizing-day-embracing-transformation
-category: 18
 created: '2022-03-27 23:15:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about our current adoption of regulatory, technological, social
-  trends in form more than in function, and its structural consequences, looking also
-  at the example of Italy
 word_count_net: 4914
 ---
 

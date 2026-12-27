@@ -1,23 +1,13 @@
 ---
 id: 426
-asset_id: 614
 title: 'Seizing the industrial policy opportunity: competence centers and recovery
   plan in Italy - thinking systemically'
 alias: seizing-industrial-policy-opportunity-competence-centers-recovery-plan-italy-thinking-systemically
-category: 30
 created: '2020-09-12 18:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about Italy, industrial policy, and a new trend for competence
-  centers under the post-COVID recovery plan, and the need to think systemically,
-  discussing some specific cases, including the AI competence center for manufacturing
-  in Turin
 word_count_net: 4198
 ---
 

@@ -1,21 +1,12 @@
 ---
 id: 471
-asset_id: 660
 title: Spilling the tea and narratives - business, technology, politics converging
 alias: spilling-tea-narratives-business-technology-politics-converging
-category: 18
 created: '2022-02-20 08:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the local obsession in Italy for gossiping in our data-centric
-  times, and how this affect politics, sharing a short sci-fi story that released
-  (and registered with WGA) while living in Brussels
 word_count_net: 3743
 ---
 

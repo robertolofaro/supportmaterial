@@ -1,21 +1,13 @@
 ---
 id: 469
-asset_id: 658
 title: 'What''s next - healing #Italy within the #European #Union #PNRR #NextGenerationEU
   #President'
 alias: what-next-healing-italy-european-union-pnrr-piano-nazionale-ripresa-resilienza-next-generation-eu-nextgenerationeu-president
-category: 11
 created: '2022-01-30 08:05:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the Italian Presidential elections seen in terms of
-  continuity, i.e. what happens after the elections
 word_count_net: 3747
 ---
 

@@ -1,22 +1,13 @@
 ---
 id: 443
-asset_id: 632
 title: BookBlog20210522 Degrees of political freedom while transitioning toward a
   data centric society based on commons
 alias: 20210522-degrees-political-freedom-transitioning-toward-data-centri-society-based-commons
-category: 15
 created: '2021-05-22 12:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Books blog;
 id_previous: 432
 id_next: 453
-key_excerpt: A book writing article about how actually the NextGenerationEU could
-  help improve European Union convergence, and how technology could help in the current
-  and forthcoming data-centric evolution of our democracy
 word_count_net: 4052
 ---
 

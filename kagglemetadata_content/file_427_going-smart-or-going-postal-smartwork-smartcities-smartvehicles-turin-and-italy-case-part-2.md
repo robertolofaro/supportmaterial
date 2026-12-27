@@ -1,21 +1,13 @@
 ---
 id: 427
-asset_id: 615
 title: Going smart or going postal? smartwork, smartcities, smartvehicles- the Turin
   and Italy case - part 2
 alias: going-smart-or-going-postal-smartwork-smartcities-smartvehicles-turin-and-italy-case-part-2
-category: 18
 created: '2020-10-01 21:00:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 424
 id_next: 429
-key_excerpt: A two-parts article about remote working, smart cities, autonomous vehicles,
-  focusing on the Turin and Italy case
 word_count_net: 4528
 ---
 

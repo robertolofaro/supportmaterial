@@ -1,21 +1,12 @@
 ---
 id: 458
-asset_id: 647
 title: 'Actionable intelligence and competence centers within #PNRR #NextGenerationEU'
 alias: actionable-intelligence-competence-centers-within-pnrr-nextgenerationeu-next-generation-eu
-category: 11
 created: '2021-08-29 22:55:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article again about the role of competence center within the implementation
-  of the Italian national plan PNRR as part of the NextGenerationEU, and its potential
-  for change
 word_count_net: 3206
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 498
-asset_id: 687
 title: 'data-centric human capital and policy sustainability: part 2- the process'
 alias: data-centric-human-capital-policy-sustainability-part-2-process
-category: 18
 created: '2022-10-31 07:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 497
 id_next: 0
-key_excerpt: A two-parts article on altering organizational approaches in a data-centric
-  future, focusing firs ton the context and then on the process
 word_count_net: 5013
 ---
 

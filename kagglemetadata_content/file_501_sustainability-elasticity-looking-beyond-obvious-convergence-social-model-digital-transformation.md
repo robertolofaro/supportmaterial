@@ -1,22 +1,13 @@
 ---
 id: 501
-asset_id: 690
 title: 'Sustainability and elasticity - looking beyond the obvious #convergence #social
   #model #digital #green #transformation'
 alias: sustainability-elasticity-looking-beyond-obvious-convergence-social-model-digital-transformation
-category: 11
 created: '2022-12-12 21:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article looking at sustainability and resilience starting from ideas
-  derived from the design of political organizational structure, and applying a structure
-  approach on transformation that is adaptable and not just painting by numbers
 word_count_net: 5599
 ---
 

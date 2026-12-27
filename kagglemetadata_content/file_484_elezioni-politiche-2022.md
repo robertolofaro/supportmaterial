@@ -1,20 +1,12 @@
 ---
 id: 484
-asset_id: 673
 title: Politiche 2022
 alias: elezioni-politiche-2022
-category: 24
 created: '2022-08-10 09:00:00'
 modified: '2022-09-23 11:00:00'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Data Democracy;
 id_previous: 0
 id_next: 0
-key_excerpt: A page presenting a series of articles about the 2022 Italian national
-  elections
 word_count_net: 392
 ---
 

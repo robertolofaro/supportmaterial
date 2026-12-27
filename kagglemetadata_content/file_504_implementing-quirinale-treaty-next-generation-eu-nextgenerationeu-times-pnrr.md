@@ -1,21 +1,12 @@
 ---
 id: 504
-asset_id: 693
 title: 'Implementing the Quirinale Treaty at the NextGenerationEU times #PNRR'
 alias: implementing-quirinale-treaty-next-generation-eu-nextgenerationeu-times-pnrr
-category: 11
 created: '2023-01-10 19:10:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the Quirinale Treaty between France and Italy, and its
-  implementation while Italy is also struggling to converge with the demands of NextGenerationEU
-  embedded in its funding approach
 word_count_net: 5238
 ---
 

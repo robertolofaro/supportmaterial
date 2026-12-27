@@ -1,20 +1,12 @@
 ---
 id: 433
-asset_id: 622
 title: The puppeteer syndrome and extreme tinkering in Italy
 alias: puppeteer-syndrome-extreme-tinkering-in-Italy
-category: 11
 created: '2021-01-17 08:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article, with bibliographical references for further reading, about
-  a peculiar Italian approach to reform-by-tinkering
 word_count_net: 5857
 ---
 

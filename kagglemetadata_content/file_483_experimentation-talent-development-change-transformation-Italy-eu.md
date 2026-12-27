@@ -1,20 +1,12 @@
 ---
 id: 483
-asset_id: 672
 title: 'Experimentation and talent development #change #transformation #Italy #EU'
 alias: experimentation-talent-development-change-transformation-Italy-eu
-category: 18
 created: '2022-07-29 17:00:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about change, talent development, lessons learned, and the
-  different between being modern and talking about it
 word_count_net: 7079
 ---
 

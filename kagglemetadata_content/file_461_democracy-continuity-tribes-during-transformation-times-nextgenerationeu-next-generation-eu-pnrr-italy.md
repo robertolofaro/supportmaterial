@@ -1,22 +1,13 @@
 ---
 id: 461
-asset_id: 650
 title: 'Democracy, continuity, tribes during transformation times #NextGenerationEU
   #PNRR #Italy'
 alias: democracy-continuity-tribes-during-transformation-times-nextgenerationeu-next-generation-eu-pnrr-italy
-category: 11
 created: '2021-11-01 16:50:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the impact of the measures and regulations (national
-  and European) associated with Italy's national plan PNRR on the existing social
-  fabric and its tribal elements
 word_count_net: 5530
 ---
 

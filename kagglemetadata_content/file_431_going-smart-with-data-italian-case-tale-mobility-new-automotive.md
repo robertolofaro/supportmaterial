@@ -1,20 +1,12 @@
 ---
 id: 431
-asset_id: 619
 title: 'Going smart (with data): the Italian case - mobility and the new automotive'
 alias: going-smart-with-data-italian-case-tale-mobility-new-automotive
-category: 18
 created: '2020-12-03 12:30:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 430
 id_next: 437
-key_excerpt: A multi-part article about introducing smart city approaches within the
-  Italian context, using examples notably about Turin and the automotive industry
 word_count_net: 5862
 ---
 

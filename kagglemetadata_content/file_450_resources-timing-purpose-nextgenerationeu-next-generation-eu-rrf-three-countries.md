@@ -1,21 +1,12 @@
 ---
 id: 450
-asset_id: 639
 title: 'Resources, timing, purpose: #NextGenerationEU - #RRF and three countries'
 alias: resources-timing-purpose-nextgenerationeu-next-generation-eu-rrf-three-countries
-category: 18
 created: '2021-06-23 17:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: 'An article discussing the endorsement by the European Commission of
-  the national plans related to NextGenerationEU and associated funding, plans presented
-  by Latvia Germany Italy  '
 word_count_net: 4252
 ---
 

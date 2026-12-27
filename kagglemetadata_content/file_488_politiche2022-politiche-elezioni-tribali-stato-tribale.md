@@ -1,19 +1,12 @@
 ---
 id: 488
-asset_id: 677
 title: 'politiche2022_03: elezioni tribali in Stato tribale #Italy #national #elections'
 alias: politiche2022-politiche-elezioni-tribali-stato-tribale
-category: 11
 created: '2022-09-09 12:20:00'
 modified: null
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; Politiche 2022;'
 id_previous: 486
 id_next: 490
-key_excerpt: An article series about the 2022 Italian national elections
 word_count_net: 3613
 ---
 

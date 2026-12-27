@@ -1,21 +1,13 @@
 ---
 id: 437
-asset_id: 626
 title: 'Going smart (with data): the Italian case - a systemic sneak preview of the
   future'
 alias: going-smart-with-data-italian-case-systemic-sneak-preview-future
-category: 18
 created: '2021-04-03 12:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 431
 id_next: 446
-key_excerpt: A multi-part article about introducing smart city approaches within the
-  Italian context, using examples notably about Turin and the automotive industry
 word_count_net: 3646
 ---
 

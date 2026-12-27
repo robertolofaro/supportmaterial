@@ -1,22 +1,12 @@
 ---
 id: 422
-asset_id: 610
 title: Making it simpler? Italy, the externalization country, needs more transparency
 alias: making-it-simpler-italy-externalization-country-needs-more-transparency
-category: 11
 created: '2020-08-04 09:20:02'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the need for greater transparency in Italy, converting
-  digital transformation in a cultural change, instead of retaining old habits using
-  new tools (transformation and externalization) to make it bureaucracies even less
-  transparent
 word_count_net: 1783
 ---
 

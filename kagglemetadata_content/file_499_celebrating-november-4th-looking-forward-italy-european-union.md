@@ -1,21 +1,12 @@
 ---
 id: 499
-asset_id: 688
 title: Celebrating November 4th and looking forward Italy European Union
 alias: celebrating-november-4th-looking-forward-italy-european-union
-category: 11
 created: '2022-11-03 23:55:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about a national holiday in Italy, the results of national
-  elections, and how trying to modernize by adopting new approaches but retaining
-  old mindsets does not work and even backfires
 word_count_net: 1972
 ---
 

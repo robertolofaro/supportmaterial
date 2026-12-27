@@ -1,21 +1,12 @@
 ---
 id: 494
-asset_id: 683
 title: '#rethinking #digital #transformation #democracy in #Italy'
 alias: rethinking-digital-transformation-democracy-Italy
-category: 11
 created: '2022-09-27 12:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article sharing hands-on experiments on quantum using IBM Qiskit,
-  and reassessing about blockchain and EU energy policy, as background data to talk
-  about digital transformation and democracy in Italy
 word_count_net: 2691
 ---
 

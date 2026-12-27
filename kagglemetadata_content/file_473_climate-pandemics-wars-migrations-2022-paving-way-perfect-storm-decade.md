@@ -1,21 +1,13 @@
 ---
 id: 473
-asset_id: 662
 title: '#climate, #pandemics, #wars and #migrations: #2022 paving the way for a perfect
   storm decade'
 alias: climate-pandemics-wars-migrations-2022-paving-way-perfect-storm-decade
-category: 11
 created: '2022-02-27 10:45:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: 'An article about the the blend of societies, economies (not just businesses),
-  and politics: the anthroposphere'
 word_count_net: 1558
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 418
-asset_id: 605
 title: 'the #dimensions of #sustainability and #COVID19 - cog in the wheel paradox'
 alias: dimensions-sustainability-covid-19-cog-wheel-paradox
-category: 11
 created: '2020-06-30 12:02:52'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about sustainability within the context of COVID and its social
-  and business impacts, looking at data and impacts on democracy
 word_count_net: 2434
 ---
 

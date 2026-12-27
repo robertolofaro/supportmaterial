@@ -1,24 +1,12 @@
 ---
 id: 460
-asset_id: 647
 title: 'Elections, democracy, #NextGenerationEU, #PNRR and... local issues'
 alias: elections-democracy-nextgenerationeu-next-generation-eu-pnrr-local-issues
-category: 11
 created: '2021-10-24 10:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the current round of Italian administrative elections
-  and its low participation level, so low that less than 25% of those having the right
-  to vote locally actually elected the new MayorAn article about the current round
-  of Italian administrative elections and its low participation level, so low that
-  less than 25% of those having the right to vote locally actually elected the new
-  Mayor
 word_count_net: 3307
 ---
 

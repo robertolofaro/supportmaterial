@@ -1,20 +1,12 @@
 ---
 id: 457
-asset_id: 646
 title: 'End of a week of focus on #PNRR #NextGenerationEU and #transparency'
 alias: end-of-week-focus-on-pnrr-nextgenerationeu-next-generation-eu-transparency
-category: 24
 created: '2021-08-21 22:30:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Data Democracy;
 id_previous: 0
 id_next: 0
-key_excerpt: 'An article about data associated with the recent articles and posts
-  published on the PNRR and NextGenerationEU '
 word_count_net: 2229
 ---
 

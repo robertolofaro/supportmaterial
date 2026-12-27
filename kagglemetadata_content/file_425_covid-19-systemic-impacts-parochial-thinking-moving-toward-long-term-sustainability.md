@@ -1,22 +1,13 @@
 ---
 id: 425
-asset_id: 613
 title: 'COVID-19 : systemic impacts and parochial thinking- moving toward long-term
   sustainability'
 alias: covid-19-systemic-impacts-parochial-thinking-moving-toward-long-term-sustainability
-category: 18
 created: '2020-09-01 10:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the conflict between the systemic thinking needed to
-  copy with crisis such as COVID, and the tribal and parochial mindset still embedded
-  within the Italian social and business culture
 word_count_net: 2378
 ---
 

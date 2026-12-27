@@ -1,19 +1,12 @@
 ---
 id: 485
-asset_id: 674
 title: 'politiche2022_01: Tre programmi ed un marziano a Roma #Italy #national #elections'
 alias: politiche2022-politiche-elezioni-tre-programmi-marziano-roma-italy-national-elections
-category: 11
 created: '2022-08-18 15:05:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin; elections; Politiche 2022;'
 id_previous: 0
 id_next: 486
-key_excerpt: An article series about the 2022 Italian national elections
 word_count_net: 7272
 ---
 

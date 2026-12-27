@@ -1,20 +1,12 @@
 ---
 id: 470
-asset_id: 659
 title: 'Thinking about #PNRR / #NextGenerationEU in #Italy - #riding vs. #making #waves'
 alias: thinking-about-pnrr-piano-nazionale-ripresa-resilienza-next-generation-eu-nextgenerationeu-italy-riding-making-waves
-category: 11
 created: '2022-02-07 07:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about using (and misusing) the potential of Italy's national
-  plan PNRR part of the NextGenerationEU - RRF as catalysts for change
 word_count_net: 3659
 ---
 

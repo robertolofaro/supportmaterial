@@ -1,20 +1,12 @@
 ---
 id: 474
-asset_id: 663
 title: 'Crises and the Monnet Method: looking forward beyond interim adversities EU'
 alias: crises-monnet-method-looking-forward-beyond-interim-adversities-eu-european-union
-category: 30
 created: '2022-03-17 23:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the European approach to change to progress integration
-  since the 1950s
 word_count_net: 2994
 ---
 

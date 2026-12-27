@@ -1,22 +1,13 @@
 ---
 id: 438
-asset_id: 627
 title: 'The nine islands of continuous organizational learning #NextGenerationEU #PNRR
   #COVID19'
 alias: nine-islands-continuous-organizational-learning-nextgenerationeu-next-generation-eu-pnrr-covid19
-category: 18
 created: '2021-04-22 22:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article echoing a concept that used on a previous article within my
-  Mandarin-learning blog, transposing a cultural concept of Chinese history to organizational
-  learning in ITaly within the framework of NextGenerationEU
 word_count_net: 10213
 ---
 

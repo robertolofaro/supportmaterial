@@ -1,22 +1,13 @@
 ---
 id: 477
-asset_id: 666
 title: 'poltronificio vs. cathedral builders - #Turin and #Italy within the perfect
   storm'
 alias: poltronificio-cathedral-builders-turin-italy-perfect-storm
-category: 11
 created: '2022-04-10 18:20:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the local attitude in Turin, a former company town focused
-  on automotive, to solve issues by creating yet another coordination structure that
-  works as a sinecure, while marketing it as (yet another) cathedral building
 word_count_net: 2212
 ---
 

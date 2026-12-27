@@ -1,20 +1,12 @@
 ---
 id: 429
-asset_id: 617
 title: 'Going smart (with data): the Italian case - introduction'
 alias: going-smart-with-data-italian-case-introduction
-category: 18
 created: '2020-11-18 08:00:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 427
 id_next: 430
-key_excerpt: A multi-part article about introducing smart city approaches within the
-  Italian context, using examples notably about Turin and the automotive industry
 word_count_net: 4083
 ---
 

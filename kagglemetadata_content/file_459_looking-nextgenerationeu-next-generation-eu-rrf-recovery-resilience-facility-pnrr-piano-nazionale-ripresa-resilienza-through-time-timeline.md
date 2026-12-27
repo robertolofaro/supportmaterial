@@ -1,20 +1,12 @@
 ---
 id: 459
-asset_id: 648
 title: 'Looking at #NextGenerationEU #RRF #PNRR through time'
 alias: looking-nextgenerationeu-next-generation-eu-rrf-recovery-resilience-facility-pnrr-piano-nazionale-ripresa-resilienza-through-time-timeline
-category: 30
 created: '2021-10-10 16:40:00'
 modified: null
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Citizen Audit;
 id_previous: 0
 id_next: 0
-key_excerpt: An article about the timeline of the Italian national plan PNRR associated
-  with the NextGenerationEU - RRF funding
 word_count_net: 2461
 ---
 

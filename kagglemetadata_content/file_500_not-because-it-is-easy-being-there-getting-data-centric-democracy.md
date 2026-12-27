@@ -1,21 +1,12 @@
 ---
 id: 500
-asset_id: 689
 title: 'Not because it is easy: being there and getting there in a data-centric democracy'
 alias: not-because-it-is-easy-being-there-getting-data-centric-democracy
-category: 24
 created: '2022-11-16 12:30:00'
 modified: '2023-05-17 08:30:00'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Data Democracy;
 id_previous: 0
 id_next: 682
-key_excerpt: An article about transformation to turn into a data-centric democracy,
-  starting with an analysis of the context and developing on collective intelligence,
-  to build a transformation pipeline
 word_count_net: 6214
 ---
 
