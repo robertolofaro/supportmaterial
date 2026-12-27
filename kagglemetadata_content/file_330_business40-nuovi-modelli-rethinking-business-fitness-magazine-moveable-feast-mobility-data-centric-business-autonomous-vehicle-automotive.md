@@ -1,23 +1,12 @@
 ---
 id: 330
-asset_id: 502
 title: 'A moveable feast #mobility #data #centric #business #autonomous #vehicle s'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-moveable-feast-mobility-data-centric-business-autonomous-vehicle-automotive
-category: 18
 created: '2018-10-03 07:46:39'
 modified: '2019-04-03 19:18:16'
 version: 2
-metadesc: 'A moveable feast #mobility #data #centric #business #autonomous #vehicle
-  s'
-metakey: moveable, feast, hemingway, mobility, data, centric, business, autonomous,
-  vehicle, automotive, gsm, mobile, 4G, 5G, logistics, hybrid, combustion, electrical
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about shifting toward a data-centric world where data production
-  and consumption are ubiquitous, and the business models and regulatory changes to
-  that could derive
 word_count_net: 973
 ---
 

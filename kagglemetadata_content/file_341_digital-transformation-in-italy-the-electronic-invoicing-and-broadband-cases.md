@@ -1,21 +1,13 @@
 ---
 id: 341
-asset_id: 513
 title: '#digital #transformation in #Italy : the #electronic #invoicing and #broadband
   cases '
 alias: digital-transformation-in-italy-the-electronic-invoicing-and-broadband-cases
-category: 11
 created: '2018-11-28 20:43:35'
 modified: '2018-11-28 20:43:35'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about transitioning business in Italy- using examples from
-  past digitalization efforts, and sharing material from an e-invoicing workshop
 word_count_net: 3369
 ---
 

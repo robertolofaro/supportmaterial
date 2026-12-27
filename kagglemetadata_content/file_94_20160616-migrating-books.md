@@ -1,24 +1,12 @@
 ---
 id: 94
-asset_id: 137
 title: BookBlog20160616 Migrating books
 alias: 20160616-migrating-books
-category: 15
 created: '2016-06-16 20:33:49'
 modified: '2019-12-07 16:58:45'
 version: 2
-metadesc: 20160616 Migrating books
-metakey: business, book, review, change, cultural, organizational, digital, transformation,
-  free, drupal, hosting, service, cost, owner, announced, phasing, designing, websites,
-  aim, social, network, online, projects, expanding, knowledge, testing, focus, spare,
-  summer, portal, architecture, corporate, version, customer, model, business, sharepoint,
-  geocities, paris, think
-language: EN
-key_themes: Books blog;
 id_previous: 93
 id_next: 134
-key_excerpt: A book writing article with a short announce about the books section
-  of the website
 word_count_net: 226
 ---
 

@@ -1,22 +1,12 @@
 ---
 id: 338
-asset_id: 510
 title: 'retaining structural ability to cope with #complexity in #Turin'
 alias: retaining-structural-ability-to-cope-with-complexity-in-turin
-category: 11
 created: '2018-11-07 07:35:21'
 modified: '2018-11-07 07:35:21'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article written as part of a journey leaving Turin to attend a conference
-  in Frankfurt, thinking about how Turin trying to evolve from a company town through
-  gentrification and investment on its educational supply chain that was built through
-  its automotive past, and considering both knowledge density and coping with complexity
 word_count_net: 2338
 ---
 

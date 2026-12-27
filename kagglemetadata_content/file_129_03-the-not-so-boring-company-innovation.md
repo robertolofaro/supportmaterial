@@ -1,24 +1,12 @@
 ---
 id: 129
-asset_id: 174
 title: CenturyOfTheCommons03 The not-so-boring company - innovation
 alias: 03-the-not-so-boring-company-innovation
-category: 12
 created: '2017-05-09 21:31:26'
 modified: '2019-12-07 17:10:04'
 version: 4
-metadesc: 03 The not-so-boring company - innovation
-metakey: expo, 2015, expo2015, book, draf, drafting, writing, century, commons, priority,
-  reference, bullet, continue, car, turin, move, highway, away, transportation, train,
-  tunnel, tesla, musk, boringcompany, boring, company, mobility, smart, city, smartcities,
-  smartcity, cities
-language: EN
-key_themes: Expo2015Diaries;
 id_previous: 79
 id_next: 164
-key_excerpt: A short article about hyperloop, innovation, and discussing a long-running
-  attempt to build a high-speed (ordinary) link between Italy and France, and how
-  an hyperloop might connect Turin to e.g. Venice
 word_count_net: 918
 ---
 

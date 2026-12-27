@@ -1,23 +1,12 @@
 ---
 id: 305
-asset_id: 463
 title: '#social #Kaizen and #coalition #building in #business40'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-social-kaizen-and-coalition-building-in-business40
-category: 18
 created: '2018-06-30 10:58:58'
 modified: '2019-04-03 19:21:44'
 version: 2
-metadesc: '#social #Kaizen and #coalition #building in #business40'
-metakey: business, 4.0, nuovi, modelli, rethinking, model, models, innovation, digital,
-  transformation, management, change, italy, build, social, approach, market, knowledge,
-  companies, gas, online, relationships, state, different, system, stations, make,
-  gurus, maze, news, kaizen, fake
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about continuous change and social improvements within a data-centric
-  world
 word_count_net: 2467
 ---
 

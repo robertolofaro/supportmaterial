@@ -1,27 +1,12 @@
 ---
 id: 78
-asset_id: 118
 title: CenturyOfTheCommons01_Keywords
 alias: 01_keywords
-category: 12
 created: '2016-02-14 21:42:08'
 modified: '2019-12-07 17:09:47'
 version: 2
-metadesc: 01_Keywords
-metakey: expo, 2015, expo2015, book, draf, drafting, writing, century, commons, customers,
-  theme, themes, across, used, countries, countries, offered, option, point, food,
-  see, above, might, technology, called, health, individual, pages, stamps, around,
-  relevant, introduction, tell, experiment, campaigns, regulations, lobbying, register,
-  customer, traditional, lobbyists, between, developing, staying, domain, generics,
-  reuse, expired, patents, create, less, expensive, treatments, common, lobbying,
-  first, world, oecd, member, call, capitalism, wikinomics, cooperation, consumers,
-  suppliers, slowly
-language: EN
-key_themes: Expo2015Diaries;
 id_previous: 76
 id_next: 79
-key_excerpt: A short article about the Expo 2015 in Milan, as part of an ongoing book
-  writing activity
 word_count_net: 478
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 319
-asset_id: 490
 title: '#spezzatino'
 alias: spezzatino
-category: 11
 created: '2018-08-29 17:57:10'
 modified: '2018-08-31 13:49:40'
 version: 2
-metadesc: ''
-metakey: ''
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the potential future of the former FIAT groups
-  unbundled in multiple asset sales
 word_count_net: 1193
 ---
 

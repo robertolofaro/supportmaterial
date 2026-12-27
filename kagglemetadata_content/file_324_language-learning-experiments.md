@@ -1,19 +1,12 @@
 ---
 id: 324
-asset_id: 496
 title: Language learning experiments
 alias: language-learning-experiments
-category: 2
 created: '2018-09-12 10:22:00'
 modified: '2021-04-18 16:30:00'
 version: 4
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 0
-key_excerpt: A page listing subsections and the rational of this section on cultures
 word_count_net: 311
 ---
 

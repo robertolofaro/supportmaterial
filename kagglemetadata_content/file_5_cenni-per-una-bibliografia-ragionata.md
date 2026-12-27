@@ -1,21 +1,12 @@
 ---
 id: 5
-asset_id: 40
 title: Strumenti02 Cenni per una bibliografia ragionata
 alias: cenni-per-una-bibliografia-ragionata
-category: 8
 created: '2012-02-10 20:30:00'
 modified: '2019-12-07 17:32:41'
 version: 8
-metadesc: 02 Cenni per una bibliografia ragionata
-metakey: comunicazione, politica, campagna, non-profit, diritto, voto, strumenti,
-  social, network, political, communication, campaign, advocacy, pro-bono, tools,
-  vote, right, online
-language: IT
-key_themes: 'Communication: Strumenti;'
 id_previous: 4
 id_next: 6
-key_excerpt: Book Strumenti section (in Italian)
 word_count_net: 3659
 ---
 

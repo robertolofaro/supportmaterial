@@ -1,19 +1,12 @@
 ---
 id: 126
-asset_id: 171
 title: Politiche migratorie e campagne elettorali
 alias: politiche-migratorie-e-campagne-elettorali
-category: 11
 created: '2017-02-12 12:28:20'
 modified: null
 version: 1
-metadesc: Politiche migratorie e campagne elettorali
-metakey: gestione,secolo,senso,elettorale,politica,confine,condizioni,immigrazione,migranti,territorio,nuovo,pes,opinione,politiche,schengen,questione,flussi,assumere,poteri,storia,passato,sicurezza,nuovi,guerra,sinistra,roma,paesi,effetti,gestire,notizie,fase,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the us vs. them political trick and its consequences
 word_count_net: 983
 ---
 

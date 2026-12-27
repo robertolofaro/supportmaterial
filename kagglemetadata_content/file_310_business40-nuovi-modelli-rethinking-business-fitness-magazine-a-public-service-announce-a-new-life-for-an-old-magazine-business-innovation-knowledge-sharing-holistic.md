@@ -1,26 +1,13 @@
 ---
 id: 310
-asset_id: 469
 title: 'A public service announce - a new life for an old magazine #business #innovation
   #knowledge #sharing #holistic'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-a-public-service-announce-a-new-life-for-an-old-magazine-business-innovation-knowledge-sharing-holistic
-category: 18
 created: '2018-07-25 11:58:14'
 modified: '2019-04-03 19:20:39'
 version: 4
-metadesc: 'A public service announce – a new life for an old magazine #business #innovation
-  #knowledge #sharing #holistic'
-metakey: business, 4.0, nuovi, modelli, rethinking, model, models, innovation, life,
-  work, time, companies, future, digital, read, cultural, pit, different, elements,
-  transformation, management, cross, industry
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about how we are heading into a different way of working and
-  a different, more dynamic, way of structuring work, companies, whole supply chains-
-  the unexploited potential of existing technologies, increasing the pool of potential
-  successes at a marginal cost of next to nihil
 word_count_net: 2114
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 326
-asset_id: 498
 title: Critical Human Infrastructure and business 4.0
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-critical-human-infrastructure-and-business-4-0
-category: 18
 created: '2018-09-14 07:45:33'
 modified: '2019-04-03 19:18:49'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about lessons learned from outsourcing and technological change,and
-  how technological innovations have to be contextualized within a cultural perspective
 word_count_net: 1998
 ---
 

@@ -1,23 +1,12 @@
 ---
 id: 75
-asset_id: 115
 title: Amministrative 2016-03 "io sono quello che ha pagato i conti"
 alias: amministrative-2016-03-io-sono-quello-che-ha-pagato-i-conti
-category: 11
 created: '2016-02-07 10:31:01'
 modified: '2016-02-07 10:31:18'
 version: 3
-metadesc: Amministrative 2016-03 “io sono quello che ha pagato i conti”
-metakey: torino,anni,debito,istituzionale,olimpiadi,burocrazia,fare,cosa,cifra,precedenti,convitato,pietra,norme,sindaco,promesse,continuita,budget,castellani,fassino,chiamparino,ciampi,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin; elections; Elezioni amministrative 2016 in Torino;'
 id_previous: 74
 id_next: 77
-key_excerpt: An article in Italian after a Turin conference at the local Industrialists'
-  association conference center, with the incumbent Mayor and his two predecessors
-  (all three of the same political party), formally to celebrate the 10th year from
-  the Turin Winter Olympic Games of 2006; a good opportunity to discuss the future
-  of Turin and its potential as a smart city
 word_count_net: 903
 ---
 

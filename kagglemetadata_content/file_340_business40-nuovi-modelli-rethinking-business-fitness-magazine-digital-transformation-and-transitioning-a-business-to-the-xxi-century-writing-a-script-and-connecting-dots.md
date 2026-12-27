@@ -1,22 +1,13 @@
 ---
 id: 340
-asset_id: 512
 title: 'Digital transformation and transitioning a business to the XXI century: writing
   a script and connecting dots'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-digital-transformation-and-transitioning-a-business-to-the-xxi-century-writing-a-script-and-connecting-dots
-category: 18
 created: '2018-11-25 21:12:48'
 modified: '2019-04-03 19:16:57'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about digital transformation and change management, looking
-  not just to Italy and Turin, but also to how the global economy evolved (e.g. the
-  1997 vs 2018 top 11 in Fortune 500), sharing also feed-back on workshops and events
 word_count_net: 2759
 ---
 

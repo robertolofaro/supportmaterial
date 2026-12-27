@@ -1,21 +1,12 @@
 ---
 id: 307
-asset_id: 465
 title: 'Societ&agrave; ad assetto variabile #manufacturing #business40'
 alias: società-ad-assetto-variabile-manufacturing-business40
-category: 11
 created: '2018-07-09 12:47:56'
 modified: '2018-07-09 12:47:56'
 version: 1
-metadesc: 'Società ad assetto variabile #manufacturing #business40'
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online,strutture,volumi,risorse,capacita,cento,oggi,business,diversi,gestione,richiede,cambiamento,possibile,paese,formazione,formare,milioni,mercato,parole,ruoli,commentatori,grado,qualcosa,mano,produrre,italia,pma,risibili,schemi,realta,prevedibili,effetto,estero,indotto,decisionali,bianchi,colletti,artigiani,juncker,aziende,multinazionali,tascabili,proiezione
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian referencing previous posts in English, to highlight
-  key business model issues within data-centric / business 4.0 contexts, notably in
-  Italy
 word_count_net: 558
 ---
 

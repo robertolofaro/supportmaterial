@@ -1,21 +1,12 @@
 ---
 id: 127
-asset_id: 172
 title: Reti a strascico
 alias: reti-a-strascico
-category: 11
 created: '2017-03-19 09:00:28'
 modified: null
 version: 1
-metadesc: Reti a strascico
-metakey: modello,idee,genova,partito,composizione,risultato,governo,programma,ombra,strascico,rete,strapuntino,societa,formazione,centro,manuale,cencelli,elettorale,cesello,nazione,sinistra,realizzare,amici,casa,centrodestra,pdp,governi,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the forming of a "shadow government" for
-  a new political party, and the usual circus from Italian intellectuals and academics
-  to get a seat at the table
 word_count_net: 383
 ---
 

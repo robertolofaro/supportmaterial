@@ -1,23 +1,12 @@
 ---
 id: 306
-asset_id: 464
 title: 'The "left behind" syndrome in business #data #centric #business #disintermediation'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-the-left-behind-syndrome-in-business-data-centric-business-disintermediation
-category: 18
 created: '2018-07-08 21:26:11'
 modified: '2019-04-03 19:21:13'
 version: 2
-metadesc: 'The "left behind" syndrome in business #data #centric #business #disintermediation'
-metakey: business, 4.0, nuovi, modelli, rethinking, model, models, innovation, digital,
-  transformation, management, picture, enable, various, lion, event, focused, consider,
-  systems, information, action, service, gdpr, cases, leverage, details, buy, governance,
-  change, above
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about integrating social and cultural change leveraging on
-  technology instead of generating resistance of change by misusing it
 word_count_net: 1142
 ---
 

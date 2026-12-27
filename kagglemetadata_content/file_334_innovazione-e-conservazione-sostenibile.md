@@ -1,20 +1,12 @@
 ---
 id: 334
-asset_id: 506
 title: '#innovazione e #conservazione #sostenibile'
 alias: innovazione-e-conservazione-sostenibile
-category: 11
 created: '2018-10-14 13:11:45'
 modified: '2018-10-14 22:36:06'
 version: 4
-metadesc: ''
-metakey: ''
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian linked to the previous article in English about
-  the sustainability of innovation
 word_count_net: 1189
 ---
 

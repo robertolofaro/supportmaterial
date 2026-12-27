@@ -1,20 +1,12 @@
 ---
 id: 130
-asset_id: 175
 title: 'A spasso tra i libri- parte prima: i libri #Italy #development'
 alias: a-spasso-tra-i-libri-parte-prima-i-libri-italy-development
-category: 11
 created: '2017-05-22 22:03:34'
 modified: null
 version: 1
-metadesc: 'A spasso tra i libri- parte prima: i libri #Italy #development'
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online,books,libri,paese,country,realta,reality,italia,italy,web,internet
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the Turin book fair, discussing few books
-  on political change
 word_count_net: 1494
 ---
 

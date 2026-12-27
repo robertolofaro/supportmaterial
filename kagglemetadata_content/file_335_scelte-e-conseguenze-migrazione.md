@@ -1,21 +1,12 @@
 ---
 id: 335
-asset_id: 507
 title: 'scelte e conseguenze #migrazione '
 alias: scelte-e-conseguenze-migrazione
-category: 11
 created: '2018-10-16 12:40:55'
 modified: '2018-10-22 06:29:36'
 version: 2
-metadesc: ''
-metakey: ''
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian on how a series of local events about the choices
-  of a Mayor in Southern Italy about immigration and integration converted in a Trojan
-  horse for different political operators
 word_count_net: 1143
 ---
 

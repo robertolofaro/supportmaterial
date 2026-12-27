@@ -1,21 +1,12 @@
 ---
 id: 136
-asset_id: 181
 title: L'oppio della politica e scelte di voto
 alias: l-oppio-della-politica-e-scelte-di-voto
-category: 11
 created: '2018-02-04 08:56:43'
 modified: null
 version: 1
-metadesc: L'oppio della politica e scelte di voto
-metakey: "presidente,politica,voto,cinquestelle,politici,partito,sinistra,centrosinistra,centrodestra,talk,show,parte,causa,berlusconi,democrazia,biblioteca,decenni,fare,posizioni,president,politics,vote,cinquestelle,politicians,party,left,centreleft,centre-left,centreright,centre-right,talk,show,side,cause,berlusconi,democracy,library,decennies,do,positions,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online\r\
-  \n"
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about forthcoming elections, and how this implies
-  the curious tribal Italian habit to misunderstand what being bipartisan means
 word_count_net: 1894
 ---
 

@@ -1,22 +1,12 @@
 ---
 id: 311
-asset_id: 470
 title: Pensiamo all'Internal Investment Attraction, non solo  al Foreign Direct Investment
 alias: pensiamo-all-internal-investment-attraction,-non-solo-al-foreign-direct-investment
-category: 11
 created: '2018-08-06 11:49:59'
 modified: '2018-08-06 11:49:59'
 version: 1
-metadesc: Pensiamo all'Internal Investment Attraction, non solo  al Foreign Direct
-  Investment
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online,italia,risorse,fondi,contatti,paese,scelte,tempo,aziende,pse,tema,attivita,investimenti,esami,fondo,casi,costi,grado,scelta,servizi,materiali,numero,contrasto,pin,consulenza,decennio,ruolo
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the risks within attempting to generate economic
-  development by setting up a continuous stream of new bureaucracies in a tribal economy
-  (Italy) and creating dependency on government subsidies
 word_count_net: 2114
 ---
 

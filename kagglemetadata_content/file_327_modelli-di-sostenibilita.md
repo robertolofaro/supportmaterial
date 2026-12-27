@@ -1,23 +1,12 @@
 ---
 id: 327
-asset_id: 499
 title: Modelli di sostenibilit&agrave;
 alias: modelli-di-sostenibilita
-category: 11
 created: '2018-09-16 13:44:52'
 modified: '2018-09-16 13:44:52'
 version: 1
-metadesc: ''
-metakey: ''
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about retaining organizational memory and organizational
-  culture differentiating factors, and how in Italy still it is an issues to consider
-  the economy as a whole, instead of a collection of tribal interests, with a lack
-  of systemic perspective that, considering the European Union and global context,
-  would be needed to compete
 word_count_net: 2083
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 83
-asset_id: 124
 title: Amministrative 2016-08 Quasi quasi... (secondo turno)
 alias: amministrative-2016-08-quasi-quasi-secondo-turno
-category: 11
 created: '2016-06-14 20:00:48'
 modified: '2016-06-14 18:11:02'
 version: 5
-metadesc: Amministrative 2016-08 Quasi quasi... (secondo turno)
-metakey: citta,elettorale,campagna,cantiere,porta,plastico,piano,vinca,diventare,necessariamente,politica,vaso,turno,mattina,pandora,quinquennale,opposizione,maggioranza,folcloristica,politico,speranza,fassino,appendino,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin; elections; Elezioni amministrative 2016 in Torino;'
 id_previous: 82
 id_next: 0
-key_excerpt: An article in Italian about the 2016 administrative elections in Turin,
-  and the final debate between the two leading candidates after the first round
 word_count_net: 623
 ---
 

@@ -1,24 +1,12 @@
 ---
 id: 79
-asset_id: 119
 title: CenturyOfTheCommons02_Asymmetric commons
 alias: 02_asymmetric-commons
-category: 12
 created: '2016-03-06 13:27:37'
 modified: '2019-12-07 17:09:56'
 version: 4
-metadesc: 02_Asymmetric commons
-metakey: expo, 2015, expo2015, book, draf, drafting, writing, century, commons, response,
-  proportionate, concept, something, future, common, different, another, quote, times,
-  share, convergence, eisenhower, using, issue, good, shared, many, president, set,
-  world, deterrence, use, build, life, forces, same, early, sylk, kind, road, expanding,
-  china, able, reasoning, european, resources, force
-language: EN
-key_themes: Expo2015Diaries;
 id_previous: 78
 id_next: 129
-key_excerpt: A short article about the Expo 2015 in Milan, as part of an ongoing book
-  writing activity
 word_count_net: 1446
 ---
 

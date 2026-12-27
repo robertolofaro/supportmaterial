@@ -1,22 +1,12 @@
 ---
 id: 123
-asset_id: 168
 title: Tacchini referendari
 alias: tacchini-referendari
-category: 11
 created: '2016-11-20 14:45:56'
 modified: '2016-11-20 14:53:12'
 version: 5
-metadesc: Tacchini referendari
-metakey: interna,opposizione,renzi,partito,ricambio,sistema,referendaria,rituali,ruolo,attuale,tempi,scelta,democratico,credo,vita,scelta,motivazioni,fare,giovani,debolezza,strutturale,centrodestra,mantenere,stato,partita,senato,forma,politici,classe,politico,tacchino,dirigente,politica,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian that starts with a discussion of the campaign on
-  the referendum on proposed changes to the Italian Constitution, and how sometimes
-  looks as if a turkey were to be asked to organize the Thanksgiving meal (where the
-  turkey is the main course)
 word_count_net: 900
 ---
 

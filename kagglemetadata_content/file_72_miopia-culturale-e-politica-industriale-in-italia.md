@@ -1,20 +1,12 @@
 ---
 id: 72
-asset_id: 111
 title: 'Miopia culturale e politica industriale in #Italia'
 alias: miopia-culturale-e-politica-industriale-in-italia
-category: 11
 created: '2015-11-22 22:08:35'
 modified: '2015-11-22 22:12:04'
 version: 4
-metadesc: 'Miopia culturale e politica industriale in #Italia'
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online,italia,imprese,industriale,investimenti,cittadini,elezioni,stato,servizi,sociale,restare,paese,discorsi,lavoro,numero,decenni,fondi,promesse,adottare,generare,costo,neutrale,disincentivo,elettori
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: 'Longer extended Italian version of a post published with the title Cultural
-  short-sightedness and industrial policy #Italy'
 word_count_net: 1361
 ---
 

@@ -1,23 +1,12 @@
 ---
 id: 332
-asset_id: 504
 title: '#economia della #transizione #Torino #Italia #innovazione'
 alias: economia-della-transizione-torino-italia-innovazione
-category: 11
 created: '2018-10-07 21:10:57'
 modified: '2018-10-07 21:10:57'
 version: 1
-metadesc: ''
-metakey: ''
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian that was supposed to be the Italian version (not
-  just translation) of the previous post with a title in Chinese written while waiting
-  for an event on innovation to start; in reality, the article is a review of key
-  data on the socio-economic barriers to innovation and change in Italy, with bibliographical
-  reference to relevant material
 word_count_net: 1858
 ---
 

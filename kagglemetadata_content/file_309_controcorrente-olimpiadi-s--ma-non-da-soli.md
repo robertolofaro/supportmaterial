@@ -1,21 +1,12 @@
 ---
 id: 309
-asset_id: 468
 title: 'Controcorrente: olimpiadi s&igrave;, ma non da soli'
 alias: controcorrente-olimpiadi-sì,-ma-non-da-soli
-category: 11
 created: '2018-07-20 14:43:00'
 modified: '2018-07-20 14:43:00'
 version: 1
-metadesc: 'Controcorrente: olimpiadi sì, ma non da soli'
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online,torino,turin,milano,milan,citta,town,territorio,land,territory,scelta,choice,gestione,management,metropolitana,underground,tube,metropolitan,city,pubblico,public,audience,settore,sector,politici,politicians,privato,private,valley,valle,follower,dirigenti,parigi,paris,london,politica,politics,mayor,sindaco,loan,prestito,malpensa,caselle,airport,aeroporto,olimpic,games,2006,2026,italy,italia,oic,ioc,coni
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the Turin obsession of having become the
-  natural location for Winter Olympic Games, referencing also a book on innovation
-  sharing events and information from workshops and conferences attended in Italy
 word_count_net: 1246
 ---
 

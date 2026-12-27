@@ -1,21 +1,12 @@
 ---
 id: 80
-asset_id: 120
 title: Amministrative 2016-05 Investiture e sviluppo economico
 alias: amministrative-2016-05-investiture-e-sviluppo-economico
-category: 11
 created: '2016-04-09 15:13:00'
 modified: '2016-04-09 18:19:44'
 version: 6
-metadesc: Amministrative 2016-05 Investiture e sviluppo economico
-metakey: torino,scelta,italia,difficile,potenziali,investimenti,premio,costo,sviluppo,elezioni,grado,beppe,grillo,turisti,fare,andare,candidate,roma,capacita,sistema,giorni,settimana,utile,peso,tasse,elettori,somma,operativo,investitori,paesi,attivita,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin; elections; Elezioni amministrative 2016 in Torino;'
 id_previous: 77
 id_next: 81
-key_excerpt: An article in Italian about the 2016 administrative elections in Turin
-  and Rome, discussing specifically how Turin is still in search of a destiny after
-  the 2006 Winter Olympic Games
 word_count_net: 1218
 ---
 

@@ -1,20 +1,12 @@
 ---
 id: 139
-asset_id: 185
 title: In difesa della condivisione dei rischi e dei benefici
 alias: in-difesa-della-condivisione-dei-rischi-e-dei-benefici
-category: 11
 created: '2018-03-22 14:17:50'
 modified: null
 version: 1
-metadesc: In difesa della condivisione dei rischi e dei benefici
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online,priority,facebook,ricordo,esseri
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about manipulation of information and how reforms
-  fail to deliver significant information quality improvements
 word_count_net: 2421
 ---
 

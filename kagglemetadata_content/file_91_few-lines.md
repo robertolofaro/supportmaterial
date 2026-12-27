@@ -1,22 +1,12 @@
 ---
 id: 91
-asset_id: 133
 title: Books
 alias: few-lines
-category: 2
 created: '2016-06-16 20:11:21'
 modified: '2021-04-18 16:30:00'
 version: 13
-metadesc: Few lines
-metakey: book, change, cultural, organizational, digital, transformation, online,
-  experience, books, business, information, time, europe, kindle, amazon, free, publishing,
-  personal, technological, contact, political, journey, cultural, nervous, centre,
-  definition, extended, social, repository, data, collecting, power, announces
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 0
-key_excerpt: Presentation of the book drafting and publishing section
 word_count_net: 208
 ---
 

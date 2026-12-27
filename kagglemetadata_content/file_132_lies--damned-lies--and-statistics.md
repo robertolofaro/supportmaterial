@@ -1,21 +1,12 @@
 ---
 id: 132
-asset_id: 177
 title: Lies, damned lies, and statistics
 alias: lies,-damned-lies,-and-statistics
-category: 11
 created: '2017-06-18 20:17:32'
 modified: null
 version: 1
-metadesc: Lies, damned lies, and statistics
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online,piemonte,regioni,bullet,reference,prima,rapporto,web,caso,lettura,rispetto,paesi,industriale,politica,cervelli,italia
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about a 2017 report on the economy of Piedmont,
-  presented by the Bank of Italy, discussing some data it contains, and how it highlights
-  weaknesses and strenghts of the local socio-economic context
 word_count_net: 1038
 ---
 

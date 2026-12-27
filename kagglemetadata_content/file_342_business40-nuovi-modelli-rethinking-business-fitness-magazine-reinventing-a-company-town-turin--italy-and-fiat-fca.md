@@ -1,21 +1,12 @@
 ---
 id: 342
-asset_id: 514
 title: Reinventing a company town - Turin, Italy and FIAT / FCA
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-reinventing-a-company-town-turin,-italy-and-fiat-fca
-category: 18
 created: '2018-12-07 17:51:32'
 modified: '2019-04-03 19:16:27'
 version: 5
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article sharing feed-back from an IEEE webinar on smart cities, and
-  applying some consideration to Turin, a former automotive company town that is trying
-  to reposition itself
 word_count_net: 2623
 ---
 

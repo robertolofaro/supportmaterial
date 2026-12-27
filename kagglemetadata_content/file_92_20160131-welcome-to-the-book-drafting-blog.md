@@ -1,22 +1,12 @@
 ---
 id: 92
-asset_id: 135
 title: BookBlog20160131 Welcome to the book drafting blog
 alias: 20160131-welcome-to-the-book-drafting-blog
-category: 15
 created: '2016-01-31 08:35:00'
 modified: '2019-12-07 16:58:23'
 version: 3
-metadesc: 20160131 Welcome to the book drafting blog
-metakey: book, change, cultural, organizational, digital, transformation, books, posts,
-  publishing, links, blog, read, italian, essays, linkedin, posted, venues, english,
-  dutch, minibooks, series, chinese, learning, experiments, blogs, kafkaesque, experiences,
-  online, brussels, italy, sharing, relevant, characters, general, interest
-language: EN
-key_themes: Books blog;
 id_previous: 0
 id_next: 93
-key_excerpt: Presentation of the purpose of this website
 word_count_net: 428
 ---
 

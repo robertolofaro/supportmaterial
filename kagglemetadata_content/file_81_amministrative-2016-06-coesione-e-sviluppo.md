@@ -1,22 +1,12 @@
 ---
 id: 81
-asset_id: 121
 title: Amministrative 2016-06 Coesione e sviluppo
 alias: amministrative-2016-06-coesione-e-sviluppo
-category: 11
 created: '2016-04-18 22:00:00'
 modified: '2016-04-18 22:06:44'
 version: 5
-metadesc: Amministrative 2016-06 Coesione e sviluppo
-metakey: torino,sviluppo,citta,startup,crisi,risorse,italia,referendum,europea,livello,paesi,coesione,stati,studio,rappresentante,convegno,commenti,inusuale,governo,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin; elections; Elezioni amministrative 2016 in Torino;'
 id_previous: 80
 id_next: 82
-key_excerpt: An article in Italian about the 2016 administrative elections in Turin,
-  specifically discussing the impacts of seeing a political party being conceptually
-  passed over as inheritance from father to son- for a new political party that was
-  supposed to be grassroot and self-organizing
 word_count_net: 2472
 ---
 

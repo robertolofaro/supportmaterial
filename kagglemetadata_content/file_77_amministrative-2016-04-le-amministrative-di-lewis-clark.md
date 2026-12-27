@@ -1,21 +1,12 @@
 ---
 id: 77
-asset_id: 117
 title: Amministrative 2016-04 Le amministrative di Lewis&Clark
 alias: amministrative-2016-04-le-amministrative-di-lewis-clark
-category: 11
 created: '2016-02-13 19:39:55'
 modified: null
 version: 1
-metadesc: Amministrative 2016-04 Le amministrative di Lewis&Clark
-metakey: elezioni,amministrative,torino,lewis,clark,appendino,fassino,campagna,candidati,roma,assessori,politico,pubblico,livello,locale,gestire,partiti,decenni,sindaco,online,italia,palazzo,presidente,necessita,scelte,potenziali,territorio,amministrazione,eletti
-language: IT
-key_themes: 'Society: EU-Italy-Turin; elections; Elezioni amministrative 2016 in Torino;'
 id_previous: 75
 id_next: 80
-key_excerpt: An article in Italian about the ongoing 2016 administrative campaign,
-  in Turin and elsewhere (Rome included), article whose Leit Motiv liaise with the
-  Lewis and Clark exploration
 word_count_net: 1399
 ---
 

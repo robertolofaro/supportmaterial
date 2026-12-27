@@ -1,23 +1,12 @@
 ---
 id: 76
-asset_id: 116
 title: CenturyOfTheCommons00_Introduction
 alias: 00_introduction
-category: 12
 created: '2016-02-07 15:30:19'
 modified: '2019-12-07 17:09:27'
 version: 5
-metadesc: 00_Introduction
-metakey: expo, 2015, expo2015, book, draf, drafting, writing, century, commons, approach,
-  italian, italians, roman, element, last, democracy, century, history, there, state,
-  empire, managing, management, key, italy, local, national, manage, control, choices,
-  resources, back, minute, citizens, form, wwii, implies, shared, natural
-language: EN
-key_themes: Expo2015Diaries;
 id_previous: 0
 id_next: 78
-key_excerpt: 'Presentation of a new ongoing book writing (note: as of 2026, book completion
-  and release expected by 2030)'
 word_count_net: 1324
 ---
 

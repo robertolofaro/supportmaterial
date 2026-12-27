@@ -1,24 +1,12 @@
 ---
 id: 164
-asset_id: 322
 title: 'CenturyOfTheCommons04 Moving from #big #data to #shared #real #time #KPIs '
 alias: 04-moving-from-big-data-to-shared-real-time-kpis
-category: 12
 created: '2018-04-26 14:21:41'
 modified: '2019-12-07 17:10:12'
 version: 3
-metadesc: '04 Moving from #big #data to #shared #real #time #KPIs '
-metakey: expo, 2015, expo2015, book, draf, drafting, writing, century, commons, electronic,
-  data, information, italy, something, provide, invoicing, everybody, create, state,
-  cost, structure, track, upon, processes, structural, realtime, time, form, years,
-  external, central, allow, purposes, different, talking, colleagues, disseminate,
-  members, help, transition, kpi, common, decade, decades
-language: EN
-key_themes: Expo2015Diaries;
 id_previous: 129
 id_next: 0
-key_excerpt: An article about giving data more value than just piling up big data-
-  and designing KPIs
 word_count_net: 841
 ---
 

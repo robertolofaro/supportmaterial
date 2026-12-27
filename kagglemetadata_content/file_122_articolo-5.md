@@ -1,22 +1,12 @@
 ---
 id: 122
-asset_id: 167
 title: Articolo 5
 alias: articolo-5
-category: 11
 created: '2016-08-10 22:15:24'
 modified: '2016-08-11 15:29:06'
 version: 3
-metadesc: Articolo 5
-metakey: locali,partito,sindaco,torino,livello,elettorali,comune,elettorale,tempo,risultati,regione,cinquestelle,struttura,realta,film,territorio,controllo,campagna,fedelta,decentramento,canzoni,alterare,decenni,problemi,lezioni,ministro,locale,continuita,potentati,programma,italiana,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian that starts with a discussion of the Article 5
-  of the Italian Constitution, and moves onto its consequences, as part of the commentary
-  on the 2016 Italian administrative elections campaign, and the campaign on the referendum
-  on proposed changes to the Italian Constitution
 word_count_net: 1107
 ---
 

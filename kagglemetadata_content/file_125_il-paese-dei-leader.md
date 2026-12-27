@@ -1,25 +1,12 @@
 ---
 id: 125
-asset_id: 170
 title: Il paese dei leader
 alias: il-paese-dei-leader
-category: 11
 created: '2017-01-23 22:26:37'
 modified: '2019-12-01 15:44:10'
 version: 4
-metadesc: Il paese dei leader
-metakey: leader, attivita, cambiamento, leadership, fare, nuovo, lungo, vedere, politici,
-  leva, guida, potere, stato, credibilita, capacita, dirigenti, politiche, risultati,
-  manager, gioco, politica, comunicazione, politica, campagna, non-profit, diritto,
-  voto, strumenti, social, network, political, communication, campaign, advocacy,
-  pro-bono, tools, vote, right, online
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about Italians' obsession with the lonely leader-
-  a follow-up version in English, extending to the Vichy period as a model for the
-  latest turns in Italian politics, was then published later
 word_count_net: 2864
 ---
 

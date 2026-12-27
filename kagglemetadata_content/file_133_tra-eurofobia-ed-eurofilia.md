@@ -1,23 +1,12 @@
 ---
 id: 133
-asset_id: 178
 title: Tra eurofobia ed eurofilia
 alias: tra-eurofobia-ed-eurofilia
-category: 11
 created: '2017-06-24 17:01:14'
 modified: null
 version: 1
-metadesc: Tra eurofobia ed eurofilia
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online,euro,italia,politica,italiani,fuori,realta,estero,coesione,debito
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the debate on the Euro in Italy (including
-  the potential choice of leaving the Euro), listing the various positions on the
-  Italian political tarmac, with some personal considerations linked to both the Euro,
-  and how Italy has reformed itself (and its own Constitution) multiplying decision
-  centers
 word_count_net: 3013
 ---
 

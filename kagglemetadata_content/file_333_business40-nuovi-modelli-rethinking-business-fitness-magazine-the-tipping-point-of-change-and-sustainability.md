@@ -1,21 +1,12 @@
 ---
 id: 333
-asset_id: 505
 title: 'The tipping point of #change and #sustainability'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-the-tipping-point-of-change-and-sustainability
-category: 18
 created: '2018-10-14 13:10:40'
 modified: '2019-04-03 19:17:32'
 version: 3
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article published as a companion to an article in Italian is focused
-  on the "political" element of sustainable change, i.e. transition preparation and
-  management
 word_count_net: 1611
 ---
 

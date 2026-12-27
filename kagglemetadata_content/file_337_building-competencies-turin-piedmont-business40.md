@@ -1,22 +1,12 @@
 ---
 id: 337
-asset_id: 509
 title: 'Building competencies #Turin #Piedmont #business40'
 alias: building-competencies-turin-piedmont-business40
-category: 11
 created: '2018-11-02 20:08:29'
 modified: '2018-11-02 20:08:29'
 version: 1
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about how a series of events (losing the 2026 bid for Winter
-  Olympic Games, managing the communication on the high-speed train link Turin-Lyon)
-  allows to assess how priorities on innovation and competency building are managed
-  in Turin
 word_count_net: 3123
 ---
 

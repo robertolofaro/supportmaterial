@@ -1,19 +1,12 @@
 ---
 id: 137
-asset_id: 182
 title: Benvenuti nella terza repubblica?
 alias: benvenuti-nella-terza-repubblica
-category: 11
 created: '2018-03-05 08:24:50'
 modified: '2018-03-05 08:32:14'
 version: 2
-metadesc: Benvenuti nella terza repubblica?
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online,governo,partito,elettorale,vedere,occasione,elettori,potrebbero,campagna,programma,numeri,cambiamento,parlamento,voti,bipolarismo,nuovo,numero,casa,fuori,stile,risultati,pdp,votare,coalizione,polo,ex-pci,politici,peso
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the elections results in Italy
 word_count_net: 880
 ---
 

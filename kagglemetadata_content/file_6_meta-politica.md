@@ -1,21 +1,12 @@
 ---
 id: 6
-asset_id: 41
 title: Strumenti03 Meta-politica
 alias: meta-politica
-category: 8
 created: '2012-08-17 09:30:00'
 modified: '2019-12-07 17:32:50'
 version: 7
-metadesc: 03 Meta-politica
-metakey: comunicazione, politica, campagna, non-profit, diritto, voto, strumenti,
-  social, network, political, communication, campaign, advocacy, pro-bono, tools,
-  vote, right, online
-language: IT
-key_themes: 'Communication: Strumenti;'
 id_previous: 5
 id_next: 7
-key_excerpt: Book Strumenti section (in Italian)
 word_count_net: 3648
 ---
 

@@ -1,22 +1,12 @@
 ---
 id: 134
-asset_id: 179
 title: BookBlog20170902 Drafting a book - FrankfurtDiaries and a language journey
 alias: 20170902-drafting-a-book-frankfurtdiaries-and-a-language-journey
-category: 15
 created: '2017-09-02 12:34:15'
 modified: '2019-12-07 16:59:00'
 version: 2
-metadesc: 20170902 Drafting a book - FrankfurtDiaries and a language journey
-metakey: book, change, cultural, organizational, digital, transformation, french,
-  writing, frankfurt, write, english, german, language, skills, news, involved, blog,
-  time, learning, brussels
-language: EN
-key_themes: Books blog;
 id_previous: 94
 id_next: 140
-key_excerpt: A book writing article about my approach in balancing writing with missions
-  with customers, and the consequences of that balancing
 word_count_net: 2183
 ---
 

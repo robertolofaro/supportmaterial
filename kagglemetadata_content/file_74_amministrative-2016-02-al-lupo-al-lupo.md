@@ -1,21 +1,12 @@
 ---
 id: 74
-asset_id: 113
 title: Amministrative 2016-02 Al Lupo al lupo
 alias: amministrative-2016-02-al-lupo-al-lupo
-category: 11
 created: '2016-01-04 19:02:08'
 modified: null
 version: 1
-metadesc: Amministrative 2016-02 Al Lupo al lupo
-metakey: cinquestelle,repubblica,ballottaggio,amministrative,stampa,candidati,punti,sindaco,centrodestra,vincere,grado,riportato,governo,locale,cambiare,natale,generazionale,elettori,anni,nazionale,lupo,candidata,voti,squadra,locali,torino,decenni,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin; elections; Elezioni amministrative 2016 in Torino;'
 id_previous: 73
 id_next: 75
-key_excerpt: An article in Italian about the beginning of the 2016 administrative
-  elections campaign, in Turin and Italy, discussing how local media are reporting
-  news about the different political options
 word_count_net: 879
 ---
 

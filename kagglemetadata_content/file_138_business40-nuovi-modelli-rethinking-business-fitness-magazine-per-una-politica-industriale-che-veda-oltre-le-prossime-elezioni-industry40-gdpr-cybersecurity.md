@@ -1,27 +1,14 @@
 ---
 id: 138
-asset_id: 184
 title: 'Per una politica industriale che veda oltre le prossime elezioni #industry40
   #GDPR #cybersecurity / For an industrial policy that survives election cycles #industry40
   #GDPR #cybersecurity'
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-per-una-politica-industriale-che-veda-oltre-le-prossime-elezioni-industry40-gdpr-cybersecurity
-category: 18
 created: '2018-03-15 22:38:15'
 modified: '2019-04-03 19:22:46'
 version: 6
-metadesc: 'Per una politica industriale che veda oltre le prossime elezioni #industry40
-  #GDPR #cybersecurity / For an industrial policy that survives election cycles #industry40
-  #GDPR #cybersecurity'
-metakey: business, 4.0, nuovi, modelli, rethinking, model, models, innovation, digital,
-  transformation, management, industry, aziendale, incentives, manufacturing, needed,
-  change, across, tax, italian, element, cambiamento, company, italy, casi, cases
-language: EN,IT
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article first in English then in Italian about my activities after
-  the end of mission, in this case a mission within the manufacturing industry, and
-  crossing the Ts and dotting the Is to enable the thesaurization of lessons learned
 word_count_net: 3968
 ---
 

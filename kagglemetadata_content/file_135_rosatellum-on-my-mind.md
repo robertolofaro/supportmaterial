@@ -1,21 +1,12 @@
 ---
 id: 135
-asset_id: 180
 title: Rosatellum on my mind...
 alias: rosatellum-on-my-mind
-category: 11
 created: '2018-01-07 22:15:53'
 modified: '2018-01-07 22:28:20'
 version: 4
-metadesc: Rosatellum on my mind...
-metakey: nuovo,partito,italiana,politica,italia,libri,tradizione,segmento,risparmio,mappa,rosatellum,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: EN,IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about Gerrymandering and other elements of the
-  Italian electoral system reforms, with links to two articles published in English
-  elsewhere
 word_count_net: 873
 ---
 

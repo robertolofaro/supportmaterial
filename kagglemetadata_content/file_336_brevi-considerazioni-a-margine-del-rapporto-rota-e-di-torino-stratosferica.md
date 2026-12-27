@@ -1,21 +1,12 @@
 ---
 id: 336
-asset_id: 508
 title: 'brevi considerazioni a margine del #rapporto #Rota e di #Torino #Stratosferica'
 alias: brevi-considerazioni-a-margine-del-rapporto-rota-e-di-torino-stratosferica
-category: 11
 created: '2018-10-22 07:51:06'
 modified: '2018-10-22 07:57:38'
 version: 2
-metadesc: ''
-metakey: ''
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian summarizing what observed in two events in Turin,
-  "Torino Stratosferica" (about urban planning the future of Turin) and the presentation
-  of the 19th "Giorgio Rota" reports
 word_count_net: 1431
 ---
 

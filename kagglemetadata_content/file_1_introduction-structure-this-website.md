@@ -1,22 +1,12 @@
 ---
 id: 1
-asset_id: 35
 title: Introduction - the structure of this website
 alias: introduction-structure-this-website
-category: 2
 created: '2014-07-20 12:41:22'
 modified: '2026-12-22 22:30:00'
 version: 36
-metadesc: Introduction
-metakey: business, europe, political, change, permanent, online, writing, learning,
-  thinking, cultural, organizational, digital, review, awareness, transformation,
-  consulting, company, linkedin, technology, organization, share, innovation, artificial
-  intelligence, AI
-language: EN
-key_themes: Website Information;
 id_previous: 0
 id_next: 0
-key_excerpt: A map of this website with links to all the sections
 word_count_net: 289
 ---
 

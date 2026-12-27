@@ -1,22 +1,12 @@
 ---
 id: 146
-asset_id: 302
 title: BookBlog20180423 Number crunching and knowledge sharing
 alias: 20180423-number-crunching-and-knowledge-sharing
-category: 15
 created: '2018-04-23 14:49:23'
 modified: '2019-12-07 16:59:18'
 version: 2
-metadesc: 20180423 Number crunching and knowledge sharing
-metakey: book, change, cultural, organizational, digital, transformation, books, time,
-  course, personal, side, ranging, data, free, social, business, management, articles,
-  sites, privacy, movies, website, portal, connections, friends, academic
-language: EN
-key_themes: Books blog;
 id_previous: 140
 id_next: 302
-key_excerpt: A book writing article about the new section on book reviews for books
-  that I considered worth at least a 3.5 stars out of 5
 word_count_net: 540
 ---
 

@@ -1,22 +1,12 @@
 ---
 id: 73
-asset_id: 112
 title: Amministrative 2016-01 4 Fili d'erba
 alias: amministrative-2016-01-4-fili-d-erba
-category: 11
 created: '2015-12-13 16:55:11'
 modified: null
 version: 1
-metadesc: Amministrative 2016-01 4 Fili d'erba
-metakey: livello,sindaco,locale,conferenza,ballottaggio,caso,capacita,necessita,centrodestra,candidata,incarichi,grado,spesa,partito,italia,unico,cambiamento,attrarre,imprese,fassino,fili,risorse,convergenza,margini,torino,territorio,elementi,nazione,coesione,vinca,elettorale,sistema,questione,centrosinistra,popolari,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin; elections; Elezioni amministrative 2016 in Torino;'
 id_previous: 0
 id_next: 74
-key_excerpt: An article in Italian on blending four weaknesses of Turin, the former
-  industrial capital of Italy, to set in motion change; the title is inspired by Fili
-  d'erba, fili di ripresa, the XVIII report on the global economy and Italy edited
-  by Mario Deaglio in 2013
 word_count_net: 1200
 ---
 

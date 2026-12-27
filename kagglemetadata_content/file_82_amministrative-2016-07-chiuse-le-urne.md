@@ -1,23 +1,12 @@
 ---
 id: 82
-asset_id: 123
 title: Amministrative 2016-07 Chiuse le urne...
 alias: amministrative-2016-07-chiuse-le-urne
-category: 11
 created: '2016-06-05 21:14:48'
 modified: null
 version: 1
-metadesc: Amministrative 2016-07 Chiuse le urne...
-metakey: torino,citta,cambiamento,pd,partito,democratico,italia,continuita,votare,fatti,secolo,territorio,elezioni,eletti,schede,programma,parlamento,anni,sinistra,fassino,livello,partito,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin; elections; Elezioni amministrative 2016 in Torino;'
 id_previous: 81
 id_next: 83
-key_excerpt: An article in Italian about the 2016 administrative elections in Turin,
-  and its closing, with an ex-post sharing of considerations about communication approaches
-  and cognitive dissonance shown by all, and discussing how old XX century proviso
-  within Italian electoral law are de facto irrelevant in a 24/7 communication cycle
-  involving social media both as broadcasting venue, and to influence mainstream media
 word_count_net: 1218
 ---
 

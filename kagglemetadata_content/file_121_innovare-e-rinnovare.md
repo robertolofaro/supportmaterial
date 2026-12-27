@@ -1,20 +1,12 @@
 ---
 id: 121
-asset_id: 166
 title: Innovare e rinnovare
 alias: innovare-e-rinnovare
-category: 11
 created: '2016-07-17 21:33:54'
 modified: '2016-07-17 21:49:08'
 version: 3
-metadesc: Innovare e rinnovare
-metakey: cambiamento,gestione,livello,comunicazione,partito,attivita,definire,politici,innovazione,centrosinistra,cinquestelle,centrodestra,evoluzioni,fatti,territorio,dinamiche,media,politiche,eroica,elettorale,fare,dissenso,accettare,partiti,accesso,innovativi,culturale,roma,rischi,istituzionale,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about innovation and its culture, looking at Italian
-  political events
 word_count_net: 1391
 ---
 

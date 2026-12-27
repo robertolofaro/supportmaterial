@@ -1,21 +1,12 @@
 ---
 id: 7
-asset_id: 42
 title: Strumenti04 Comunicazione come atto negoziale - parte prima
 alias: 04-comunicazione-come-atto-negoziale-parte-prima
-category: 8
 created: '2013-02-23 00:30:00'
 modified: '2019-12-07 17:33:01'
 version: 8
-metadesc: 04 Comunicazione come atto negoziale - parte prima
-metakey: comunicazione, politica, campagna, non-profit, diritto, voto, strumenti,
-  social, network, political, communication, campaign, advocacy, pro-bono, tools,
-  vote, right, online
-language: IT
-key_themes: 'Communication: Strumenti;'
 id_previous: 6
 id_next: 71
-key_excerpt: Book Strumenti section (in Italian)
 word_count_net: 5156
 ---
 

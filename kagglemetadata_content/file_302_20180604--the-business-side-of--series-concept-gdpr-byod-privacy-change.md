@@ -1,23 +1,13 @@
 ---
 id: 302
-asset_id: 460
 title: 'BookBlog20180604 "The Business Side of" series concept #GDPR #BYOD #privacy
   #change'
 alias: 20180604-“the-business-side-of”-series-concept-gdpr-byod-privacy-change
-category: 15
 created: '2018-06-04 11:33:44'
 modified: '2019-12-07 16:59:26'
 version: 8
-metadesc: '20180604 “The Business Side of” series concept #GDPR #BYOD #privacy #change'
-metakey: book, change, cultural, organizational, digital, transformation, business,
-  books, case, references, bibliographical, course, personal, writing, theme, gdpr,
-  byod, privacy, data, sensitive, design, default, right, forget, consent
-language: EN
-key_themes: Books blog;
 id_previous: 146
 id_next: 345
-key_excerpt: A book writing article about the release of my mini-book on GDPR, with
-  the title The Business Side of GDPR
 word_count_net: 1831
 ---
 

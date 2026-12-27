@@ -1,22 +1,13 @@
 ---
 id: 331
-asset_id: 503
 title: Qianli zhi xing, shi yu zuxia / a journey of a thousand miles begins with a
   single step
 alias: a-journey-of-a-thousand-miles-begins-with-a-single-step
-category: 11
 created: '2018-10-04 16:59:53'
 modified: '2018-10-04 17:19:31'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article about change and innovation while waiting for an event on
-  innovation to start at the OGR (Officine Grandi Riparazioni) conference center and
-  exhibition hall in Turin
 word_count_net: 1171
 ---
 

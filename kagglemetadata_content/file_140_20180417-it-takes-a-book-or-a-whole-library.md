@@ -1,23 +1,12 @@
 ---
 id: 140
-asset_id: 186
 title: BookBlog20180417 It takes a book... or a whole library
 alias: 20180417-it-takes-a-book-or-a-whole-library
-category: 15
 created: '2018-04-17 13:00:46'
 modified: '2019-12-07 16:59:10'
 version: 5
-metadesc: 20180417 It takes a book... or a whole library
-metakey: book, change, cultural, organizational, digital, transformation, expo, 2015,
-  expo2015, book, draf, drafting, writing, century, commons, business, future, lifecycle,
-  books, customers, activities, read, systemic, reality, time, articles, ideas, hollywood,
-  poetics, aristotle
-language: EN
-key_themes: Books blog;
 id_previous: 134
 id_next: 146
-key_excerpt: A book writing note on the last episode of the fictional case study on
-  a program about compliance attached to the book QuPlan
 word_count_net: 607
 ---
 

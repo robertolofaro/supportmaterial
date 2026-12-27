@@ -1,24 +1,12 @@
 ---
 id: 141
-asset_id: 187
 title: Cambiar le teste, non cambiar i modelli / Change heads, don't change models
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-cambiar-le-teste,-non-cambiar-i-modelli
-category: 18
 created: '2018-04-19 06:23:33'
 modified: '2019-04-03 19:22:16'
 version: 7
-metadesc: Cambiar le teste, non cambiar i modelli / Change heads, don't change models
-metakey: business, 4.0, nuovi, modelli, rethinking, model, models, innovation, digital,
-  transformation, management, italy, change, cambiamento, asset, veicoli, vehicles,
-  pannicelli, caldi, plan, service, customer, italia, parlare, servizi, italian, sales,
-  realta
-language: EN,IT
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article first in English then in Italian about how changing cultures
-  and not just models matters, to avoid the continuous adoption of stop-gap measures
-  and other associated consequences
 word_count_net: 1781
 ---
 

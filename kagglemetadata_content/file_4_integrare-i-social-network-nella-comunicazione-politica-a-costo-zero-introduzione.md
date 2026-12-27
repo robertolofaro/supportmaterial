@@ -1,21 +1,12 @@
 ---
 id: 4
-asset_id: 39
 title: Strumenti01 Integrare i social network
 alias: integrare-i-social-network-nella-comunicazione-politica-a-costo-zero-introduzione
-category: 8
 created: '2012-01-16 19:46:00'
 modified: '2019-12-07 17:35:42'
 version: 12
-metadesc: 01 Integrare i social network
-metakey: comunicazione, politica, campagna, non-profit, diritto, voto, strumenti,
-  social, network, political, communication, campaign, advocacy, pro-bono, tools,
-  vote, right, online
-language: IT
-key_themes: 'Communication: Strumenti;'
 id_previous: 0
 id_next: 0
-key_excerpt: Book Strumenti section (in Italian)
 word_count_net: 7780
 ---
 

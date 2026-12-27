@@ -1,20 +1,12 @@
 ---
 id: 128
-asset_id: 173
 title: 'Primary colors #primarie #Italia'
 alias: primary-colors-primarie-italia
-category: 11
 created: '2017-04-30 10:26:31'
 modified: '2017-04-30 10:33:16'
 version: 2
-metadesc: 'Primary colors #primarie #Italia'
-metakey: primarie,aperte,voto,proposte,rappresentativita,estero,regioni,assemblea,votato,italia,renzi,centrodestra,cinquestelle,concorrenti,presidente,pubblico,vincolante,governo,incompatibilita,iscritto,ruolo,digressione,stato,regionale,calabrese,comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: EN,IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the concept of open primaries to select candidates
-  and its consequences in Italy
 word_count_net: 759
 ---
 

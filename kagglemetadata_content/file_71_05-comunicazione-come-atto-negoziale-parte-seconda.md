@@ -1,21 +1,12 @@
 ---
 id: 71
-asset_id: 108
 title: Strumenti05 Comunicazione come atto negoziale - parte seconda
 alias: 05-comunicazione-come-atto-negoziale-parte-seconda
-category: 8
 created: '2014-10-31 15:12:00'
 modified: '2019-12-07 17:34:22'
 version: 11
-metadesc: 05 Comunicazione come atto negoziale - parte seconda
-metakey: comunicazione, politica, campagna, non-profit, diritto, voto, strumenti,
-  social, network, political, communication, campaign, advocacy, pro-bono, tools,
-  vote, right, online
-language: IT
-key_themes: 'Communication: Strumenti;'
 id_previous: 7
 id_next: 0
-key_excerpt: Book Strumenti section (in Italian)
 word_count_net: 6709
 ---
 

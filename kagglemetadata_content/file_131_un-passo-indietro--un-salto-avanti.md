@@ -1,20 +1,12 @@
 ---
 id: 131
-asset_id: 176
 title: Un passo indietro, un salto avanti
 alias: un-passo-indietro,-un-salto-avanti
-category: 11
 created: '2017-06-13 19:40:08'
 modified: '2017-06-13 19:40:28'
 version: 2
-metadesc: Un passo indietro, un salto avanti
-metakey: comunicazione,politica,campagna,non-profit,diritto,voto,strumenti,social,network,political,communication,campaign,advocacy,pro-bono,tools,vote,right,online
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian about the dynamics of Italian politics after a
-  new political party became just one of the many
 word_count_net: 441
 ---
 

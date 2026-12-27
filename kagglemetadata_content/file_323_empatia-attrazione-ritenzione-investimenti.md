@@ -1,21 +1,12 @@
 ---
 id: 323
-asset_id: 495
 title: '#empatia ed #attrazione / #ritenzione #investimenti '
 alias: empatia-attrazione-ritenzione-investimenti
-category: 11
 created: '2018-09-11 08:01:57'
 modified: '2018-09-11 08:01:57'
 version: 1
-metadesc: ''
-metakey: ''
-language: IT
-key_themes: 'Society: EU-Italy-Turin;'
 id_previous: 0
 id_next: 0
-key_excerpt: An article in Italian continuing on two previous articles about the risk
-  of tunnel vision in top management and the potential unbundling of the former FIAT
-  group by selling assets
 word_count_net: 4492
 ---
 

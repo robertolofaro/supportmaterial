@@ -1,22 +1,12 @@
 ---
 id: 321
-asset_id: 492
 title: The timeframe of structural change
 alias: business40-nuovi-modelli-rethinking-business-fitness-magazine-the-timeframe-of-structural-change
-category: 18
 created: '2018-09-06 06:21:18'
 modified: '2019-04-03 19:19:21'
 version: 2
-metadesc: ''
-metakey: ''
-language: EN
-key_themes: 'Business: Rethinking;'
 id_previous: 0
 id_next: 0
-key_excerpt: A book writing article about a relaunch of the BusinessFitnessMagazine
-  e-zine on change that, originally published in 2003-2005, had 800+ (free) subscribing
-  senior managers across over 500 companies (the reprint updated in 2013 is available
-  as robertolofaro.com/bfm2013)
 word_count_net: 1019
 ---
 
