@@ -1,6 +1,7 @@
+```yaml
 ---
 issue_date: 2026-12-27
-issue_number: null
+issue_number: 2026-09
 version: v0.3
 run_time: "10:04 Europe/Rome"
 window_start: "2026-12-20T10:00:00+01:00"
@@ -36,8 +37,10 @@ story_index:
   - {id: "reuters-opposition-deal", section: foreign_view, n: 1, headline: "Reuters: Italy’s opposition agrees common platform to challenge Meloni in 2027", alert: yellow, trend: "→ Stable", tags: ["#foreign-view", "#centrosinistra", "#Ucraina"]}
   - {id: "reuters-budget-confidence", section: foreign_view, n: 2, headline: "Reuters: Italy government wins budget confidence vote after voter-friendly revisions", alert: yellow, trend: "→ Stable", tags: ["#foreign-view", "#legge-di-bilancio", "#governo"]}
 ---
+```
+
 # 🇮🇹 THE ITALIAN OBSERVER
-## Sunday, 27 December 2026 · Issue n/a
+## Sunday, 27 December 2026 · Issue 2026-09
 ### Week from 20 December to 27 December 2026 (Sunday 10:00 Rome) · 11 stories across 4 sections
 
 ## DIGEST SUMMARY
