@@ -11,6 +11,9 @@ id_next: 441
 word_count_net: 2266
 ---
 
+PREVIOUS 
+NEXT [Another step ahead/02 2021-04-29 #Italy #Government #COVID19 #NextGenerationEU](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_441_another-step-ahead-02-2021-04-29-italy-government-covid19-nextgenerationeu-next-generation-eu.md)
+
 # Another step ahead/01 2021-02-19 #Italy #Government #COVID19 #NextGenerationEU
 
 - **Created:** 2021-02-19 11:00:00

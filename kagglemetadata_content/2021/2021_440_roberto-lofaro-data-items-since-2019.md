@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 505
 ---
 
+PREVIOUS 
+NEXT 
+
 # Data items since 2019
 
 - **Created:** 2021-04-27 12:00:00

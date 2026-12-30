@@ -4,17 +4,20 @@ id: 463
 title: 'Moving ahead- the narrative of political change #Italy #France #EU #integration'
 alias: moving-ahead-narrative-political-change-italy-france-eu-european-union-integration
 created: '2021-12-17 22:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5329
 ---
 
+PREVIOUS 
+NEXT 
+
 # Moving ahead- the narrative of political change #Italy #France #EU #integration
 
 - **Created:** 2021-12-17 22:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5329
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20211217_article.png)  

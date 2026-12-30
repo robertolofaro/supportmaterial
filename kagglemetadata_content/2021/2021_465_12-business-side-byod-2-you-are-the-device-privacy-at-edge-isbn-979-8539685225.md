@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 290
 ---
 
+PREVIOUS [Book11. From #dataleaks to #consentdata (vol. 5 of "Connecting the Dots") ISBN 978-1794049963 2019-01-16](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_347_11-from-dataleaks-to-consentdata-vol-5-of-connecting-the-dots-isbn-978-1794049963.md)
+NEXT 
+
 # Book12. The business side of BYOD 2: you are the device & privacy at Edge 979-8539685225 2021-12-29
 
 - **Created:** 2021-12-29 05:00:00

@@ -4,17 +4,20 @@ id: 455
 title: 'A different model of #Italy - using #NextGenerationEU, #COVID, #PNRR as #leverage'
 alias: different-model-Italy-using-nextgenerationeu-next-generation-eu-covid-pnrr-leverage
 created: '2021-08-17 07:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3593
 ---
 
+PREVIOUS 
+NEXT 
+
 # A different model of #Italy - using #NextGenerationEU, #COVID, #PNRR as #leverage
 
 - **Created:** 2021-08-17 07:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3593
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20210817_article.png)  

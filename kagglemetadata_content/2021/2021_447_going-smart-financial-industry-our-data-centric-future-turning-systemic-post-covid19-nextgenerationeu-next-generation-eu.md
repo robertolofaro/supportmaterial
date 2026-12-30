@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 3043
 ---
 
+PREVIOUS [Going smart: intermezzo on the future of compliance and regulation](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_446_going-smart-intermezzo-future-compliance-regulation.md)
+NEXT 
+
 # Going smart: financial industry and our data-centric future turning systemic post-COVID19 #NextGenerationEU
 
 - **Created:** 2021-06-04 22:22:00

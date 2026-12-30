@@ -4,17 +4,20 @@ id: 446
 title: 'Going smart: intermezzo on the future of compliance and regulation'
 alias: going-smart-intermezzo-future-compliance-regulation
 created: '2021-05-30 16:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 437
 id_next: 447
 word_count_net: 9225
 ---
 
+PREVIOUS [Going smart (with data): the Italian case - a systemic sneak preview of the future](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_437_going-smart-with-data-italian-case-systemic-sneak-preview-future.md)
+NEXT [Going smart: financial industry and our data-centric future turning systemic post-COVID19 #NextGenerationEU](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_447_going-smart-financial-industry-our-data-centric-future-turning-systemic-post-covid19-nextgenerationeu-next-generation-eu.md)
+
 # Going smart: intermezzo on the future of compliance and regulation
 
 - **Created:** 2021-05-30 16:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 9225
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20210530_article.png)  

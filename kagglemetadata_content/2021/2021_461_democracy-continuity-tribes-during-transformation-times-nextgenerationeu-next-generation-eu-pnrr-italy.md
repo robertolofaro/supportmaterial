@@ -5,17 +5,20 @@ title: 'Democracy, continuity, tribes during transformation times #NextGeneratio
   #PNRR #Italy'
 alias: democracy-continuity-tribes-during-transformation-times-nextgenerationeu-next-generation-eu-pnrr-italy
 created: '2021-11-01 16:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5530
 ---
 
+PREVIOUS 
+NEXT 
+
 # Democracy, continuity, tribes during transformation times #NextGenerationEU #PNRR #Italy
 
 - **Created:** 2021-11-01 16:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5530
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20211101_article.png)  

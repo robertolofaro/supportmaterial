@@ -12,6 +12,9 @@ id_next: 448
 word_count_net: 1098
 ---
 
+PREVIOUS 
+NEXT [A visual journey: from #NextGenerationEU to #PNRR (piano nazionale ripresa e resilienza) to #NextGenerationItalia - part 2](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_448_visual-journey-nextgenerationeu-next-generation-eu-italia-pnrr-nextgenerationitalia-part-2.md)
+
 # A visual journey: from #NextGenerationEU to #PNRR (piano nazionale ripresa e resilienza) to #NextGenerationItalia - part 1
 
 - **Created:** 2021-04-25 22:30:00

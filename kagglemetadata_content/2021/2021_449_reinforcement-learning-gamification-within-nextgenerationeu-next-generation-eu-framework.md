@@ -4,17 +4,20 @@ id: 449
 title: 'Reinforcement learning and gamification within the #NextGenerationEU framework'
 alias: reinforcement-learning-gamification-within-nextgenerationeu-next-generation-eu-framework
 created: '2021-06-19 22:22:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7723
 ---
 
+PREVIOUS 
+NEXT 
+
 # Reinforcement learning and gamification within the #NextGenerationEU framework
 
 - **Created:** 2021-06-19 22:22:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7723
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20210619_article.png)  

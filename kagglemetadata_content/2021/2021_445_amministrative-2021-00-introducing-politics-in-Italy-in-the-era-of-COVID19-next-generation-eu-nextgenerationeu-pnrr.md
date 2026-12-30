@@ -5,17 +5,20 @@ title: 'Amministrative 2021/00- introducing - politics in Italy in the era of #C
   #NextGenerationEU #PNRR'
 alias: amministrative-2021-00-introducing-politics-in-Italy-in-the-era-of-COVID19-next-generation-eu-nextgenerationeu-pnrr
 created: '2021-05-27 10:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4623
 ---
 
+PREVIOUS 
+NEXT 
+
 # Amministrative 2021/00- introducing - politics in Italy in the era of #COVID19 #NextGenerationEU #PNRR
 
 - **Created:** 2021-05-27 10:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4623
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivoto_20210527_article.png)  

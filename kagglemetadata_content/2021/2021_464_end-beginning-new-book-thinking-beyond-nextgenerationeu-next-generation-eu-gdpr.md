@@ -5,17 +5,20 @@ title: 'The end of the beginning - a new book and thinking beyond #NextGeneratio
   and #GDPR'
 alias: end-beginning-new-book-thinking-beyond-nextgenerationeu-next-generation-eu-gdpr
 created: '2021-12-31 17:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3302
 ---
 
+PREVIOUS 
+NEXT 
+
 # The end of the beginning - a new book and thinking beyond #NextGenerationEU and #GDPR
 
 - **Created:** 2021-12-31 17:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3302
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20211231_article.png)  

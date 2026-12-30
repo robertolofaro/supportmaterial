@@ -4,17 +4,20 @@ id: 452
 title: 'Systemic boundaries and the fifth freedom #Italy #EU #NextGenerationEU #PNRR'
 alias: systemic-boundaries-fifth-freedom-italy-eu-nextgenerationeu-next-generation-eu-pnrr
 created: '2021-07-10 23:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3977
 ---
 
+PREVIOUS 
+NEXT 
+
 # Systemic boundaries and the fifth freedom #Italy #EU #NextGenerationEU #PNRR
 
 - **Created:** 2021-07-10 23:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3977
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20210710_article.png)  

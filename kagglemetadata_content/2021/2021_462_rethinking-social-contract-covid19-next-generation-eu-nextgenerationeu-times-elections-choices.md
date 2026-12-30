@@ -5,17 +5,20 @@ title: 'Rethinking the social contract in #COVID19 and #NextGenerationEU times -
   and choices'
 alias: rethinking-social-contract-covid19-next-generation-eu-nextgenerationeu-times-elections-choices
 created: '2021-11-20 13:35:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2267
 ---
 
+PREVIOUS 
+NEXT 
+
 # Rethinking the social contract in #COVID19 and #NextGenerationEU times - elections and choices
 
 - **Created:** 2021-11-20 13:35:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2267
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20211120_article.png)  

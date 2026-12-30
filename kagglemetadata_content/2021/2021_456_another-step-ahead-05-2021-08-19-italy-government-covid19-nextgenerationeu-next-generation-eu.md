@@ -4,17 +4,20 @@ id: 456
 title: 'Another step ahead/05 2021-08-19 #Italy #Government #COVID19 #NextGenerationEU'
 alias: another-step-ahead-05-2021-08-19-italy-government-covid19-nextgenerationeu-next-generation-eu
 created: '2021-08-19 18:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 444
 id_next: 0
 word_count_net: 3389
 ---
 
+PREVIOUS [Another step ahead/04 2021-05-23 #Italy #Government #COVID19 #NextGenerationEU](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_444_another-step-ahead-04-2021-05-23-italy-government-covid19-nextgenerationeu-next-generation-eu.md)
+NEXT 
+
 # Another step ahead/05 2021-08-19 #Italy #Government #COVID19 #NextGenerationEU
 
 - **Created:** 2021-08-19 18:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3389
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20210819_article.png)  

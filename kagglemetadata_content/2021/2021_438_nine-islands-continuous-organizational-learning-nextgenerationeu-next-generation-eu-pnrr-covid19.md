@@ -5,17 +5,20 @@ title: 'The nine islands of continuous organizational learning #NextGenerationEU
   #COVID19'
 alias: nine-islands-continuous-organizational-learning-nextgenerationeu-next-generation-eu-pnrr-covid19
 created: '2021-04-22 22:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 10213
 ---
 
+PREVIOUS 
+NEXT 
+
 # The nine islands of continuous organizational learning #NextGenerationEU #PNRR #COVID19
 
 - **Created:** 2021-04-22 22:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 10213
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20210422_article.png)  

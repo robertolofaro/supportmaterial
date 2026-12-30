@@ -4,17 +4,20 @@ id: 450
 title: 'Resources, timing, purpose: #NextGenerationEU - #RRF and three countries'
 alias: resources-timing-purpose-nextgenerationeu-next-generation-eu-rrf-three-countries
 created: '2021-06-23 17:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4252
 ---
 
+PREVIOUS 
+NEXT 
+
 # Resources, timing, purpose: #NextGenerationEU - #RRF and three countries
 
 - **Created:** 2021-06-23 17:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4252
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20210623_article.png)  

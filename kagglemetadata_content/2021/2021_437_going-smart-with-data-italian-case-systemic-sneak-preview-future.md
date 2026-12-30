@@ -5,17 +5,20 @@ title: 'Going smart (with data): the Italian case - a systemic sneak preview of 
   future'
 alias: going-smart-with-data-italian-case-systemic-sneak-preview-future
 created: '2021-04-03 12:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 431
 id_next: 446
 word_count_net: 3646
 ---
 
+PREVIOUS [Going smart (with data): the Italian case - mobility and the new automotive](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_431_going-smart-with-data-italian-case-tale-mobility-new-automotive.md)
+NEXT [Going smart: intermezzo on the future of compliance and regulation](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_446_going-smart-intermezzo-future-compliance-regulation.md)
+
 # Going smart (with data): the Italian case - a systemic sneak preview of the future
 
 - **Created:** 2021-04-03 12:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3646
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20210402_article.png)  

@@ -4,17 +4,20 @@ id: 459
 title: 'Looking at #NextGenerationEU #RRF #PNRR through time'
 alias: looking-nextgenerationeu-next-generation-eu-rrf-recovery-resilience-facility-pnrr-piano-nazionale-ripresa-resilienza-through-time-timeline
 created: '2021-10-10 16:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2461
 ---
 
+PREVIOUS 
+NEXT 
+
 # Looking at #NextGenerationEU #RRF #PNRR through time
 
 - **Created:** 2021-10-10 16:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2461
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20211010_article.png)  

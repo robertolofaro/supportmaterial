@@ -4,17 +4,20 @@ id: 454
 title: 'Hedging the edge: gearing up for a new book covering data, privacy, technology'
 alias: hedging-edge-gearing-up-new-book-covering-data-privacy-technology
 created: '2021-07-19 21:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 883
 ---
 
+PREVIOUS 
+NEXT 
+
 # Hedging the edge: gearing up for a new book covering data, privacy, technology
 
 - **Created:** 2021-07-19 21:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 883
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20210719_article.png)  

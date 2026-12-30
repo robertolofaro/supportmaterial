@@ -5,17 +5,21 @@ title: 'BookBlog20210712 Publishing outline and channels for the next 12 months:
   tentative plan'
 alias: 20210712-publishing-outline-channels-next-12-months-tentative-plan
 created: '2021-07-12 21:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 443
 id_next: 511
 word_count_net: 4356
 ---
 
+PREVIOUS [BookBlog20210522 Degrees of political freedom while transitioning toward a data centric society based on commons](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_443_20210522-degrees-political-freedom-transitioning-toward-data-centri-society-based-commons.md)
+NEXT [BookBlog20230609 Testing the ground on a different approach and a public service announce on Turin
+](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_511_20230609-testing-ground-different-approach-public-service-announce-Turin.md)
+
 # BookBlog20210712 Publishing outline and channels for the next 12 months: a tentative plan
 
 - **Created:** 2021-07-12 21:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4356
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/books_20210712_article.png)  

@@ -4,17 +4,20 @@ id: 433
 title: The puppeteer syndrome and extreme tinkering in Italy
 alias: puppeteer-syndrome-extreme-tinkering-in-Italy
 created: '2021-01-17 08:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5857
 ---
 
+PREVIOUS 
+NEXT 
+
 # The puppeteer syndrome and extreme tinkering in Italy
 
 - **Created:** 2021-01-17 08:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5857
 
 The puppeteer syndrome and extreme tinkering in Italy  

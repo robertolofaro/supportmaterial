@@ -5,17 +5,20 @@ title: BookBlog20210522 Degrees of political freedom while transitioning toward 
   data centric society based on commons
 alias: 20210522-degrees-political-freedom-transitioning-toward-data-centri-society-based-commons
 created: '2021-05-22 12:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 432
 id_next: 453
 word_count_net: 4052
 ---
 
+PREVIOUS [BookBlog20201223 It takes a (global) village - introducing the CitizenAudit book series](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_432_20201223-it-takes-a-global-village-introducing-citizen-audit-book-series.md)
+NEXT [BookBlog20210712 Publishing outline and channels for the next 12 months: a tentative plan](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_453_20210712-publishing-outline-channels-next-12-months-tentative-plan.md)
+
 # BookBlog20210522 Degrees of political freedom while transitioning toward a data centric society based on commons
 
 - **Created:** 2021-05-22 12:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4052
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/books_20210522_article.png)  

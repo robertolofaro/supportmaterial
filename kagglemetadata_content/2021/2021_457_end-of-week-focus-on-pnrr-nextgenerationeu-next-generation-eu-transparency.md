@@ -4,17 +4,20 @@ id: 457
 title: 'End of a week of focus on #PNRR #NextGenerationEU and #transparency'
 alias: end-of-week-focus-on-pnrr-nextgenerationeu-next-generation-eu-transparency
 created: '2021-08-21 22:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2229
 ---
 
+PREVIOUS 
+NEXT 
+
 # End of a week of focus on #PNRR #NextGenerationEU and #transparency
 
 - **Created:** 2021-08-21 22:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2229
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20210821_article.png)  

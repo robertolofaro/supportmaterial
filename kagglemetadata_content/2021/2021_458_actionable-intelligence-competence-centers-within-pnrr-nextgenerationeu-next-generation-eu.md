@@ -4,17 +4,20 @@ id: 458
 title: 'Actionable intelligence and competence centers within #PNRR #NextGenerationEU'
 alias: actionable-intelligence-competence-centers-within-pnrr-nextgenerationeu-next-generation-eu
 created: '2021-08-29 22:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3206
 ---
 
+PREVIOUS 
+NEXT 
+
 # Actionable intelligence and competence centers within #PNRR #NextGenerationEU
 
 - **Created:** 2021-08-29 22:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3206
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20210829_article.png)  

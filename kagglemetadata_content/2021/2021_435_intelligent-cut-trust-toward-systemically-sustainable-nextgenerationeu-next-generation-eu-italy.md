@@ -5,17 +5,20 @@ title: Intelligent cut and trust toward a systemically sustainable NextGeneratio
   in Italy
 alias: intelligent-cut-trust-toward-systemically-sustainable-nextgenerationeu-next-generation-eu-italy
 created: '2021-02-05 21:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 4136
 ---
 
+PREVIOUS 
+NEXT 
+
 # Intelligent cut and trust toward a systemically sustainable NextGenerationEU in Italy
 
 - **Created:** 2021-02-05 21:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4136
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20210205_article.png)  

@@ -4,17 +4,20 @@ id: 460
 title: 'Elections, democracy, #NextGenerationEU, #PNRR and... local issues'
 alias: elections-democracy-nextgenerationeu-next-generation-eu-pnrr-local-issues
 created: '2021-10-24 10:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3307
 ---
 
+PREVIOUS 
+NEXT 
+
 # Elections, democracy, #NextGenerationEU, #PNRR and... local issues
 
 - **Created:** 2021-10-24 10:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3307
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20211024_article.png)  

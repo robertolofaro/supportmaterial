@@ -5,17 +5,20 @@ title: Systemic details in a data-centric society - business from manufacturing 
   banking to citizens
 alias: systemic-details-data-centric-society-business-manufacturing-banking-citizens
 created: '2021-07-01 23:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3559
 ---
 
+PREVIOUS 
+NEXT 
+
 # Systemic details in a data-centric society - business from manufacturing to banking to citizens
 
 - **Created:** 2021-07-01 23:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3559
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20210701_article.png)  

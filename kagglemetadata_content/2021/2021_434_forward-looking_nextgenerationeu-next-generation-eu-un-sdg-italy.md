@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1614
 ---
 
+PREVIOUS 
+NEXT 
+
 # For a forward-looking NextGenerationEU based on UN SDGs in Italy
 
 - **Created:** 2021-01-31 13:00:00
