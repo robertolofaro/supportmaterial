@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 616
 ---
 
+PREVIOUS 
+NEXT 
+
 # Renfrew - Loot, Legitimacy and Ownership - ISBN 0715630342 - 3.5/5
 
 - **Created:** 2018-04-26 09:53:44

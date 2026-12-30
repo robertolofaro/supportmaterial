@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 367
 ---
 
+PREVIOUS 
+NEXT 
+
 # Gonzalez-Trevijano - Dragones de la pol&iacute;tica - ISBN 9788481098563 - 3.5/5
 
 - **Created:** 2018-05-02 12:56:17

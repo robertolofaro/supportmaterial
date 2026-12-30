@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 181
 ---
 
+PREVIOUS 
+NEXT 
+
 # Hamilton - The Federalist (The John Harvard Library) - ISBN 0674035739 - 3.5/5
 
 - **Created:** 2018-05-01 22:48:07

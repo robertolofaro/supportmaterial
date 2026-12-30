@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 295
 ---
 
+PREVIOUS 
+NEXT 
+
 # Milanato - Demand Planning - ISBN 8847008212 - 4/5
 
 - **Created:** 2018-05-02 12:59:44

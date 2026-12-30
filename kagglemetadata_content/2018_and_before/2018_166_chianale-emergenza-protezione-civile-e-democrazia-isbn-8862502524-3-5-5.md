@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 102
 ---
 
+PREVIOUS 
+NEXT 
+
 # Chianale - Emergenza! Protezione civile e democrazia - ISBN 8862502524 - 3.5/5
 
 - **Created:** 2018-04-27 10:10:24

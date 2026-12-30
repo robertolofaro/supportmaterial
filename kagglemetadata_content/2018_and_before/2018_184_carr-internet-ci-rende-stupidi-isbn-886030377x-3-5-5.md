@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 119
 ---
 
+PREVIOUS 
+NEXT 
+
 # Carr - Internet ci rende stupidi? - ISBN 886030377X - 3.5/5
 
 - **Created:** 2018-04-30 11:58:08

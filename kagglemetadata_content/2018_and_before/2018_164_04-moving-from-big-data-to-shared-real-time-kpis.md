@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 841
 ---
 
+PREVIOUS [CenturyOfTheCommons03 The not-so-boring company - innovation](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2017_129_03-the-not-so-boring-company-innovation.md)
+NEXT 
+
 # CenturyOfTheCommons04 Moving from #big #data to #shared #real #time #KPIs 
 
 - **Created:** 2018-04-26 14:21:41

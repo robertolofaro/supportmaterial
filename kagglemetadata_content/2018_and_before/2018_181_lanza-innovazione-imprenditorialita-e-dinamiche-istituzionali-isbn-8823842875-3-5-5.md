@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 75
 ---
 
+PREVIOUS 
+NEXT 
+
 # Lanza - Innovazione, imprenditorialit&agrave; e dinamiche istituzionali - ISBN 8823842875 - 3.5/5
 
 - **Created:** 2018-04-30 11:56:13

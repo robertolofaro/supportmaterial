@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 288
 ---
 
+PREVIOUS 
+NEXT 
+
 # Stewart - Leadership under Pressure - ISBN 0749456558 - 3.5/5
 
 - **Created:** 2018-05-01 22:40:09

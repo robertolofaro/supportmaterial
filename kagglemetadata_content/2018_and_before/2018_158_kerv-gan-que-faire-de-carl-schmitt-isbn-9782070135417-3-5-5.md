@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 236
 ---
 
+PREVIOUS 
+NEXT 
+
 # Kerv&eacute;gan - Que faire de Carl Schmitt? - ISBN 9782070135417 - 3.5/5
 
 - **Created:** 2018-04-26 09:42:00

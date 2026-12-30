@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 580
 ---
 
+PREVIOUS 
+NEXT 
+
 # Imbriani - Macroeconomia - ISBN 8860084059 - 4/5
 
 - **Created:** 2018-05-02 13:02:20

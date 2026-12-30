@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 70
 ---
 
+PREVIOUS 
+NEXT 
+
 # M&uuml;ller - L'enigma democrazia: le idee politiche nell'Europa del Novecento - ISBN 9788806213008 - 3.5/5
 
 - **Created:** 2018-04-30 11:54:45

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 103
 ---
 
+PREVIOUS 
+NEXT 
+
 # Smith - The Bonapartes: The History of a Dynasty - ISBN 1852855789 - 3.5/5
 
 - **Created:** 2018-04-27 10:18:35

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 844
 ---
 
+PREVIOUS 
+NEXT 
+
 # Kawasaki - The Art of Social Media - ISBN 1591848075 - 3.5/5
 
 - **Created:** 2018-05-02 12:48:27

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 69
 ---
 
+PREVIOUS 
+NEXT 
+
 # Wirtz-Iacovone - Marketing dei servizi - ISBN 8871925130 - 3.5/5
 
 - **Created:** 2018-05-02 12:49:32

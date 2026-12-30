@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 154
 ---
 
+PREVIOUS 
+NEXT 
+
 # Mayer-Sch&ouml;nberger - Big data - ISBN 8811682479 - 4/5
 
 - **Created:** 2018-05-02 13:01:29

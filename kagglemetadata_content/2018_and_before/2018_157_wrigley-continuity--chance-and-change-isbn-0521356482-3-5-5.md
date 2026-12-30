@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 967
 ---
 
+PREVIOUS 
+NEXT 
+
 # Wrigley - Continuity, Chance and Change - ISBN 0521356482 - 3.5/5
 
 - **Created:** 2018-04-26 09:38:07

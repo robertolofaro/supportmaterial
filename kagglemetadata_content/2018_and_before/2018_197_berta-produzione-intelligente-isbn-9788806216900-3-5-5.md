@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 283
 ---
 
+PREVIOUS 
+NEXT 
+
 # Berta - Produzione intelligente - ISBN 9788806216900 - 3.5/5
 
 - **Created:** 2018-05-02 12:47:11

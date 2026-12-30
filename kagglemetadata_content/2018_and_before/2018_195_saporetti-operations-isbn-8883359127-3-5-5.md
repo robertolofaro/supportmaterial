@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 56
 ---
 
+PREVIOUS 
+NEXT 
+
 # Saporetti - Operations - ISBN 8883359127 - 3.5/5
 
 - **Created:** 2018-05-02 12:43:12

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 308
 ---
 
+PREVIOUS 
+NEXT 
+
 # Godart - L'invenzione della scrittura - ISBN 8806206680 - 3.5/5
 
 - **Created:** 2018-05-02 12:55:22

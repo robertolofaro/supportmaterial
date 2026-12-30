@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 700
 ---
 
+PREVIOUS 
+NEXT 
+
 # Rosefielde - Russia in the 21st century - ISBN 9780521836784 - 3.5/5
 
 - **Created:** 2018-04-30 11:52:09

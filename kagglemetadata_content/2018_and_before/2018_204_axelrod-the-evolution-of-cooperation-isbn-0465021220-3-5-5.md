@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 247
 ---
 
+PREVIOUS 
+NEXT 
+
 # Axelrod - The evolution of cooperation - ISBN 0465021220 - 3.5/5
 
 - **Created:** 2018-05-02 12:54:32
