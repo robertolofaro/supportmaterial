@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 2066
 ---
 
+PREVIOUS 
+NEXT 
+
 # #unbundling #organization s for #business40 and #chain of #trust - the business side
 
 - **Created:** 2019-04-09 09:16:42

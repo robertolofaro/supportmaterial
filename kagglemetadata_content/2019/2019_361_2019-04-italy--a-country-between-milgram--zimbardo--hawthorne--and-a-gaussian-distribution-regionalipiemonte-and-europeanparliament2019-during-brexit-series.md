@@ -13,6 +13,9 @@ id_next: 362
 word_count_net: 3819
 ---
 
+PREVIOUS [2019-03 An election on #commons and #partisanship ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_360_2019-03-an-election-on-commons-and-partisanship-regionalipiemonte-and-europeanparliament2019-during-brexit-series.md)
+NEXT [2019-05 #Turin - the day after #elections and #FCA announce ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_362_2019-05-turin-the-day-after-elections-and-fca-announce-regionalipiemonte-and-europeanparliament2019-during-brexit-series.md)
+
 # 2019-04 #Italy, A country between Milgram, Zimbardo, Hawthorne, and... a Gaussian distribution ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )
 
 - **Created:** 2019-05-19 10:13:01

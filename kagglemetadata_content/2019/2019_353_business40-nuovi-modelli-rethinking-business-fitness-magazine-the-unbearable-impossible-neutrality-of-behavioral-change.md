@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1493
 ---
 
+PREVIOUS 
+NEXT 
+
 # The unbearable impossible #neutrality of (#behavioral) #change
 
 - **Created:** 2019-02-04 22:37:34

@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 1604
 ---
 
+PREVIOUS 
+NEXT 
+
 # #democratic #data #centric #business at the #Edge + #circular #economy = #revitalizing #local #communities
 
 - **Created:** 2019-07-03 14:03:31

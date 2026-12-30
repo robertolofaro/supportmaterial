@@ -12,6 +12,9 @@ id_next: 391
 word_count_net: 5643
 ---
 
+PREVIOUS [Assessing systemically: the business side #digital #transformation #automotive #mobility #Italy #Turin #FCA](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_374_assessing-systemically-the-business-side.md)
+NEXT [Assessing systemically: the data side of #European #Union #integration within #digital #transformation](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_391_assessing-systemically-the-data-side-of-european-union-integration-within-digital-transformation.md)
+
 # Assessing systemically: the political side #digital #transformation #Italy #Piedmont #Turin #swarm #politics
 
 - **Created:** 2019-09-30 22:47:15

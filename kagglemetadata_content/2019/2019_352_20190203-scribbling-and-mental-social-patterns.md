@@ -11,6 +11,9 @@ id_next: 384
 word_count_net: 1397
 ---
 
+PREVIOUS [BookBlog20190105 when book drafting extends into cross-media](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_345_20190105-when-book-drafting-extends-into-cross-media.md)
+NEXT [BookBlog20191208 Decisions and organizational memory - background ](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_384_20191208-decisions-and-organizational-memory-background.md)
+
 # BookBlog20190203 Scribbling and mental/social patterns
 
 - **Created:** 2019-02-03 15:51:38

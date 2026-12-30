@@ -12,6 +12,9 @@ id_next: 465
 word_count_net: 322
 ---
 
+PREVIOUS [Book10. Just another book on innovation (in Italy) (vol. 4 of "Connecting the Dots") ISBN 978-1723163937 2018-07-15](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2018_308_10-just-another-book-on-innovation-in-italy-vol-4-of-connecting-the-dots-isbn-978-1723163937.md)
+NEXT [Book12. The business side of BYOD 2: you are the device & privacy at Edge 979-8539685225 2021-12-29](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_465_12-business-side-byod-2-you-are-the-device-privacy-at-edge-isbn-979-8539685225.md)
+
 # Book11. From #dataleaks to #consentdata (vol. 5 of "Connecting the Dots") ISBN 978-1794049963 2019-01-16
 
 - **Created:** 2019-01-18 17:25:12

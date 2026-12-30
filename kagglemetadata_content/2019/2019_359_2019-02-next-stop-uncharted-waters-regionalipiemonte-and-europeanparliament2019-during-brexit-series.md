@@ -12,6 +12,9 @@ id_next: 360
 word_count_net: 2817
 ---
 
+PREVIOUS [201901- Is the #ecosystem #ready for the #elections ? ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_357_201901-is-the-ecosystem-ready-for-the-elections-regionalipiemonte-and-europeanparliament2019-during-brexit-series.md)
+NEXT [2019-03 An election on #commons and #partisanship ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_360_2019-03-an-election-on-commons-and-partisanship-regionalipiemonte-and-europeanparliament2019-during-brexit-series.md)
+
 # 2019-02 Next stop: uncharted waters ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )
 
 - **Created:** 2019-04-15 23:50:42

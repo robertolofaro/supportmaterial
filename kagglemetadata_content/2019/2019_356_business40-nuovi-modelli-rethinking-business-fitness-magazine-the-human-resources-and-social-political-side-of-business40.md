@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1527
 ---
 
+PREVIOUS 
+NEXT 
+
 # The #human #resources and #social #political side of #business40
 
 - **Created:** 2019-04-01 20:13:51

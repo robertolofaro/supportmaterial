@@ -12,6 +12,9 @@ id_next: 361
 word_count_net: 1992
 ---
 
+PREVIOUS [2019-02 Next stop: uncharted waters ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_359_2019-02-next-stop-uncharted-waters-regionalipiemonte-and-europeanparliament2019-during-brexit-series.md)
+NEXT [2019-04 #Italy, A country between Milgram, Zimbardo, Hawthorne, and... a Gaussian distribution ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_361_2019-04-italy--a-country-between-milgram--zimbardo--hawthorne--and-a-gaussian-distribution-regionalipiemonte-and-europeanparliament2019-during-brexit-series.md)
+
 # 2019-03 An election on #commons and #partisanship ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )
 
 - **Created:** 2019-05-07 12:53:34

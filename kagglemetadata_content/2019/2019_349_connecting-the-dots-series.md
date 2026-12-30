@@ -11,6 +11,9 @@ id_next: 354
 word_count_net: 188
 ---
 
+PREVIOUS 
+NEXT [Connecting the dots series - the video outline](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_354_business40-nuovi-modelli-rethinking-business-fitness-magazine-connecting-the-dots-series-the-video-outline.md)
+
 # Connecting the dots series
 
 - **Created:** 2019-01-20 22:20:47

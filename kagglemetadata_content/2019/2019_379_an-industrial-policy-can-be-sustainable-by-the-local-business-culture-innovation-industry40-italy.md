@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 2799
 ---
 
+PREVIOUS 
+NEXT 
+
 # An #industrial #policy ? Can be sustainable by the #local #business #culture ? #innovation #industry40 #Italy
 
 - **Created:** 2019-11-10 23:30:18

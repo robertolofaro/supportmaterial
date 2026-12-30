@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 4793
 ---
 
+PREVIOUS 
+NEXT 
+
 # Being there - #rethinking #work and #urban #living - the case of #Italy
 
 - **Created:** 2019-11-07 20:58:22

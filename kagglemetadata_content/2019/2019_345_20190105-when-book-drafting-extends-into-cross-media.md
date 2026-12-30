@@ -11,6 +11,9 @@ id_next: 352
 word_count_net: 498
 ---
 
+PREVIOUS [BookBlog20180604 "The Business Side of" series concept #GDPR #BYOD #privacy #change](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2018_302_20180604--the-business-side-of--series-concept-gdpr-byod-privacy-change.md)
+NEXT [BookBlog20190203 Scribbling and mental/social patterns](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_352_20190203-scribbling-and-mental-social-patterns.md)
+
 # BookBlog20190105 when book drafting extends into cross-media
 
 - **Created:** 2019-01-05 15:29:04

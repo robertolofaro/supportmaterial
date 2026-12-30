@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 923
 ---
 
+PREVIOUS 
+NEXT 
+
 # Data democracy
 
 - **Created:** 2019-12-30 13:45:26

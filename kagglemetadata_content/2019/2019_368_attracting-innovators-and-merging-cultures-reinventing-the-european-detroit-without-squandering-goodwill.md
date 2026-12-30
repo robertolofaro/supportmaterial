@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 1995
 ---
 
+PREVIOUS 
+NEXT 
+
 # #attracting #innovators and #merging #cultures - reinventing the European Detroit without squandering goodwill
 
 - **Created:** 2019-08-06 20:51:18

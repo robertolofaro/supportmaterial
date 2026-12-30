@@ -11,6 +11,9 @@ id_next: 380
 word_count_net: 814
 ---
 
+PREVIOUS [Wordbook: Argument vs negotiation](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_370_argument-vs-negotiation.md)
+NEXT [Wordbook: Democratizing #opendata - ECB speeches case](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_380_democratizing-opendata-ecb-speeches-case.md)
+
 # Wordbook: Reverse communication a.k.a. Spinning - game theory and communication
 
 - **Created:** 2019-08-23 13:17:12

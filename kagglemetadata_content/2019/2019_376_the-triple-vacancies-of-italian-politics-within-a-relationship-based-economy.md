@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 2558
 ---
 
+PREVIOUS 
+NEXT 
+
 # The triple vacancies of #Italian #politics within a #relationship-based #economy
 
 - **Created:** 2019-10-15 07:34:27

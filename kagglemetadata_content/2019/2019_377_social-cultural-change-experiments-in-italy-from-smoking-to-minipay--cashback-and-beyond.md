@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 6155
 ---
 
+PREVIOUS 
+NEXT 
+
 # Social cultural change experiments in Italy - from smoking to minipay, cashback and beyond
 
 - **Created:** 2019-10-20 22:11:43

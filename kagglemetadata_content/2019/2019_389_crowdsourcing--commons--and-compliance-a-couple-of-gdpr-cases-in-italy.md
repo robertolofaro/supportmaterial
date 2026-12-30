@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 2624
 ---
 
+PREVIOUS 
+NEXT 
+
 # #crowdsourcing , #commons , and... #compliance - a couple of #GDPR cases in Italy
 
 - **Created:** 2019-12-19 23:33:28

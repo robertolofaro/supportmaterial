@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 3389
 ---
 
+PREVIOUS 
+NEXT 
+
 # the #hype #alert on #4thindustrialrevolution  and #reinventing the #business of #government : quis custodiet ipsos custodes
 
 - **Created:** 2019-07-21 16:57:28

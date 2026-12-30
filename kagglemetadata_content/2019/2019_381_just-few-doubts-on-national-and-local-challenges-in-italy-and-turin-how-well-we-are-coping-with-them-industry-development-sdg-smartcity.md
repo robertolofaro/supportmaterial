@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 5841
 ---
 
+PREVIOUS 
+NEXT 
+
 # just few doubts on #national and #local challenges in #Italy and #Turin - how well we are coping with them - #industry #development #SDG #smartcity
 
 - **Created:** 2019-11-26 22:49:03

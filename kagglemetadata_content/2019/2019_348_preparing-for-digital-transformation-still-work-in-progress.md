@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 2389
 ---
 
+PREVIOUS 
+NEXT 
+
 # Preparing for #digital #transformation ? Still work in progress
 
 - **Created:** 2019-01-18 22:44:01

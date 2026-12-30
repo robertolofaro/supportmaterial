@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1975
 ---
 
+PREVIOUS [Connecting the dots series](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_349_connecting-the-dots-series.md)
+NEXT 
+
 # Connecting the dots series - the video outline
 
 - **Created:** 2019-02-14 21:50:33

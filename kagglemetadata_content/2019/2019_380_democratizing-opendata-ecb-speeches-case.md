@@ -11,6 +11,9 @@ id_next: 383
 word_count_net: 1857
 ---
 
+PREVIOUS [Wordbook: Reverse communication a.k.a. Spinning - game theory and communication](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_371_reverse-communication-a-k-a-spinning-game-theory-and-communication.md)
+NEXT [Wordbook: Decisions and organizational memory](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_383_decisions-and-organizational-memory.md)
+
 # Wordbook: Democratizing #opendata - ECB speeches case
 
 - **Created:** 2019-11-19 21:45:24

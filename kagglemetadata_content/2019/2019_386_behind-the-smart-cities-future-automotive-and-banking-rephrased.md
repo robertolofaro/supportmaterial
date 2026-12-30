@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 4723
 ---
 
+PREVIOUS 
+NEXT 
+
 # Behind the #smart #cities #future - #automotive and #banking rephrased
 
 - **Created:** 2019-12-12 10:31:24

@@ -11,6 +11,9 @@ id_next: 390
 word_count_net: 567
 ---
 
+PREVIOUS [Wordbook: Democratizing #opendata - ECB speeches case](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_380_democratizing-opendata-ecb-speeches-case.md)
+NEXT [Wordbook: Digital Transformation and Innovation- the social impacts](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_390_digital-transformation-and-innovation-the-social-impacts.md)
+
 # Wordbook: Decisions and organizational memory
 
 - **Created:** 2019-12-08 15:05:16

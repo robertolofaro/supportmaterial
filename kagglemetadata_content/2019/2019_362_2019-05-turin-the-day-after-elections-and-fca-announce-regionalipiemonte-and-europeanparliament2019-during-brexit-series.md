@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 1610
 ---
 
+PREVIOUS [2019-04 #Italy, A country between Milgram, Zimbardo, Hawthorne, and... a Gaussian distribution ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_361_2019-04-italy--a-country-between-milgram--zimbardo--hawthorne--and-a-gaussian-distribution-regionalipiemonte-and-europeanparliament2019-during-brexit-series.md)
+NEXT 
+
 # 2019-05 #Turin - the day after #elections and #FCA announce ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )
 
 - **Created:** 2019-05-27 13:35:03

@@ -12,6 +12,9 @@ id_next: 375
 word_count_net: 4672
 ---
 
+PREVIOUS 
+NEXT [Assessing systemically: the political side #digital #transformation #Italy #Piedmont #Turin #swarm #politics](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_375_assessing-systemically-the-political-side.md)
+
 # Assessing systemically: the business side #digital #transformation #automotive #mobility #Italy #Turin #FCA
 
 - **Created:** 2019-09-23 06:15:43

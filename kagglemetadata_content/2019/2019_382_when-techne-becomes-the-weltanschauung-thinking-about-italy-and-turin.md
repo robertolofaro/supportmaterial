@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 5270
 ---
 
+PREVIOUS 
+NEXT 
+
 # when #techn&eacute; becomes the #Weltanschauung- thinking about #Italy and #Turin
 
 - **Created:** 2019-12-01 22:04:39

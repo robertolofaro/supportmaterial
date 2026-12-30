@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1917
 ---
 
+PREVIOUS 
+NEXT 
+
 # From #datalakes to #datapersonalislands - #consentdata
 
 - **Created:** 2019-01-25 16:57:38

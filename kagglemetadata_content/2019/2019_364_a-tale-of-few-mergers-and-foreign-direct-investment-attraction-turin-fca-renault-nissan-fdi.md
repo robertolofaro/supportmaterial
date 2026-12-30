@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 1387
 ---
 
+PREVIOUS 
+NEXT 
+
 # A tale of few mergers and foreign direct investment attraction #Turin #FCA #Renault #Nissan #FDI
 
 - **Created:** 2019-06-17 21:41:43

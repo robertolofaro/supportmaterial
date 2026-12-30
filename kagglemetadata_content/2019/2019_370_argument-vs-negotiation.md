@@ -11,6 +11,9 @@ id_next: 371
 word_count_net: 182
 ---
 
+PREVIOUS 
+NEXT [Wordbook: Reverse communication a.k.a. Spinning - game theory and communication](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_371_reverse-communication-a-k-a-spinning-game-theory-and-communication.md)
+
 # Wordbook: Argument vs negotiation
 
 - **Created:** 2019-08-23 13:15:02

@@ -12,6 +12,9 @@ id_next: 359
 word_count_net: 1241
 ---
 
+PREVIOUS 
+NEXT [2019-02 Next stop: uncharted waters ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_359_2019-02-next-stop-uncharted-waters-regionalipiemonte-and-europeanparliament2019-during-brexit-series.md)
+
 # 201901- Is the #ecosystem #ready for the #elections ? ( #RegionaliPiemonte and #EuropeanParliament2019 during #Brexit series )
 
 - **Created:** 2019-04-02 22:04:19

@@ -11,6 +11,9 @@ id_next: 396
 word_count_net: 832
 ---
 
+PREVIOUS [Wordbook: Decisions and organizational memory](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_383_decisions-and-organizational-memory.md)
+NEXT [Wordbook: Asymptote vs. Osintot - the impact of ignorance on planning](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_396_asymptote-vs-osintot-the-impact-of-ignorance-on-planning.md)
+
 # Wordbook: Digital Transformation and Innovation- the social impacts
 
 - **Created:** 2019-12-28 21:27:11

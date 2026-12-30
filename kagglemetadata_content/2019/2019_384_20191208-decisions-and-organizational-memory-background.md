@@ -11,6 +11,9 @@ id_next: 432
 word_count_net: 1456
 ---
 
+PREVIOUS [BookBlog20190203 Scribbling and mental/social patterns](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_352_20190203-scribbling-and-mental-social-patterns.md)
+NEXT [BookBlog20201223 It takes a (global) village - introducing the CitizenAudit book series](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_432_20201223-it-takes-a-global-village-introducing-citizen-audit-book-series.md)
+
 # BookBlog20191208 Decisions and organizational memory - background 
 
 - **Created:** 2019-12-08 15:13:38
