@@ -4,17 +4,20 @@ id: 666
 title: 'The future of Europe: a new "dual use" concept #Italy #European #Union #defense'
 alias: future-europe-new-dual-use-concept-italy-european-union-defense
 created: '2026-08-04 22:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 667
 word_count_net: 4742
 ---
 
+PREVIOUS 
+NEXT [The future of Europe: the supply chain of resilience and its lifecycle - the case of #Italy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_667_future-europe-supply-chain-resilience-lifecycle-case-italy.md)
+
 # The future of Europe: a new "dual use" concept #Italy #European #Union #defense
 
 - **Created:** 2026-08-04 22:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4742
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/08/20260804_article.png)

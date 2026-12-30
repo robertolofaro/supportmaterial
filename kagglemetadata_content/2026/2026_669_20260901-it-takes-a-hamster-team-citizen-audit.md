@@ -4,17 +4,20 @@ id: 669
 title: BookBlog20260901 It takes a hamster team & citizen audit
 alias: 20260901-it-takes-a-hamster-team-citizen-audit
 created: '2026-09-01 11:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 665
 id_next: 677
 word_count_net: 1474
 ---
 
+PREVIOUS [BookBlog20260801 The Weltanschauung of evidence-based publishing](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_665_20260801-weltanschauung-evidence-based-publishing.md)
+NEXT [BooksBlog20260928 Going forensic and collaborative AI](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_677_20260928-going-forensic-collaborative-ai-artificial-intelligence.md)
+
 # BookBlog20260901 It takes a hamster team & citizen audit
 
 - **Created:** 2026-09-01 11:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1474
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260901_article.png)

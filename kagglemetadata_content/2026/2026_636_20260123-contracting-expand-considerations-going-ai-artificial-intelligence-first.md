@@ -4,17 +4,20 @@ id: 636
 title: BookBlog20260123 Contracting to expand and considerations on "going AI-First"
 alias: 20260123-contracting-expand-considerations-going-ai-artificial-intelligence-first
 created: '2026-01-23 10:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 634
 id_next: 641
 word_count_net: 3667
 ---
 
+PREVIOUS [BookBlog20260109 January ongoing publishing and planned releases](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_634_20260109-january-ongoing-publishing-planned-releases.md)
+NEXT [BookBlog20260308 A new book on communication between humans and AIs](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_641_20260308-new-book-communication-human-ai-artificial-intelligence.md)
+
 # BookBlog20260123 Contracting to expand and considerations on "going AI-First"
 
 - **Created:** 2026-01-23 10:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3667
 
 This is a short article to continue on the previous [BookBlog20260109 January ongoing publishing and planned releases](https://robertolofaro.com/index.php?page=634)

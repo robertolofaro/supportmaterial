@@ -4,17 +4,20 @@ id: 648
 title: BookBlog20260406 A month after, few months ahead
 alias: 20260406-month-after-few-months-ahead
 created: '2026-04-06 16:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 641
 id_next: 650
 word_count_net: 1645
 ---
 
+PREVIOUS [BookBlog20260308 A new book on communication between humans and AIs](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_641_20260308-new-book-communication-human-ai-artificial-intelligence.md)
+NEXT [BookBlog20260420 Back to seven millions, actually over eight, and more AI bits](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_650_20260420-back-to-seven-millions-actually-over-eight-more-ai-bits.md)
+
 # BookBlog20260406 A month after, few months ahead
 
 - **Created:** 2026-04-06 16:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1645
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/04/20260406_article.png)

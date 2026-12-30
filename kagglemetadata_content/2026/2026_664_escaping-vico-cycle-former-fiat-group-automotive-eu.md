@@ -4,17 +4,20 @@ id: 664
 title: 'Escaping the Vico cycle for the former FIAT group #automotive #EU'
 alias: escaping-vico-cycle-former-fiat-group-automotive-eu
 created: '2026-07-29 23:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 4068
 ---
 
+PREVIOUS 
+NEXT 
+
 # Escaping the Vico cycle for the former FIAT group #automotive #EU
 
 - **Created:** 2026-07-29 23:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4068
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/07/20260729_article_2.png)

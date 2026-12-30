@@ -5,19 +5,23 @@ title: "Too Big To Fail 2 In Europe: 5- the #defence of the #realm #cultural #ch
   \ #European #Union\r\n\r\n"
 alias: too-big-to-fail-2-in-europe-5-defense-defence-realm-cultural-change-european-union-eu
 created: '2026-03-10 23:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 622
 id_next: 0
 word_count_net: 9601
 ---
 
+PREVIOUS [Too Big To Fail 2 In Europe: 4- #bureaucracy meets #cultural #change and #AI #European #Union
+](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_622_too-big-to-fail-2-in-europe-4-bureaucracy-meets-cultural-change-ai-european-union-eu.md)
+NEXT 
+
 # Too Big To Fail 2 In Europe: 5- the #defence of the #realm #cultural #change #European #Union
 
 
 
 - **Created:** 2026-03-10 23:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 9601
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/03/20260310_article.png)

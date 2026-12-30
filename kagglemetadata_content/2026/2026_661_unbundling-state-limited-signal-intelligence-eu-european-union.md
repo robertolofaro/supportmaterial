@@ -4,17 +4,20 @@ id: 661
 title: 'Unbundling the State and (limited) signal intelligence #Turin #Italy #EU'
 alias: unbundling-state-limited-signal-intelligence-eu-european-union
 created: '2026-07-01 23:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 16032
 ---
 
+PREVIOUS 
+NEXT 
+
 # Unbundling the State and (limited) signal intelligence #Turin #Italy #EU
 
 - **Created:** 2026-07-01 23:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 16032
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/07/20260701_article.png)

@@ -5,17 +5,20 @@ title: 'Organizational Support 19: Structural knowledge and continuous improveme
   the AI side'
 alias: organizational-support-structural-knowledge-continuous-improvement-ai-side
 created: '2026-09-11 13:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 683
 word_count_net: 4586
 ---
 
+PREVIOUS 
+NEXT [Organizational Support 20: AI-augmented Financial Controlling - an incremental approach ](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_683_organizational-support-ai-augmented-financial-controlling-incremental-approach.md)
+
 # Organizational Support 19: Structural knowledge and continuous improvement- the AI side
 
 - **Created:** 2026-09-11 13:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4586
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260911_article.png)

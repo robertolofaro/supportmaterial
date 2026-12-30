@@ -4,17 +4,20 @@ id: 673
 title: 'The future of Europe: framing entrepreneurship- 28th feasibility and roadmap'
 alias: future-europe-framing-entrepreneurship-28th-feasibility-roadmap-european-union
 created: '2026-09-21 21:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 668
 id_next: 0
 word_count_net: 6265
 ---
 
+PREVIOUS [The future of Europe: balancing States and Union](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_668_future-europe-balancing-states-and-union-european-union.md)
+NEXT 
+
 # The future of Europe: framing entrepreneurship- 28th feasibility and roadmap
 
 - **Created:** 2026-09-21 21:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6265
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260921_article.png)

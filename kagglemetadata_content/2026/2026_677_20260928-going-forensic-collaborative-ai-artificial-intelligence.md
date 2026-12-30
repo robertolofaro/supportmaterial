@@ -4,17 +4,20 @@ id: 677
 title: BooksBlog20260928 Going forensic and collaborative AI
 alias: 20260928-going-forensic-collaborative-ai-artificial-intelligence
 created: '2026-09-28 09:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 669
 id_next: 0
 word_count_net: 4013
 ---
 
+PREVIOUS [BookBlog20260901 It takes a hamster team & citizen audit](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_669_20260901-it-takes-a-hamster-team-citizen-audit.md)
+NEXT 
+
 # BooksBlog20260928 Going forensic and collaborative AI
 
 - **Created:** 2026-09-28 09:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4013
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260928_article.png)

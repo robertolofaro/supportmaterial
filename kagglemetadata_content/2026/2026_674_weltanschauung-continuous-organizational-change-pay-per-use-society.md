@@ -4,17 +4,20 @@ id: 674
 title: 'The Weltanschauung of continuous organizational change: pay-per-use society'
 alias: weltanschauung-continuous-organizational-change-pay-per-use-society
 created: '2026-09-23 19:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 675
 word_count_net: 5581
 ---
 
+PREVIOUS 
+NEXT [The Weltanschauung of continuous organizational change: make-or-buy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_675_weltanschauung-continuous-organizational-change-make-buy.md)
+
 # The Weltanschauung of continuous organizational change: pay-per-use society
 
 - **Created:** 2026-09-23 19:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5581
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260923_article.png)

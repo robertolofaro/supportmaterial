@@ -4,17 +4,20 @@ id: 679
 title: 'The future of Europe: defence of the realm'
 alias: future-europe-defence-realm
 created: '2026-10-01 09:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 668
 id_next: 684
 word_count_net: 1033
 ---
 
+PREVIOUS [The future of Europe: balancing States and Union](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_668_future-europe-balancing-states-and-union-european-union.md)
+NEXT [The future of Europe: harmonizing divergence](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_684_future-europe-harmonizing-divergence.md)
+
 # The future of Europe: defence of the realm
 
 - **Created:** 2026-10-01 09:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1033
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/10/20261001_article.png)

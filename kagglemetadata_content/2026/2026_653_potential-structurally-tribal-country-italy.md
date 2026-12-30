@@ -4,17 +4,20 @@ id: 653
 title: 'The potential of a structurally tribal country #Italy'
 alias: potential-structurally-tribal-country-italy
 created: '2026-05-23 22:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 11505
 ---
 
+PREVIOUS 
+NEXT 
+
 # The potential of a structurally tribal country #Italy
 
 - **Created:** 2026-05-23 22:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 11505
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/05/20260523_article.png)

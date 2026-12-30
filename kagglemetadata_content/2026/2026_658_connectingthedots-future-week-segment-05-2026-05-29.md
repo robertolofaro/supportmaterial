@@ -4,17 +4,20 @@ id: 658
 title: 'ConnectingTheDots - #FutureWeek - segment 05: 2026-05-29'
 alias: connectingthedots-future-week-segment-05-2026-05-29
 created: '2026-05-29 22:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 657
 id_next: 0
 word_count_net: 3432
 ---
 
+PREVIOUS [ConnectingTheDots - #FutureWeek - segment 04: 2026-05-28](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_657_connectingthedots-future-week-segment-04-2026-05-28.md)
+NEXT 
+
 # ConnectingTheDots - #FutureWeek - segment 05: 2026-05-29
 
 - **Created:** 2026-05-29 22:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3432
 
 This article, as announced Monday on Linkedin, is an experiment.

@@ -5,17 +5,20 @@ title: 'Organizational Support 20: AI-augmented Financial Controlling - an incre
   approach '
 alias: organizational-support-ai-augmented-financial-controlling-incremental-approach
 created: '2026-10-14 18:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 671
 id_next: 686
 word_count_net: 5698
 ---
 
+PREVIOUS [Organizational Support 19: Structural knowledge and continuous improvement- the AI side](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_671_organizational-support-structural-knowledge-continuous-improvement-ai-side.md)
+NEXT [Organizational Support 21: a month with Claude- it's the method](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_686_organizational-support-one-month-with-claude-it-is-the-method.md)
+
 # Organizational Support 20: AI-augmented Financial Controlling - an incremental approach 
 
 - **Created:** 2026-10-14 18:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5698
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/10/20261014_article.png)

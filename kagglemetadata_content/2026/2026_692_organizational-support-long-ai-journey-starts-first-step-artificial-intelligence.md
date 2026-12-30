@@ -4,17 +4,20 @@ id: 692
 title: 'Organizational Support 22: a long AI journey starts with the first step'
 alias: organizational-support-long-ai-journey-starts-first-step-artificial-intelligence
 created: '2026-12-18 15:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 686
 id_next: 0
 word_count_net: 4992
 ---
 
+PREVIOUS [Organizational Support 21: a month with Claude- it's the method](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_686_organizational-support-one-month-with-claude-it-is-the-method.md)
+NEXT 
+
 # Organizational Support 22: a long AI journey starts with the first step
 
 - **Created:** 2026-12-18 15:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4992
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/12/20261218_article.png)

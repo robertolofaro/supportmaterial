@@ -4,17 +4,20 @@ id: 649
 title: Electoral law and social contract
 alias: electoral-law-social-contract
 created: '2026-04-10 23:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7417
 ---
 
+PREVIOUS 
+NEXT 
+
 # Electoral law and social contract
 
 - **Created:** 2026-04-10 23:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7417
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/04/20260410_article.png)

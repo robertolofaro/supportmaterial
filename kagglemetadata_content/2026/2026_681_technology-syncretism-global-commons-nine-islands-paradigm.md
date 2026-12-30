@@ -4,17 +4,20 @@ id: 681
 title: 'Techno-syncretism and global commons: the nine islands paradigm'
 alias: technology-syncretism-global-commons-nine-islands-paradigm
 created: '2026-10-09 07:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 668
 id_next: 0
 word_count_net: 2248
 ---
 
+PREVIOUS [The future of Europe: balancing States and Union](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_668_future-europe-balancing-states-and-union-european-union.md)
+NEXT 
+
 # Techno-syncretism and global commons: the nine islands paradigm
 
 - **Created:** 2026-10-09 07:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2248
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/10/20261009_article.png)

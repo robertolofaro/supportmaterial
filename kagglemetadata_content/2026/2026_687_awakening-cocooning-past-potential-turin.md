@@ -4,17 +4,20 @@ id: 687
 title: 'Awakening from cocooning into its past: the potential of Turin'
 alias: awakening-cocooning-past-potential-turin
 created: '2026-11-09 17:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 10137
 ---
 
+PREVIOUS 
+NEXT 
+
 # Awakening from cocooning into its past: the potential of Turin
 
 - **Created:** 2026-11-09 17:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 10137
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/11/20261109_article.png).

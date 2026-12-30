@@ -4,17 +4,20 @@ id: 670
 title: Reshuffling- ce sont des provinciaux
 alias: reshuffling-ce-sont-des-provinciaux
 created: '2026-09-05 23:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 6045
 ---
 
+PREVIOUS 
+NEXT 
+
 # Reshuffling- ce sont des provinciaux
 
 - **Created:** 2026-09-05 23:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6045
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260905_article.png)

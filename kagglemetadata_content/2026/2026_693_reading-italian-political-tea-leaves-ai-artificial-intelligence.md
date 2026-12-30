@@ -4,17 +4,20 @@ id: 693
 title: Reading the Italian political tea leaves with AI
 alias: reading-italian-political-tea-leaves-ai-artificial-intelligence
 created: '2026-12-19 18:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 1047
 ---
 
+PREVIOUS 
+NEXT 
+
 # Reading the Italian political tea leaves with AI
 
 - **Created:** 2026-12-19 18:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1047
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/12/20261219_article.png)

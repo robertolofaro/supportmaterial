@@ -5,17 +5,20 @@ title: 'The future of Europe: the supply chain of resilience and its lifecycle -
   case of #Italy'
 alias: future-europe-supply-chain-resilience-lifecycle-case-italy
 created: '2026-08-10 08:05:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 666
 id_next: 668
 word_count_net: 6032
 ---
 
+PREVIOUS [The future of Europe: a new "dual use" concept #Italy #European #Union #defense](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_666_future-europe-new-dual-use-concept-italy-european-union-defense.md)
+NEXT [The future of Europe: balancing States and Union](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_668_future-europe-balancing-states-and-union-european-union.md)
+
 # The future of Europe: the supply chain of resilience and its lifecycle - the case of #Italy
 
 - **Created:** 2026-08-10 08:05:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6032
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/08/20260809_article.png)

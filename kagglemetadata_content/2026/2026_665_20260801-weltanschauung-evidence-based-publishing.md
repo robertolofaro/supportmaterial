@@ -4,17 +4,20 @@ id: 665
 title: BookBlog20260801 The Weltanschauung of evidence-based publishing
 alias: 20260801-weltanschauung-evidence-based-publishing
 created: '2026-08-01 23:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 659
 id_next: 669
 word_count_net: 1482
 ---
 
+PREVIOUS [BookBlog20260602 Fostering a grassroots innovation ecosystem](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_659_20260602-fostering-grassroots-innovation-ecosystem.md)
+NEXT [BookBlog20260901 It takes a hamster team & citizen audit](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_669_20260901-it-takes-a-hamster-team-citizen-audit.md)
+
 # BookBlog20260801 The Weltanschauung of evidence-based publishing
 
 - **Created:** 2026-08-01 23:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1482
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/08/20260801_article.png)

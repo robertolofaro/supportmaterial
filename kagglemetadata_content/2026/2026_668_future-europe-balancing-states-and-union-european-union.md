@@ -4,17 +4,20 @@ id: 668
 title: 'The future of Europe: balancing States and Union'
 alias: future-europe-balancing-states-and-union-european-union
 created: '2026-08-21 10:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 667
 id_next: 673
 word_count_net: 8854
 ---
 
+PREVIOUS [The future of Europe: the supply chain of resilience and its lifecycle - the case of #Italy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_667_future-europe-supply-chain-resilience-lifecycle-case-italy.md)
+NEXT [The future of Europe: framing entrepreneurship- 28th feasibility and roadmap](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_673_future-europe-framing-entrepreneurship-28th-feasibility-roadmap-european-union.md)
+
 # The future of Europe: balancing States and Union
 
 - **Created:** 2026-08-21 10:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 8854
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/08/20260821_article.png)

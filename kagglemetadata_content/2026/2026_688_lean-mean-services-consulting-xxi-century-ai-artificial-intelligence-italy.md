@@ -4,17 +4,20 @@ id: 688
 title: 'Lean, not mean: services and consulting in the XXI AI-Century'
 alias: lean-mean-services-consulting-xxi-century-ai-artificial-intelligence-italy
 created: '2026-11-22 21:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 11260
 ---
 
+PREVIOUS 
+NEXT 
+
 # Lean, not mean: services and consulting in the XXI AI-Century
 
 - **Created:** 2026-11-22 21:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 11260
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/11/20261122_article.png)

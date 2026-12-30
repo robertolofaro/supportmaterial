@@ -5,17 +5,20 @@ title: 'The Weltanschauung of continuous organizational change: post-M&A integra
   dynamics'
 alias: weltanschauung-continuous-organizational-change-post-merger-acquisition-integration-dynamics
 created: '2026-09-25 22:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 675
 id_next: 0
 word_count_net: 5007
 ---
 
+PREVIOUS [The Weltanschauung of continuous organizational change: make-or-buy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_675_weltanschauung-continuous-organizational-change-make-buy.md)
+NEXT 
+
 # The Weltanschauung of continuous organizational change: post-M&A integration dynamics
 
 - **Created:** 2026-09-25 22:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5007
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260925_article.png)

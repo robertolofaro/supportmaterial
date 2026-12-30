@@ -4,17 +4,20 @@ id: 662
 title: 'Self-defeating choices and repositioning a territory #Turin #Italy'
 alias: self-defeating-choices-territory-repositioning-turin-italy
 created: '2026-07-15 10:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 6127
 ---
 
+PREVIOUS 
+NEXT 
+
 # Self-defeating choices and repositioning a territory #Turin #Italy
 
 - **Created:** 2026-07-15 10:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6127
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/07/20260715_article.png)

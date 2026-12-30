@@ -4,17 +4,20 @@ id: 652
 title: 'Rethinking talent lifecycle: a visual storytelling using Turin as a case study'
 alias: rethinking-talent-lifecycle-visual-storytelling-using-turin-case-study
 created: '2026-05-07 17:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 6497
 ---
 
+PREVIOUS 
+NEXT 
+
 # Rethinking talent lifecycle: a visual storytelling using Turin as a case study
 
 - **Created:** 2026-05-07 17:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6497
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/05/20260507_article.png)

@@ -4,17 +4,20 @@ id: 689
 title: 'The Cospaia of Europe: a gardener''s view'
 alias: cospaia-europe-gardener-view
 created: '2026-11-23 22:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 678
 id_next: 0
 word_count_net: 3769
 ---
 
+PREVIOUS [The Cospaia of Europe: gearing up](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_678_cospaia-europe-gearing-up.md)
+NEXT 
+
 # The Cospaia of Europe: a gardener's view
 
 - **Created:** 2026-11-23 22:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3769
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/11/20261123_article.png)

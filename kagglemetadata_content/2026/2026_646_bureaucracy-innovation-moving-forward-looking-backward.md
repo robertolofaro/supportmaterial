@@ -4,17 +4,20 @@ id: 646
 title: 'The bureaucracy of innovation: moving forward and looking backward'
 alias: bureaucracy-innovation-moving-forward-looking-backward
 created: '2026-03-28 23:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 3375
 ---
 
+PREVIOUS 
+NEXT 
+
 # The bureaucracy of innovation: moving forward and looking backward
 
 - **Created:** 2026-03-28 23:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3375
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/03/20260328_article.png)

@@ -4,17 +4,20 @@ id: 641
 title: BookBlog20260308 A new book on communication between humans and AIs
 alias: 20260308-new-book-communication-human-ai-artificial-intelligence
 created: '2026-03-08 16:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 636
 id_next: 648
 word_count_net: 619
 ---
 
+PREVIOUS [BookBlog20260123 Contracting to expand and considerations on "going AI-First"](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_636_20260123-contracting-expand-considerations-going-ai-artificial-intelligence-first.md)
+NEXT [BookBlog20260406 A month after, few months ahead](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_648_20260406-month-after-few-months-ahead.md)
+
 # BookBlog20260308 A new book on communication between humans and AIs
 
 - **Created:** 2026-03-08 16:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 619
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/03/20260308_article.png)

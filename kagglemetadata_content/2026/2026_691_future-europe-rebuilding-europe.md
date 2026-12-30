@@ -4,17 +4,20 @@ id: 691
 title: 'The future of Europe: rebuilding Europe'
 alias: future-europe-rebuilding-europe
 created: '2026-12-05 14:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 684
 id_next: 0
 word_count_net: 5140
 ---
 
+PREVIOUS [The future of Europe: harmonizing divergence](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_684_future-europe-harmonizing-divergence.md)
+NEXT 
+
 # The future of Europe: rebuilding Europe
 
 - **Created:** 2026-12-05 14:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5140
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/12/20261205_article.png)

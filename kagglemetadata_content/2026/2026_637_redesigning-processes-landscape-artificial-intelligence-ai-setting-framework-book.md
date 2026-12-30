@@ -5,17 +5,20 @@ title: 'Redesigning processes within a landscape that includes AI: setting the f
   for a book'
 alias: redesigning-processes-landscape-artificial-intelligence-ai-setting-framework-book
 created: '2026-01-28 12:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 8299
 ---
 
+PREVIOUS 
+NEXT 
+
 # Redesigning processes within a landscape that includes AI: setting the framework for a book
 
 - **Created:** 2026-01-28 12:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 8299
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/01/20260128_article-1.png).

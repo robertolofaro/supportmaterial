@@ -4,17 +4,20 @@ id: 684
 title: 'The future of Europe: harmonizing divergence'
 alias: future-europe-harmonizing-divergence
 created: '2026-10-17 13:10:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 679
 id_next: 691
 word_count_net: 1977
 ---
 
+PREVIOUS [The future of Europe: defence of the realm](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_679_future-europe-defence-realm.md)
+NEXT [The future of Europe: rebuilding Europe](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_691_future-europe-rebuilding-europe.md)
+
 # The future of Europe: harmonizing divergence
 
 - **Created:** 2026-10-17 13:10:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1977
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/10/20261017_article.png)

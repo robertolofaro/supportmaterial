@@ -5,17 +5,20 @@ title: 'Organizational Support 17: Reusing lessons from the past to improve proc
   with AI'
 alias: organizational-support-reusing-lessons-past-improve-processes-AI
 created: '2026-05-05 15:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3776
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 17: Reusing lessons from the past to improve processes with AI
 
 - **Created:** 2026-05-05 15:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3776
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/05/20260505_article-1.png)

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 4625
 ---
 
+PREVIOUS [Not because it is easy: being there and getting there in a data-centric democracy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_500_not-because-it-is-easy-being-there-getting-data-centric-democracy.md)
+NEXT 
+
 # Reforming dreams, dreaming reforms- the data #PNRR #NextGenerationEU #RRF
 
 - **Created:** 2026-10-11 16:45:00

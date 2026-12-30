@@ -4,17 +4,20 @@ id: 640
 title: 'The technological side of geopolitical #resilience #AI #HR'
 alias: technological-side-geopolitical-resilience-artificial-intelligence-ai-human-resources-hr
 created: '2026-02-24 16:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 9560
 ---
 
+PREVIOUS 
+NEXT 
+
 # The technological side of geopolitical #resilience #AI #HR
 
 - **Created:** 2026-02-24 16:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 9560
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/02/20260224_article.png)

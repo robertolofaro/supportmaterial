@@ -4,17 +4,20 @@ id: 643
 title: The cultural side of the Italian national debt- with data
 alias: cultural-side-italian-national-debt-data
 created: '2026-03-12 23:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 8536
 ---
 
+PREVIOUS 
+NEXT 
+
 # The cultural side of the Italian national debt- with data
 
 - **Created:** 2026-03-12 23:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 8536
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/03/20260312_article.png)

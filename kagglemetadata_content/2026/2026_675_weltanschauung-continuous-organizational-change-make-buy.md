@@ -4,17 +4,20 @@ id: 675
 title: 'The Weltanschauung of continuous organizational change: make-or-buy'
 alias: weltanschauung-continuous-organizational-change-make-buy
 created: '2026-09-24 22:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 674
 id_next: 676
 word_count_net: 5641
 ---
 
+PREVIOUS [The Weltanschauung of continuous organizational change: pay-per-use society](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_674_weltanschauung-continuous-organizational-change-pay-per-use-society.md)
+NEXT [The Weltanschauung of continuous organizational change: post-M&A integration dynamics](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_676_weltanschauung-continuous-organizational-change-post-merger-acquisition-integration-dynamics.md)
+
 # The Weltanschauung of continuous organizational change: make-or-buy
 
 - **Created:** 2026-09-24 22:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5641
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260924_article.png)

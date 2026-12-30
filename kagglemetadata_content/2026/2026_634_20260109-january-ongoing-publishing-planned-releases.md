@@ -4,17 +4,20 @@ id: 634
 title: BookBlog20260109 January ongoing publishing and planned releases
 alias: 20260109-january-ongoing-publishing-planned-releases
 created: '2026-01-09 21:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 625
 id_next: 636
 word_count_net: 1662
 ---
 
+PREVIOUS [BookBlog20251029 Approaching another threshold and moving on platforms](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_625_20251029-approaching-another-threshold-moving-platforms.md)
+NEXT [BookBlog20260123 Contracting to expand and considerations on "going AI-First"](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_636_20260123-contracting-expand-considerations-going-ai-artificial-intelligence-first.md)
+
 # BookBlog20260109 January ongoing publishing and planned releases
 
 - **Created:** 2026-01-09 21:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1662
 
 This post is within the book blog section, and therefore will add some material about released and soon to be released material.

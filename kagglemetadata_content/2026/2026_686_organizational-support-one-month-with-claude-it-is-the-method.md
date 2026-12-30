@@ -4,17 +4,20 @@ id: 686
 title: 'Organizational Support 21: a month with Claude- it''s the method'
 alias: organizational-support-one-month-with-claude-it-is-the-method
 created: '2026-11-01 23:10:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 683
 id_next: 692
 word_count_net: 2041
 ---
 
+PREVIOUS [Organizational Support 20: AI-augmented Financial Controlling - an incremental approach ](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_683_organizational-support-ai-augmented-financial-controlling-incremental-approach.md)
+NEXT [Organizational Support 22: a long AI journey starts with the first step](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_692_organizational-support-long-ai-journey-starts-first-step-artificial-intelligence.md)
+
 # Organizational Support 21: a month with Claude- it's the method
 
 - **Created:** 2026-11-01 23:10:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2041
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/11/20261101_article.png)

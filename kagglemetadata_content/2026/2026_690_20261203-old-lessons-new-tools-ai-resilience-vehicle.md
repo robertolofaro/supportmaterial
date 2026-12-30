@@ -4,17 +4,20 @@ id: 690
 title: 'BooksBlog20261203 Old lessons, new tools: AI as a resilience vehicle'
 alias: 20261203-old-lessons-new-tools-ai-resilience-vehicle
 created: '2026-12-03 09:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 669
-id_next: 0
+id_next: 694
 word_count_net: 3181
 ---
+
+PREVIOUS [BookBlog20260901 It takes a hamster team & citizen audit](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_669_20260901-it-takes-a-hamster-team-citizen-audit.md)
+NEXT [BooksBlog20261229 The sustainability era](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_694_20261229-the-sustainability-era.md)
 
 # BooksBlog20261203 Old lessons, new tools: AI as a resilience vehicle
 
 - **Created:** 2026-12-03 09:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3181
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/12/20261203_article.png)

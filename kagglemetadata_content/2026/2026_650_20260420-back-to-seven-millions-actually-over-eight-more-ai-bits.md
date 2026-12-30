@@ -4,17 +4,20 @@ id: 650
 title: BookBlog20260420 Back to seven millions, actually over eight, and more AI bits
 alias: 20260420-back-to-seven-millions-actually-over-eight-more-ai-bits
 created: '2026-04-20 11:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 648
 id_next: 659
 word_count_net: 5186
 ---
 
+PREVIOUS [BookBlog20260406 A month after, few months ahead](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_648_20260406-month-after-few-months-ahead.md)
+NEXT [BookBlog20260602 Fostering a grassroots innovation ecosystem](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_659_20260602-fostering-grassroots-innovation-ecosystem.md)
+
 # BookBlog20260420 Back to seven millions, actually over eight, and more AI bits
 
 - **Created:** 2026-04-20 11:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5186
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/04/20260419_article.png)

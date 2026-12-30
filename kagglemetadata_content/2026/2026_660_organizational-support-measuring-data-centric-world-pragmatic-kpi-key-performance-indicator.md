@@ -5,17 +5,20 @@ title: 'Organizational Support 18: Measuring in a data-centric world, or: pragma
   KPIs within an AI landscape'
 alias: organizational-support-measuring-data-centric-world-pragmatic-kpi-key-performance-indicator
 created: '2026-06-09 09:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 12073
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 18: Measuring in a data-centric world, or: pragmatic KPIs within an AI landscape
 
 - **Created:** 2026-06-09 09:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 12073
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/06/20260609_article.png)

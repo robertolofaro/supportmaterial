@@ -4,17 +4,20 @@ id: 685
 title: From forecasting the past to framing industrial policy with AI and BPR
 alias: from-forecasting-past-to-framing-industrial-policy-with-ai-artificial-intelligence-bpr-business-process-reengineering
 created: '2026-10-25 21:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 11921
 ---
 
+PREVIOUS 
+NEXT 
+
 # From forecasting the past to framing industrial policy with AI and BPR
 
 - **Created:** 2026-10-25 21:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 11921
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/10/20261025_article.png)  

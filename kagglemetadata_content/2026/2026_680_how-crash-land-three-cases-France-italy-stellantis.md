@@ -4,18 +4,21 @@ id: 680
 title: "How to crash land: three cases- France, Italy, Stellantis\r\n"
 alias: how-crash-land-three-cases-France-italy-stellantis
 created: '2026-10-04 07:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5370
 ---
 
+PREVIOUS 
+NEXT 
+
 # How to crash land: three cases- France, Italy, Stellantis
 
 
 - **Created:** 2026-10-04 07:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5370
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/10/20261004_article.png)

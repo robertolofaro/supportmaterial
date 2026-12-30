@@ -11,6 +11,9 @@ id_next: 655
 word_count_net: 1931
 ---
 
+PREVIOUS 
+NEXT [ConnectingTheDots - #FutureWeek - segment 02: 2026-05-26](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_655_connectingthedots-future-week-segment-02-2026-05-26.md)
+
 # ConnectingTheDots - #FutureWeek - segment 01: 2026-05-25
 
 - **Created:** 2026-05-25 22:00:00

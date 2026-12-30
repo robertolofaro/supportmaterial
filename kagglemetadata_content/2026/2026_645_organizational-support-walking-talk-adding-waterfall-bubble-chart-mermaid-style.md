@@ -5,17 +5,20 @@ title: 'Organizational Support 16: Walking the talk- adding waterfall and bubble
   Mermaid-style'
 alias: organizational-support-walking-talk-adding-waterfall-bubble-chart-mermaid-style
 created: '2026-03-18 18:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2917
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 16: Walking the talk- adding waterfall and bubble chart Mermaid-style
 
 - **Created:** 2026-03-18 18:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2917
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/03/20260318_article.png)

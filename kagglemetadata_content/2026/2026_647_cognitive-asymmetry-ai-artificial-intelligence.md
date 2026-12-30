@@ -4,17 +4,20 @@ id: 647
 title: The cognitive asymmetry of AI
 alias: cognitive-asymmetry-ai-artificial-intelligence
 created: '2026-04-02 23:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5246
 ---
 
+PREVIOUS 
+NEXT 
+
 # The cognitive asymmetry of AI
 
 - **Created:** 2026-04-02 23:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5246
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/04/20260402_article.png)

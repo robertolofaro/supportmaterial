@@ -4,17 +4,20 @@ id: 639
 title: 'A tale of two cities and two pills #Turin #Italy'
 alias: tale-two-cities-pills-turin-italy
 created: '2026-02-19 23:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5355
 ---
 
+PREVIOUS 
+NEXT 
+
 # A tale of two cities and two pills #Turin #Italy
 
 - **Created:** 2026-02-19 23:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5355
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/02/20260219_article.png)

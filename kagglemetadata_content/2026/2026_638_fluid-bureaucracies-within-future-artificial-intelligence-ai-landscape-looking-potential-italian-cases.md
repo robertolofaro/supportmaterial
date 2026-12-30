@@ -5,17 +5,20 @@ title: Fluid bureaucracies within a (future) AI landscape- looking at (potential
   Italian cases
 alias: fluid-bureaucracies-within-future-artificial-intelligence-ai-landscape-looking-potential-italian-cases
 created: '2026-02-07 21:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 13976
 ---
 
+PREVIOUS 
+NEXT 
+
 # Fluid bureaucracies within a (future) AI landscape- looking at (potential) Italian cases
 
 - **Created:** 2026-02-07 21:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 13976
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/02/20260207_article.png)

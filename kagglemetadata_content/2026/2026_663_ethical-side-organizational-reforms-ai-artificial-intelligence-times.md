@@ -4,17 +4,20 @@ id: 663
 title: The ethical side of organizational reforms in AI times
 alias: ethical-side-organizational-reforms-ai-artificial-intelligence-times
 created: '2026-07-19 22:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4524
 ---
 
+PREVIOUS 
+NEXT 
+
 # The ethical side of organizational reforms in AI times
 
 - **Created:** 2026-07-19 22:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4524
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/07/20260719_article.png)

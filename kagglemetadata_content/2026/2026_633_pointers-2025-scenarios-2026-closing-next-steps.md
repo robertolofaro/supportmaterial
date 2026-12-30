@@ -4,17 +4,20 @@ id: 633
 title: Pointers- 2025 and scenarios 2026 - 7 Closing and next steps
 alias: pointers-2025-scenarios-2026-closing-next-steps
 created: '2026-01-05 10:35:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 632
 id_next: 0
 word_count_net: 7029
 ---
 
+PREVIOUS [Pointers- 2025 and scenarios 2026 - 6 Macondo-am-Po in a multinational world](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_632_pointers-2025-scenarios-2026-macondo-turin-multinational-world.md)
+NEXT 
+
 # Pointers- 2025 and scenarios 2026 - 7 Closing and next steps
 
 - **Created:** 2026-01-05 10:35:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7029
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/01/20260105_article.png)

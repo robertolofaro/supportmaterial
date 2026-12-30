@@ -4,17 +4,20 @@ id: 694
 title: BooksBlog20261229 The sustainability era
 alias: 20261229-the-sustainability-era
 created: '2026-12-29 08:05:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 690
 id_next: 0
 word_count_net: 3224
 ---
 
+PREVIOUS [BooksBlog20261203 Old lessons, new tools: AI as a resilience vehicle](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_690_20261203-old-lessons-new-tools-ai-resilience-vehicle.md)
+NEXT 
+
 # BooksBlog20261229 The sustainability era
 
 - **Created:** 2026-12-29 08:05:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3224
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/12/20261229_article.png)

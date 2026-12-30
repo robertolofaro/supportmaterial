@@ -4,17 +4,20 @@ id: 672
 title: 'The Cospaia of Europe: introduction and fence-sitting announce'
 alias: cospaia-europe-introduction-fence-sitting-announce
 created: '2026-09-15 08:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 678
 word_count_net: 5407
 ---
 
+PREVIOUS 
+NEXT [The Cospaia of Europe: gearing up](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_678_cospaia-europe-gearing-up.md)
+
 # The Cospaia of Europe: introduction and fence-sitting announce
 
 - **Created:** 2026-09-15 08:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5407
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260915_article.png)

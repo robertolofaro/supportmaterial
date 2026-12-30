@@ -4,17 +4,20 @@ id: 678
 title: 'The Cospaia of Europe: gearing up'
 alias: cospaia-europe-gearing-up
 created: '2026-09-30 09:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 672
 id_next: 689
 word_count_net: 2730
 ---
 
+PREVIOUS [The Cospaia of Europe: introduction and fence-sitting announce](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_672_cospaia-europe-introduction-fence-sitting-announce.md)
+NEXT [The Cospaia of Europe: a gardener's view](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_689_cospaia-europe-gardener-view.md)
+
 # The Cospaia of Europe: gearing up
 
 - **Created:** 2026-09-30 09:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2730
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/09/20260930_article-1.png)

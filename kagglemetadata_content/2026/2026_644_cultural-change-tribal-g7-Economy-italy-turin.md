@@ -4,17 +4,20 @@ id: 644
 title: 'Cultural change in a tribal G7 Economy #Italy #Turin'
 alias: cultural-change-tribal-g7-Economy-italy-turin
 created: '2026-03-15 22:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 631
 id_next: 633
 word_count_net: 1762
 ---
 
+PREVIOUS [Pointers- 2025 and scenarios 2026 - 5 Changing attitudes about automotive](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_631_pointers-2025-scenarios-2026-changing-attitudes-automotive.md)
+NEXT [Pointers- 2025 and scenarios 2026 - 7 Closing and next steps](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_633_pointers-2025-scenarios-2026-closing-next-steps.md)
+
 # Cultural change in a tribal G7 Economy #Italy #Turin
 
 - **Created:** 2026-03-15 22:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1762
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/03/20260315_article.png)
