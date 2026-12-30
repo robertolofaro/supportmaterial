@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 208
 ---
 
+PREVIOUS 
+NEXT 
+
 # Books
 
 - **Created:** 2016-06-16 20:11:21

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 478
 ---
 
+PREVIOUS 
+NEXT 
+
 # Schmitt - La Notion De Politique/Theorie Du Partisan - ISBN 2081228734 - 3.5/5
 
 - **Created:** 2018-04-26 09:29:29

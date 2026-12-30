@@ -4,17 +4,20 @@ id: 127
 title: Reti a strascico
 alias: reti-a-strascico
 created: '2017-03-19 09:00:28'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 383
 ---
 
+PREVIOUS 
+NEXT 
+
 # Reti a strascico
 
 - **Created:** 2017-03-19 09:00:28
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 383
 
 Nei giorni scorsi è stata annunciata la composizione del "governo ombra" M5S (curiosità: in contemporanea, su El Pais veniva annunciata la composizione di quello di Podemos).

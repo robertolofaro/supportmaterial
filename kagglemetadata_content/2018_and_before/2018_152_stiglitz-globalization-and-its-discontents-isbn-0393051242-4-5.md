@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 359
 ---
 
+PREVIOUS 
+NEXT 
+
 # Stiglitz - Globalization and its discontents - ISBN 0393051242 - 4/5
 
 - **Created:** 2018-04-25 21:38:24

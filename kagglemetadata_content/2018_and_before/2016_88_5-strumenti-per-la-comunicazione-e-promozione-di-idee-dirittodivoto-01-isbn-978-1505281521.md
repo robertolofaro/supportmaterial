@@ -12,6 +12,9 @@ id_next: 89
 word_count_net: 711
 ---
 
+PREVIOUS [Book04. #SynSpec - XXI Century Expert Team Building and Management (vol. 1 of "Connecting the Dots") ISBN 978-1499798074 2014-07-26](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_87_4-synspec-xxi-century-expert-team-building-and-management-vol-1-of-connecting-the-dots-isbn-978-1499798074.md)
+NEXT [Book06. #QuPlan - A Quantum of Planning (vol. 2 of "Connecting the Dots") ISBN 978-1508673422 2015-03-23](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_89_6-quplan-a-quantum-of-planning-vol-2-of-connecting-the-dots-isbn-978-1508673422.md)
+
 # Book05. Strumenti per la comunicazione e promozione di idee - #DirittoDiVoto - 01 ISBN 978-1505281521 2014-11-30
 
 - **Created:** 2016-06-16 20:07:35

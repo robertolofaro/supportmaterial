@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 380
 ---
 
+PREVIOUS 
+NEXT 
+
 # Best - Stat-Spotting: A Field Guide to Identifying Dubious Data - ISBN 9780520257467 - 5/5
 
 - **Created:** 2018-04-23 09:38:30

@@ -11,6 +11,9 @@ id_next: 100
 word_count_net: 84
 ---
 
+PREVIOUS [2007-06-22@22:55 Hamster News](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_98_200706222255-hamster-news.md)
+NEXT [2007-06-26@21:05 Hamster on video strike...](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_100_200706262105-hamster-on-video-strike.md)
+
 # 2007-06-25@16:10 Now we have a tentative answer
 
 - **Created:** 2007-06-25 16:10:00

@@ -11,6 +11,9 @@ id_next: 108
 word_count_net: 207
 ---
 
+PREVIOUS [2007-09-01@23:54 A new reason to express gratitude to Our Mighty Hamsters](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_106_200709012354-a-new-reason-to-express-gratitude-to-our-mighty-hamsters.md)
+NEXT [2007-09-04@16:15 Ode to the Mighty Hamster](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_108_200709041615-ode-to-the-mighty-hamster.md)
+
 # 2007-07-31@14:46 Previewing the New Hamsters Peace Corps
 
 - **Created:** 2007-07-31 14:46:00

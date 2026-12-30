@@ -4,17 +4,20 @@ id: 139
 title: In difesa della condivisione dei rischi e dei benefici
 alias: in-difesa-della-condivisione-dei-rischi-e-dei-benefici
 created: '2018-03-22 14:17:50'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2421
 ---
 
+PREVIOUS 
+NEXT 
+
 # In difesa della condivisione dei rischi e dei benefici
 
 - **Created:** 2018-03-22 14:17:50
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2421
 
 E' sempre interessante osservare come i liberisti diventino illiberali quando han paura di perdere il controllo.  

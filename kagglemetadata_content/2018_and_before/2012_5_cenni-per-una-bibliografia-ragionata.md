@@ -11,6 +11,9 @@ id_next: 6
 word_count_net: 3659
 ---
 
+PREVIOUS [Strumenti01 Integrare i social network](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2012_4_integrare-i-social-network-nella-comunicazione-politica-a-costo-zero-introduzione.md)
+NEXT [Strumenti03 Meta-politica](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2012_6_meta-politica.md)
+
 # Strumenti02 Cenni per una bibliografia ragionata
 
 - **Created:** 2012-02-10 20:30:00

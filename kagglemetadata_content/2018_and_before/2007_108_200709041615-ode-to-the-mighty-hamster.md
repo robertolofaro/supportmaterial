@@ -11,6 +11,9 @@ id_next: 109
 word_count_net: 429
 ---
 
+PREVIOUS [2007-07-31@14:46 Previewing the New Hamsters Peace Corps](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_107_200707311446-previewing-the-new-hamsters-peace-corps.md)
+NEXT [2007-09-25@01:00 A salute from your scribe- and a sneak preview](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_109_200709250100-a-salute-from-your-scribe-and-a-sneak-preview.md)
+
 # 2007-09-04@16:15 Ode to the Mighty Hamster
 
 - **Created:** 2007-09-04 16:15:00

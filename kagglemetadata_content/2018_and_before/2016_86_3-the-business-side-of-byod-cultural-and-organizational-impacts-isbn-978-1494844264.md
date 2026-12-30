@@ -12,6 +12,9 @@ id_next: 87
 word_count_net: 218
 ---
 
+PREVIOUS [Book02. Business Social Networking part 1 - cultural and historical perspective ISBN 978-1493747498 2013-11-18](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_85_2-business-social-networking-part-1-cultural-and-historical-perspective-isbn-978-1493747498.md)
+NEXT [Book04. #SynSpec - XXI Century Expert Team Building and Management (vol. 1 of "Connecting the Dots") ISBN 978-1499798074 2014-07-26](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_87_4-synspec-xxi-century-expert-team-building-and-management-vol-1-of-connecting-the-dots-isbn-978-1499798074.md)
+
 # Book03. The business side of BYOD: cultural and organizational impacts ISBN 978-1494844264 2014-01-30
 
 - **Created:** 2016-06-16 20:05:23

@@ -11,6 +11,9 @@ id_next: 115
 word_count_net: 363
 ---
 
+PREVIOUS [2008-01-18 UHFMagazine - Drops of Wisdom from the UHF - January 2008](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2008_113_uhfmagazine-drops-of-wisdom-from-the-uhf-january-2008.md)
+NEXT [2007-09-30 UHFMagazine - Drops of Wisdom from the UHF - September 2007](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_115_uhfmagazine-drops-of-wisdom-from-the-uhf-september-2007.md)
+
 # 2007-12-30 UHFMagazine - Drops of Wisdom from the UHF - December 2007
 
 - **Created:** 2007-11-30 18:48:28

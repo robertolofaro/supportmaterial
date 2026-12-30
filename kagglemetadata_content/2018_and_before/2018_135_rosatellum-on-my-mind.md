@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 873
 ---
 
+PREVIOUS 
+NEXT 
+
 # Rosatellum on my mind...
 
 - **Created:** 2018-01-07 22:15:53

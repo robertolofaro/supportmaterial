@@ -4,17 +4,20 @@ id: 132
 title: Lies, damned lies, and statistics
 alias: lies,-damned-lies,-and-statistics
 created: '2017-06-18 20:17:32'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1038
 ---
 
+PREVIOUS 
+NEXT 
+
 # Lies, damned lies, and statistics
 
 - **Created:** 2017-06-18 20:17:32
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1038
 
 Il titolo è in inglese, ma questo (breve) post no.

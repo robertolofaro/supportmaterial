@@ -4,17 +4,20 @@ id: 130
 title: 'A spasso tra i libri- parte prima: i libri #Italy #development'
 alias: a-spasso-tra-i-libri-parte-prima-i-libri-italy-development
 created: '2017-05-22 22:03:34'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1494
 ---
 
+PREVIOUS 
+NEXT 
+
 # A spasso tra i libri- parte prima: i libri #Italy #development
 
 - **Created:** 2017-05-22 22:03:34
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1494
 
 Questo post potrebbe sembrare una digressione dal "target" di questo sito- ma è una digressione solo apparente.

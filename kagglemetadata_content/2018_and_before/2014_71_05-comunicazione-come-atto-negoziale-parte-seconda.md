@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 6709
 ---
 
+PREVIOUS [Strumenti04 Comunicazione come atto negoziale - parte prima](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2013_7_04-comunicazione-come-atto-negoziale-parte-prima.md)
+NEXT 
+
 # Strumenti05 Comunicazione come atto negoziale - parte seconda
 
 - **Created:** 2014-10-31 15:12:00

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 65
 ---
 
+PREVIOUS 
+NEXT 
+
 # L'Etang - The pathology of leadership - ISBN 433192008 - 4/5
 
 - **Created:** 2018-04-25 21:34:49

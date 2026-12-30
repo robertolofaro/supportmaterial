@@ -11,6 +11,9 @@ id_next: 164
 word_count_net: 918
 ---
 
+PREVIOUS [CenturyOfTheCommons02_Asymmetric commons](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_79_02_asymmetric-commons.md)
+NEXT [CenturyOfTheCommons04 Moving from #big #data to #shared #real #time #KPIs ](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2018_164_04-moving-from-big-data-to-shared-real-time-kpis.md)
+
 # CenturyOfTheCommons03 The not-so-boring company - innovation
 
 - **Created:** 2017-05-09 21:31:26

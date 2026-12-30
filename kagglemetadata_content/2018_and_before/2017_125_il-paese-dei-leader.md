@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 2864
 ---
 
+PREVIOUS 
+NEXT 
+
 # Il paese dei leader
 
 - **Created:** 2017-01-23 22:26:37

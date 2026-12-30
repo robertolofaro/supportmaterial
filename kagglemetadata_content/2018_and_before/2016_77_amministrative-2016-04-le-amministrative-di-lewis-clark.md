@@ -4,17 +4,20 @@ id: 77
 title: Amministrative 2016-04 Le amministrative di Lewis&Clark
 alias: amministrative-2016-04-le-amministrative-di-lewis-clark
 created: '2016-02-13 19:39:55'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 75
 id_next: 80
 word_count_net: 1399
 ---
 
+PREVIOUS [Amministrative 2016-03 "io sono quello che ha pagato i conti"](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_75_amministrative-2016-03-io-sono-quello-che-ha-pagato-i-conti.md)
+NEXT [Amministrative 2016-05 Investiture e sviluppo economico](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_80_amministrative-2016-05-investiture-e-sviluppo-economico.md)
+
 # Amministrative 2016-04 Le amministrative di Lewis&Clark
 
 - **Created:** 2016-02-13 19:39:55
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1399
 
 Talvolta le notizie convergono nei modi più inaspettati.  

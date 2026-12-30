@@ -4,17 +4,20 @@ id: 136
 title: L'oppio della politica e scelte di voto
 alias: l-oppio-della-politica-e-scelte-di-voto
 created: '2018-02-04 08:56:43'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1894
 ---
 
+PREVIOUS 
+NEXT 
+
 # L'oppio della politica e scelte di voto
 
 - **Created:** 2018-02-04 08:56:43
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1894
 
 Ci avviciniamo alle elezioni, e mi diverto sempre quando qualcuno cerca di "punzecchiarmi" per sondare da che parte stia.  

@@ -11,6 +11,9 @@ id_next: 7
 word_count_net: 3648
 ---
 
+PREVIOUS [Strumenti02 Cenni per una bibliografia ragionata](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2012_5_cenni-per-una-bibliografia-ragionata.md)
+NEXT [Strumenti04 Comunicazione come atto negoziale - parte prima](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2013_7_04-comunicazione-come-atto-negoziale-parte-prima.md)
+
 # Strumenti03 Meta-politica
 
 - **Created:** 2012-08-17 09:30:00

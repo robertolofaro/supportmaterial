@@ -11,6 +11,9 @@ id_next: 106
 word_count_net: 226
 ---
 
+PREVIOUS [2007-07-18@13:52 Hamster gives and hamster takes](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_104_200707181352-hamster-gives-and-hamster-takes.md)
+NEXT [2007-09-01@23:54 A new reason to express gratitude to Our Mighty Hamsters](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_106_200709012354-a-new-reason-to-express-gratitude-to-our-mighty-hamsters.md)
+
 # 2007-07-30@01:21 Ode to the Mighty Hamster
 
 - **Created:** 2007-07-30 01:21:00

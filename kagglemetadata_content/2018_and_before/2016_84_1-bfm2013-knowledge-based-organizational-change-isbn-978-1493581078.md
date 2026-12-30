@@ -12,6 +12,9 @@ id_next: 85
 word_count_net: 410
 ---
 
+PREVIOUS 
+NEXT [Book02. Business Social Networking part 1 - cultural and historical perspective ISBN 978-1493747498 2013-11-18](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_85_2-business-social-networking-part-1-cultural-and-historical-perspective-isbn-978-1493747498.md)
+
 # Book01. #BFM2013 Knowledge-based Organizational Change ISBN 978-1493581078 2013-10-26
 
 - **Created:** 2016-06-16 19:58:08

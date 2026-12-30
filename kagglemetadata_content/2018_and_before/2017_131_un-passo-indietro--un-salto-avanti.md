@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 441
 ---
 
+PREVIOUS 
+NEXT 
+
 # Un passo indietro, un salto avanti
 
 - **Created:** 2017-06-13 19:40:08

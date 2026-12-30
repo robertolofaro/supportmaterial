@@ -11,6 +11,9 @@ id_next: 101
 word_count_net: 176
 ---
 
+PREVIOUS [2007-06-25@16:10 Now we have a tentative answer](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_99_200706251610-now-we-have-a-tentative-answer.md)
+NEXT [2007-06-27@12:17 Hamster benevolence shown](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_101_200706271217-hamster-benevolence-shown.md)
+
 # 2007-06-26@21:05 Hamster on video strike...
 
 - **Created:** 2007-06-26 21:05:00

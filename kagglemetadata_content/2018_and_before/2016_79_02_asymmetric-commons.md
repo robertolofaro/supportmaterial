@@ -11,6 +11,9 @@ id_next: 129
 word_count_net: 1446
 ---
 
+PREVIOUS [CenturyOfTheCommons01_Keywords](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_78_01_keywords.md)
+NEXT [CenturyOfTheCommons03 The not-so-boring company - innovation](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2017_129_03-the-not-so-boring-company-innovation.md)
+
 # CenturyOfTheCommons02_Asymmetric commons
 
 - **Created:** 2016-03-06 13:27:37

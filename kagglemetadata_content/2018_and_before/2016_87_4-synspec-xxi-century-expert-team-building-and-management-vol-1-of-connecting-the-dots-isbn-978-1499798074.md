@@ -12,6 +12,9 @@ id_next: 88
 word_count_net: 269
 ---
 
+PREVIOUS [Book03. The business side of BYOD: cultural and organizational impacts ISBN 978-1494844264 2014-01-30](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_86_3-the-business-side-of-byod-cultural-and-organizational-impacts-isbn-978-1494844264.md)
+NEXT [Book05. Strumenti per la comunicazione e promozione di idee - #DirittoDiVoto - 01 ISBN 978-1505281521 2014-11-30](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_88_5-strumenti-per-la-comunicazione-e-promozione-di-idee-dirittodivoto-01-isbn-978-1505281521.md)
+
 # Book04. #SynSpec - XXI Century Expert Team Building and Management (vol. 1 of "Connecting the Dots") ISBN 978-1499798074 2014-07-26
 
 - **Created:** 2016-06-16 20:06:17

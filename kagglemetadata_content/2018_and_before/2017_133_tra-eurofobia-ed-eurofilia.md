@@ -4,17 +4,20 @@ id: 133
 title: Tra eurofobia ed eurofilia
 alias: tra-eurofobia-ed-eurofilia
 created: '2017-06-24 17:01:14'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3013
 ---
 
+PREVIOUS 
+NEXT 
+
 # Tra eurofobia ed eurofilia
 
 - **Created:** 2017-06-24 17:01:14
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3013
 
 Cominciamo dalla fine- provate a dare uno sguardo ad una raccolta di articoli recenti sull'argomento "euro sì/euro no" assemblata da "Il Sole 24 Ore": <http://www.ilsole24ore.com/dossier/commenti-e-idee/2017/alla-luce-del-sole/index.shtml>

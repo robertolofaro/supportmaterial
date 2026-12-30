@@ -11,6 +11,9 @@ id_next: 102
 word_count_net: 157
 ---
 
+PREVIOUS [2007-06-26@21:05 Hamster on video strike...](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_100_200706262105-hamster-on-video-strike.md)
+NEXT [2007-07-03@20:42 Hamster Karma News](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_102_200707032042-hamster-karma-news.md)
+
 # 2007-06-27@12:17 Hamster benevolence shown
 
 - **Created:** 2007-06-27 12:17:00

@@ -11,6 +11,9 @@ id_next: 105
 word_count_net: 182
 ---
 
+PREVIOUS [2007-07-17@12:39 And now for something completely different](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_103_200707171239-and-now-for-something-completely-different.md)
+NEXT [2007-07-30@01:21 Ode to the Mighty Hamster](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_105_200707300121-ode-to-the-mighty-hamster.md)
+
 # 2007-07-18@13:52 Hamster gives and hamster takes
 
 - **Created:** 2007-07-18 13:52:00

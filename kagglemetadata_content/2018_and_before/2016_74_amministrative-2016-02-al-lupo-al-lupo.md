@@ -4,17 +4,20 @@ id: 74
 title: Amministrative 2016-02 Al Lupo al lupo
 alias: amministrative-2016-02-al-lupo-al-lupo
 created: '2016-01-04 19:02:08'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 73
 id_next: 75
 word_count_net: 879
 ---
 
+PREVIOUS [Amministrative 2016-01 4 Fili d'erba](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2015_73_amministrative-2016-01-4-fili-d-erba.md)
+NEXT [Amministrative 2016-03 "io sono quello che ha pagato i conti"](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_75_amministrative-2016-03-io-sono-quello-che-ha-pagato-i-conti.md)
+
 # Amministrative 2016-02 Al Lupo al lupo
 
 - **Created:** 2016-01-04 19:02:08
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 879
 
 Primo lunedì del 2016, si scaldano i motori delle macchine elettorali a Torino (e nel resto d'Italia).  

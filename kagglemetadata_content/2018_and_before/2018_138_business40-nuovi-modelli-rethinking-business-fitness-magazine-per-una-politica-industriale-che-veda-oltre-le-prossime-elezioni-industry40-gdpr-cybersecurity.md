@@ -13,6 +13,9 @@ id_next: 0
 word_count_net: 3968
 ---
 
+PREVIOUS 
+NEXT 
+
 # Per una politica industriale che veda oltre le prossime elezioni #industry40 #GDPR #cybersecurity / For an industrial policy that survives election cycles #industry40 #GDPR #cybersecurity
 
 - **Created:** 2018-03-15 22:38:15

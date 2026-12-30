@@ -11,6 +11,9 @@ id_next: 94
 word_count_net: 54
 ---
 
+PREVIOUS [BookBlog20160131 Welcome to the book drafting blog](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_92_20160131-welcome-to-the-book-drafting-blog.md)
+NEXT [BookBlog20160616 Migrating books](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_94_20160616-migrating-books.md)
+
 # BookBlog20160207 Starting the online drafting and sharing of #Expo2015Diaries
 
 - **Created:** 2016-02-07 16:58:00

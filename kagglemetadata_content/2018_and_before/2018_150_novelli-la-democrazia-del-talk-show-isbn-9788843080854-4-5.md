@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 611
 ---
 
+PREVIOUS 
+NEXT 
+
 # Novelli - La democrazia del talk show - ISBN 9788843080854 - 4/5
 
 - **Created:** 2018-04-25 21:31:12

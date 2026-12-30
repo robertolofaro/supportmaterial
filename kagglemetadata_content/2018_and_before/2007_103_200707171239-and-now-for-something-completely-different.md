@@ -11,6 +11,9 @@ id_next: 104
 word_count_net: 285
 ---
 
+PREVIOUS [2007-07-03@20:42 Hamster Karma News](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_102_200707032042-hamster-karma-news.md)
+NEXT [2007-07-18@13:52 Hamster gives and hamster takes](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_104_200707181352-hamster-gives-and-hamster-takes.md)
+
 # 2007-07-17@12:39 And now for something completely different
 
 - **Created:** 2007-07-17 12:39:00

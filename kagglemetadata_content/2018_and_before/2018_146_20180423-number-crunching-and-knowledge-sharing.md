@@ -11,6 +11,9 @@ id_next: 302
 word_count_net: 540
 ---
 
+PREVIOUS [BookBlog20180417 It takes a book... or a whole library](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2018_140_20180417-it-takes-a-book-or-a-whole-library.md)
+NEXT [BookBlog20180604 "The Business Side of" series concept #GDPR #BYOD #privacy #change](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2018_302_20180604--the-business-side-of--series-concept-gdpr-byod-privacy-change.md)
+
 # BookBlog20180423 Number crunching and knowledge sharing
 
 - **Created:** 2018-04-23 14:49:23

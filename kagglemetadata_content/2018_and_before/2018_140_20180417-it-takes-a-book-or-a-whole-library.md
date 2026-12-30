@@ -11,6 +11,9 @@ id_next: 146
 word_count_net: 607
 ---
 
+PREVIOUS [BookBlog20170902 Drafting a book - FrankfurtDiaries and a language journey](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2017_134_20170902-drafting-a-book-frankfurtdiaries-and-a-language-journey.md)
+NEXT [BookBlog20180423 Number crunching and knowledge sharing](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2018_146_20180423-number-crunching-and-knowledge-sharing.md)
+
 # BookBlog20180417 It takes a book... or a whole library
 
 - **Created:** 2018-04-17 13:00:46

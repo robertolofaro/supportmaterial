@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 623
 ---
 
+PREVIOUS [Amministrative 2016-07 Chiuse le urne...](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_82_amministrative-2016-07-chiuse-le-urne.md)
+NEXT 
+
 # Amministrative 2016-08 Quasi quasi... (secondo turno)
 
 - **Created:** 2016-06-14 20:00:48

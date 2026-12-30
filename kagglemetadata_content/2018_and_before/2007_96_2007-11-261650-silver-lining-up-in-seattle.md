@@ -11,6 +11,9 @@ id_next: 97
 word_count_net: 243
 ---
 
+PREVIOUS [2008-01-18@00:00 HamsterNews - Drops of Wisdom from the UHF - January 2008 - digital side](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2008_95_200801180000-hamsternews-drops-of-wisdom-from-the-uhf-january-2008-digital-side.md)
+NEXT [2007-06-21@13:50 Employing hamsters](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_97_200706211350-employing-hamsters.md)
+
 # 2007-11-26@16:50 Silver lining up in Seattle...
 
 - **Created:** 2007-11-26 16:50:00

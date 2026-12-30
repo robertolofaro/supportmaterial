@@ -12,6 +12,9 @@ id_next: 90
 word_count_net: 442
 ---
 
+PREVIOUS [Book05. Strumenti per la comunicazione e promozione di idee - #DirittoDiVoto - 01 ISBN 978-1505281521 2014-11-30](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_88_5-strumenti-per-la-comunicazione-e-promozione-di-idee-dirittodivoto-01-isbn-978-1505281521.md)
+NEXT [Book07. 25 years of lessons (and counting) on "relevant data" (vol. 3 of "Connecting the Dots") ISBN 978-1496073594 2015-08-22](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_90_7-25-years-of-lessons-and-counting-on-relevant-data-vol-3-of-connecting-the-dots-isbn-978-1496073594.md)
+
 # Book06. #QuPlan - A Quantum of Planning (vol. 2 of "Connecting the Dots") ISBN 978-1508673422 2015-03-23
 
 - **Created:** 2016-06-16 20:08:28

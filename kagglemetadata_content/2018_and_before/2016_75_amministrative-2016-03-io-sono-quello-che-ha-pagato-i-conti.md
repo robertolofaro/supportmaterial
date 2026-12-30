@@ -11,6 +11,9 @@ id_next: 77
 word_count_net: 903
 ---
 
+PREVIOUS [Amministrative 2016-02 Al Lupo al lupo](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_74_amministrative-2016-02-al-lupo-al-lupo.md)
+NEXT [Amministrative 2016-04 Le amministrative di Lewis&Clark](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_77_amministrative-2016-04-le-amministrative-di-lewis-clark.md)
+
 # Amministrative 2016-03 "io sono quello che ha pagato i conti"
 
 - **Created:** 2016-02-07 10:31:01

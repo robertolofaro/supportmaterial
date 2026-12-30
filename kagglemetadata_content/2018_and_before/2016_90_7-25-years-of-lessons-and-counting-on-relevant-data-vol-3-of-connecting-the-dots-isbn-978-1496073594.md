@@ -12,6 +12,9 @@ id_next: 124
 word_count_net: 286
 ---
 
+PREVIOUS [Book06. #QuPlan - A Quantum of Planning (vol. 2 of "Connecting the Dots") ISBN 978-1508673422 2015-03-23](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_89_6-quplan-a-quantum-of-planning-vol-2-of-connecting-the-dots-isbn-978-1508673422.md)
+NEXT [Book08. Change ISBN 978-1541066069 2016-12-20](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2017_124_8-change-isbn-978-1541066069.md)
+
 # Book07. 25 years of lessons (and counting) on "relevant data" (vol. 3 of "Connecting the Dots") ISBN 978-1496073594 2015-08-22
 
 - **Created:** 2016-06-16 20:09:23

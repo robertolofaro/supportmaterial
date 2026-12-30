@@ -12,6 +12,9 @@ id_next: 111
 word_count_net: 254
 ---
 
+PREVIOUS [2007-09-25@01:00 A salute from your scribe- and a sneak preview](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_109_200709250100-a-salute-from-your-scribe-and-a-sneak-preview.md)
+NEXT [2007-09-06@19:20 Ode to the Mighty Hamster](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2007_111_200709061920-ode-to-the-mighty-hamster.md)
+
 # 2008-01-18@00:00 HamsterNews - Drops of Wisdom from the UHF - January 2008 - the human side
 
 - **Created:** 2008-01-18 00:00:00

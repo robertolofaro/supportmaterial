@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 759
 ---
 
+PREVIOUS 
+NEXT 
+
 # Primary colors #primarie #Italia
 
 - **Created:** 2017-04-30 10:26:31

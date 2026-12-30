@@ -11,6 +11,9 @@ id_next: 140
 word_count_net: 2183
 ---
 
+PREVIOUS [BookBlog20160616 Migrating books](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_94_20160616-migrating-books.md)
+NEXT [BookBlog20180417 It takes a book... or a whole library](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2018_140_20180417-it-takes-a-book-or-a-whole-library.md)
+
 # BookBlog20170902 Drafting a book - FrankfurtDiaries and a language journey
 
 - **Created:** 2017-09-02 12:34:15

@@ -4,17 +4,20 @@ id: 126
 title: Politiche migratorie e campagne elettorali
 alias: politiche-migratorie-e-campagne-elettorali
 created: '2017-02-12 12:28:20'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 983
 ---
 
+PREVIOUS 
+NEXT 
+
 # Politiche migratorie e campagne elettorali
 
 - **Created:** 2017-02-12 12:28:20
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 983
 
 "noi contro gli altri" è uno dei trucchi retorici più vecchi della politica.  

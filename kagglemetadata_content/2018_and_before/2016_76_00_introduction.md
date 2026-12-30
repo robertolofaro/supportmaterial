@@ -11,6 +11,9 @@ id_next: 78
 word_count_net: 1324
 ---
 
+PREVIOUS 
+NEXT [CenturyOfTheCommons01_Keywords](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_78_01_keywords.md)
+
 # CenturyOfTheCommons00_Introduction
 
 - **Created:** 2016-02-07 15:30:19

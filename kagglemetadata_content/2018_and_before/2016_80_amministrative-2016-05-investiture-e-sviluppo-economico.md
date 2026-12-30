@@ -11,6 +11,9 @@ id_next: 81
 word_count_net: 1218
 ---
 
+PREVIOUS [Amministrative 2016-04 Le amministrative di Lewis&Clark](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_77_amministrative-2016-04-le-amministrative-di-lewis-clark.md)
+NEXT [Amministrative 2016-06 Coesione e sviluppo](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_81_amministrative-2016-06-coesione-e-sviluppo.md)
+
 # Amministrative 2016-05 Investiture e sviluppo economico
 
 - **Created:** 2016-04-09 15:13:00

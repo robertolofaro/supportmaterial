@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1391
 ---
 
+PREVIOUS 
+NEXT 
+
 # Innovare e rinnovare
 
 - **Created:** 2016-07-17 21:33:54

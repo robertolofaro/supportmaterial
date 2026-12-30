@@ -11,6 +11,9 @@ id_next: 71
 word_count_net: 5156
 ---
 
+PREVIOUS [Strumenti03 Meta-politica](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2012_6_meta-politica.md)
+NEXT [Strumenti05 Comunicazione come atto negoziale - parte seconda](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2014_71_05-comunicazione-come-atto-negoziale-parte-seconda.md)
+
 # Strumenti04 Comunicazione come atto negoziale - parte prima
 
 - **Created:** 2013-02-23 00:30:00

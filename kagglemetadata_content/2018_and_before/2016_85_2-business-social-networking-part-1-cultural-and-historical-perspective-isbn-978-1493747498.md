@@ -12,6 +12,9 @@ id_next: 86
 word_count_net: 316
 ---
 
+PREVIOUS [Book01. #BFM2013 Knowledge-based Organizational Change ISBN 978-1493581078 2013-10-26](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_84_1-bfm2013-knowledge-based-organizational-change-isbn-978-1493581078.md)
+NEXT [Book03. The business side of BYOD: cultural and organizational impacts ISBN 978-1494844264 2014-01-30](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_86_3-the-business-side-of-byod-cultural-and-organizational-impacts-isbn-978-1494844264.md)
+
 # Book02. Business Social Networking part 1 - cultural and historical perspective ISBN 978-1493747498 2013-11-18
 
 - **Created:** 2016-06-16 20:03:41

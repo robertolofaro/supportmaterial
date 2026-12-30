@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1361
 ---
 
+PREVIOUS 
+NEXT 
+
 # Miopia culturale e politica industriale in #Italia
 
 - **Created:** 2015-11-22 22:08:35

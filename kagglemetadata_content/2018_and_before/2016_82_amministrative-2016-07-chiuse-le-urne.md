@@ -4,17 +4,20 @@ id: 82
 title: Amministrative 2016-07 Chiuse le urne...
 alias: amministrative-2016-07-chiuse-le-urne
 created: '2016-06-05 21:14:48'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 81
 id_next: 83
 word_count_net: 1218
 ---
 
+PREVIOUS [Amministrative 2016-06 Coesione e sviluppo](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_81_amministrative-2016-06-coesione-e-sviluppo.md)
+NEXT [Amministrative 2016-08 Quasi quasi... (secondo turno)](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_83_amministrative-2016-08-quasi-quasi-secondo-turno.md)
+
 # Amministrative 2016-07 Chiuse le urne...
 
 - **Created:** 2016-06-05 21:14:48
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1218
 
 E così l'ennesima campagna elettorale dal 2012 (quando mi sono re-registrato in Italia) si è conclusa.

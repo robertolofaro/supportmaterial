@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 307
 ---
 
+PREVIOUS 
+NEXT 
+
 # Theatralis
 
 - **Created:** 2014-07-20 13:44:02

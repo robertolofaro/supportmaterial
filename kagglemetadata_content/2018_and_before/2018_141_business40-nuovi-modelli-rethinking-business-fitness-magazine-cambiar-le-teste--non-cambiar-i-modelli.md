@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1781
 ---
 
+PREVIOUS 
+NEXT 
+
 # Cambiar le teste, non cambiar i modelli / Change heads, don't change models
 
 - **Created:** 2018-04-19 06:23:33

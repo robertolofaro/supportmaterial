@@ -4,17 +4,20 @@ id: 73
 title: Amministrative 2016-01 4 Fili d'erba
 alias: amministrative-2016-01-4-fili-d-erba
 created: '2015-12-13 16:55:11'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 74
 word_count_net: 1200
 ---
 
+PREVIOUS 
+NEXT [Amministrative 2016-02 Al Lupo al lupo](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_74_amministrative-2016-02-al-lupo-al-lupo.md)
+
 # Amministrative 2016-01 4 Fili d'erba
 
 - **Created:** 2015-12-13 16:55:11
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1200
 
 Ovvero: come quattro debolezze potrebbero metter in moto il cambiamento nella ex capitale industriale d'Italia.  

@@ -11,6 +11,9 @@ id_next: 82
 word_count_net: 2472
 ---
 
+PREVIOUS [Amministrative 2016-05 Investiture e sviluppo economico](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_80_amministrative-2016-05-investiture-e-sviluppo-economico.md)
+NEXT [Amministrative 2016-07 Chiuse le urne...](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2016_82_amministrative-2016-07-chiuse-le-urne.md)
+
 # Amministrative 2016-06 Coesione e sviluppo
 
 - **Created:** 2016-04-18 22:00:00

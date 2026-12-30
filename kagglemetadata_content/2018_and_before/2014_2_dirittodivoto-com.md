@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 505
 ---
 
+PREVIOUS 
+NEXT 
+
 # DirittoDiVoto
 
 - **Created:** 2014-07-20 13:10:58
