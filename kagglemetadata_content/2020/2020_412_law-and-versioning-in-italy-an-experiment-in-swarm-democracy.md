@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 531
 ---
 
+PREVIOUS 
+NEXT 
+
 # Law&amp;Versioning in #Italy - an experiment in #swarm #democracy
 
 - **Created:** 2020-06-03 17:40:00

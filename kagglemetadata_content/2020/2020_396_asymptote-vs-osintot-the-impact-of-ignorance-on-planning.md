@@ -11,6 +11,9 @@ id_next: 397
 word_count_net: 2232
 ---
 
+PREVIOUS [Wordbook: Digital Transformation and Innovation- the social impacts](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_390_digital-transformation-and-innovation-the-social-impacts.md)
+NEXT [Wordbook: Gaussian curve and #business #storytelling in #change](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_397_gaussian-curve-and-business-storytelling-in-change.md)
+
 # Wordbook: Asymptote vs. Osintot - the impact of ignorance on planning
 
 - **Created:** 2020-01-16 07:55:08

@@ -4,17 +4,20 @@ id: 420
 title: 'Fast revolutions, long reforms: citizen audit and knowledge after COVID-19'
 alias: fast-revolutions-long-reforms-citizen-audit-knowledge-covid-19
 created: '2020-07-12 11:25:48'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3774
 ---
 
+PREVIOUS 
+NEXT 
+
 # Fast revolutions, long reforms: citizen audit and knowledge after COVID-19
 
 - **Created:** 2020-07-12 11:25:48
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3774
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20200712_article.png)

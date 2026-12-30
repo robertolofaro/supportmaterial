@@ -5,17 +5,20 @@ title: 'Tombari-Greco - Fondazioni 3.0: Da banchieri a motori di un nuovo svilup
   - ISBN 9788830101326 - 3.5/5'
 alias: tombari-greco-fondazioni-3-0-da-banchieri-a-motori-di-un-nuovo-sviluppo-isbn-9788830101326-3-5-5
 created: '2020-06-06 19:43:04'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1235
 ---
 
+PREVIOUS 
+NEXT 
+
 # Tombari-Greco - Fondazioni 3.0: Da banchieri a motori di un nuovo sviluppo - ISBN 9788830101326 - 3.5/5
 
 - **Created:** 2020-06-06 19:43:04
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1235
 
 References

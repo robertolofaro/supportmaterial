@@ -5,17 +5,20 @@ title: 'The post-COVID economy: #unbundling #scenarios for #automotive, #banking
   #cities'
 alias: post-covid-economy-unbundling-scenarios-automotive-banking-cities
 created: '2020-06-14 21:24:22'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7964
 ---
 
+PREVIOUS 
+NEXT 
+
 # The post-COVID economy: #unbundling #scenarios for #automotive, #banking, #cities
 
 - **Created:** 2020-06-14 21:24:22
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7964
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20200614_article.png)  

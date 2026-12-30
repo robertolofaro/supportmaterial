@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 4014
 ---
 
+PREVIOUS 
+NEXT 
+
 # #talent #attraction and #retention within a #data - #centric #society
 
 - **Created:** 2020-01-13 15:28:28

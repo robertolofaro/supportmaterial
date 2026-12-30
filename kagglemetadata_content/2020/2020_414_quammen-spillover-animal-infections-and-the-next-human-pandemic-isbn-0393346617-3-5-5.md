@@ -5,17 +5,20 @@ title: 'Quammen - Spillover: Animal Infections and the Next Human Pandemic - ISB
   0393346617 - 3.5/5'
 alias: quammen-spillover-animal-infections-and-the-next-human-pandemic-isbn-0393346617-3-5-5
 created: '2020-06-06 19:43:04'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 425
 ---
 
+PREVIOUS 
+NEXT 
+
 # Quammen - Spillover: Animal Infections and the Next Human Pandemic - ISBN 0393346617 - 3.5/5
 
 - **Created:** 2020-06-06 19:43:04
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 425
 
 References

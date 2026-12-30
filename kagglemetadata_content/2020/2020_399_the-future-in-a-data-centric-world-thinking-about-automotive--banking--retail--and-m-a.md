@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 3115
 ---
 
+PREVIOUS 
+NEXT 
+
 # The #future in a #data-#centric #world? Thinking about #automotive, #banking, #retail, and... #M&A
 
 - **Created:** 2020-02-12 20:27:19

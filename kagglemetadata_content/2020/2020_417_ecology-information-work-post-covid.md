@@ -4,17 +4,20 @@ id: 417
 title: '#Ecology of #information and #work post-COVID'
 alias: ecology-information-work-post-covid
 created: '2020-06-20 22:48:36'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2576
 ---
 
+PREVIOUS 
+NEXT 
+
 # #Ecology of #information and #work post-COVID
 
 - **Created:** 2020-06-20 22:48:36
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2576
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20200620_article.png)  

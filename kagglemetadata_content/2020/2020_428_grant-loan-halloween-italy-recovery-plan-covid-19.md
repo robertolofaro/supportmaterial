@@ -4,17 +4,20 @@ id: 428
 title: Grant or loan? The Halloween of Italy Recovery Plan COVID19
 alias: grant-loan-halloween-italy-recovery-plan-covid-19
 created: '2020-10-30 20:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5522
 ---
 
+PREVIOUS 
+NEXT 
+
 # Grant or loan? The Halloween of Italy Recovery Plan COVID19
 
 - **Created:** 2020-10-30 20:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5522
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20201030_article.png)  

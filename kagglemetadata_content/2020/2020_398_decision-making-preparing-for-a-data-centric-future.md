@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 3192
 ---
 
+PREVIOUS 
+NEXT 
+
 # #decision #making : #preparing for a #data #centric #future
 
 - **Created:** 2020-01-30 22:28:00

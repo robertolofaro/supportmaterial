@@ -4,17 +4,20 @@ id: 418
 title: 'the #dimensions of #sustainability and #COVID19 - cog in the wheel paradox'
 alias: dimensions-sustainability-covid-19-cog-wheel-paradox
 created: '2020-06-30 12:02:52'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2434
 ---
 
+PREVIOUS 
+NEXT 
+
 # the #dimensions of #sustainability and #COVID19 - cog in the wheel paradox
 
 - **Created:** 2020-06-30 12:02:52
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2434
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20200630_article.png)  

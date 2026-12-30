@@ -5,17 +5,20 @@ title: 'COVID-19 : systemic impacts and parochial thinking- moving toward long-t
   sustainability'
 alias: covid-19-systemic-impacts-parochial-thinking-moving-toward-long-term-sustainability
 created: '2020-09-01 10:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2378
 ---
 
+PREVIOUS 
+NEXT 
+
 # COVID-19 : systemic impacts and parochial thinking- moving toward long-term sustainability
 
 - **Created:** 2020-09-01 10:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2378
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/thinkingsystemically_20200901_article.png)

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 11500
 ---
 
+PREVIOUS 
+NEXT 
+
 # Three centuries in a month and moving forward: #Italy, #EU, and #COVID19
 
 - **Created:** 2020-04-08 18:50:58

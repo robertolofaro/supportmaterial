@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 9
 ---
 
+PREVIOUS 
+NEXT 
+
 # Activities 2020-2023
 
 - **Created:** 2020-08-21 17:00:00

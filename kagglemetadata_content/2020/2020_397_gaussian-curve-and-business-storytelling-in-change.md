@@ -11,6 +11,9 @@ id_next: 581
 word_count_net: 1210
 ---
 
+PREVIOUS [Wordbook: Asymptote vs. Osintot - the impact of ignorance on planning](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_396_asymptote-vs-osintot-the-impact-of-ignorance-on-planning.md)
+NEXT [Wordbook: a 4-words cycle episode 1- sustainability](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_581_4-words-cycle-episode-1-sustainability.md)
+
 # Wordbook: Gaussian curve and #business #storytelling in #change
 
 - **Created:** 2020-01-18 08:26:26

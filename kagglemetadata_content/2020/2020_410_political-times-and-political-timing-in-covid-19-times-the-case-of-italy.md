@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 8231
 ---
 
+PREVIOUS 
+NEXT 
+
 # Political #times and #political #timing in #COVID-19 times - the case of #Italy
 
 - **Created:** 2020-05-28 19:01:43

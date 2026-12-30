@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 87
 ---
 
+PREVIOUS 
+NEXT 
+
 # Case 01: ECB Speeches search by tag cloud
 
 - **Created:** 2020-05-18 16:33:33

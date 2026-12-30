@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 49
 ---
 
+PREVIOUS 
+NEXT 
+
 # Case 02: UN SDG and digital transformation
 
 - **Created:** 2020-05-18 16:37:15

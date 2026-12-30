@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 54
 ---
 
+PREVIOUS 
+NEXT 
+
 # Case 00: book search by tag cloud and book content
 
 - **Created:** 2020-05-18 16:06:37

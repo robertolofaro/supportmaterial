@@ -5,17 +5,20 @@ title: 'Pedneault - Anatomy of a Fraud Investigation: From Detection to Prosecut
   - ISBN 0470560479 - 3.5/5'
 alias: pedneault-anatomy-fraud-investigation-detection-prosecution-isbn-0470560479-3-5-5
 created: '2020-07-02 22:30:52'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 653
 ---
 
+PREVIOUS 
+NEXT 
+
 # Pedneault - Anatomy of a Fraud Investigation: From Detection to Prosecution - ISBN 0470560479 - 3.5/5
 
 - **Created:** 2020-07-02 22:30:52
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 653
 
 References

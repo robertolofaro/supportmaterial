@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 943
 ---
 
+PREVIOUS 
+NEXT 
+
 # CV by skills
 
 - **Created:** 2020-04-20 16:40:01

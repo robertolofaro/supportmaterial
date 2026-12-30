@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1647
 ---
 
+PREVIOUS 
+NEXT 
+
 # Preparing phase 2 #systemically #COVID19 #Italy #EU
 
 - **Created:** 2020-04-14 13:33:55

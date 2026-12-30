@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 46
 ---
 
+PREVIOUS 
+NEXT 
+
 # Case 03: World Bank selected indicators
 
 - **Created:** 2020-05-18 16:40:43

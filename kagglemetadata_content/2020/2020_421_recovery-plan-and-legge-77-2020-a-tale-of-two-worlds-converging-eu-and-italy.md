@@ -5,17 +5,20 @@ title: 'Recovery plan and Legge 77/2020: a tale of two worlds- converging #EU an
   #Italy'
 alias: recovery-plan-and-legge-77-2020-a-tale-of-two-worlds-converging-eu-and-italy
 created: '2020-07-31 15:50:02'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5539
 ---
 
+PREVIOUS 
+NEXT 
+
 # Recovery plan and Legge 77/2020: a tale of two worlds- converging #EU and #Italy
 
 - **Created:** 2020-07-31 15:50:02
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5539
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20200730_article.png)  

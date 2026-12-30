@@ -5,17 +5,20 @@ title: 'Seizing the industrial policy opportunity: competence centers and recove
   plan in Italy - thinking systemically'
 alias: seizing-industrial-policy-opportunity-competence-centers-recovery-plan-italy-thinking-systemically
 created: '2020-09-12 18:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4198
 ---
 
+PREVIOUS 
+NEXT 
+
 # Seizing the industrial policy opportunity: competence centers and recovery plan in Italy - thinking systemically
 
 - **Created:** 2020-09-12 18:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4198
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20200912_article.png)  

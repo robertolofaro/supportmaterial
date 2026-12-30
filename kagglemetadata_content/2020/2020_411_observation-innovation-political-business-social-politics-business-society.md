@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 435
 ---
 
+PREVIOUS 
+NEXT 
+
 # Observation and innovation
 
 - **Created:** 2020-05-31 19:01:43

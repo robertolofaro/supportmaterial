@@ -5,17 +5,20 @@ title: Going smart or going postal? smartwork, smartcities, smartvehicles- the T
   and Italy case - part 2
 alias: going-smart-or-going-postal-smartwork-smartcities-smartvehicles-turin-and-italy-case-part-2
 created: '2020-10-01 21:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 424
 id_next: 429
 word_count_net: 4528
 ---
 
+PREVIOUS [Going smart or going postal? smartwork, smartcities, smartvehicles- the Turin and Italy case - part 1](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_424_going-smart-or-going-postal-smartwork-smartcities-smartvehicles-turin-and-italy-case-part-1.md)
+NEXT [Going smart (with data): the Italian case - introduction](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_429_going-smart-with-data-italian-case-introduction.md)
+
 # Going smart or going postal? smartwork, smartcities, smartvehicles- the Turin and Italy case - part 2
 
 - **Created:** 2020-10-01 21:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4528
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20201001_article.png)  

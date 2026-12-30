@@ -4,17 +4,20 @@ id: 431
 title: 'Going smart (with data): the Italian case - mobility and the new automotive'
 alias: going-smart-with-data-italian-case-tale-mobility-new-automotive
 created: '2020-12-03 12:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 430
 id_next: 437
 word_count_net: 5862
 ---
 
+PREVIOUS [Going smart (with data): the Italian case - a tale of two cities, virtual and physical - Turin example](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_430_going-smart-with-data-italian-case-tale-two-cities-virtual-physical-turin-example.md)
+NEXT [Going smart (with data): the Italian case - a systemic sneak preview of the future](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_437_going-smart-with-data-italian-case-systemic-sneak-preview-future.md)
+
 # Going smart (with data): the Italian case - mobility and the new automotive
 
 - **Created:** 2020-12-03 12:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5862
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20201203_article.png)  

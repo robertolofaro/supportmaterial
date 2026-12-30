@@ -4,17 +4,20 @@ id: 422
 title: Making it simpler? Italy, the externalization country, needs more transparency
 alias: making-it-simpler-italy-externalization-country-needs-more-transparency
 created: '2020-08-04 09:20:02'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1783
 ---
 
+PREVIOUS 
+NEXT 
+
 # Making it simpler? Italy, the externalization country, needs more transparency
 
 - **Created:** 2020-08-04 09:20:02
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1783
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20200804_article.png)  

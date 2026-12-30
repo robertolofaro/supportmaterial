@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 6682
 ---
 
+PREVIOUS 
+NEXT 
+
 # #transparency and #digital #transformation: #emergence of the #common #good in the #age of #consent
 
 - **Created:** 2020-01-08 10:26:01

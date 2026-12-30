@@ -4,17 +4,20 @@ id: 429
 title: 'Going smart (with data): the Italian case - introduction'
 alias: going-smart-with-data-italian-case-introduction
 created: '2020-11-18 08:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 427
 id_next: 430
 word_count_net: 4083
 ---
 
+PREVIOUS [Going smart or going postal? smartwork, smartcities, smartvehicles- the Turin and Italy case - part 2](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_427_going-smart-or-going-postal-smartwork-smartcities-smartvehicles-turin-and-italy-case-part-2.md)
+NEXT [Going smart (with data): the Italian case - a tale of two cities, virtual and physical - Turin example](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_430_going-smart-with-data-italian-case-tale-two-cities-virtual-physical-turin-example.md)
+
 # Going smart (with data): the Italian case - introduction
 
 - **Created:** 2020-11-18 08:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4083
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20201114_article.png)  

@@ -5,17 +5,20 @@ title: AA.VV. - Norme per l'organizzazione la direzione e lo svolgimento delle e
   n. 5032 - ISBN none - 3.5/5
 alias: aa-vv-norme-per-l-organizzazione-la-direzione-e-lo-svolgimento-delle-esercitazioni-n-5032-isbn-none-3-5-5
 created: '2020-06-06 19:04:38'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 133
 ---
 
+PREVIOUS 
+NEXT 
+
 # AA.VV. - Norme per l'organizzazione la direzione e lo svolgimento delle esercitazioni n. 5032 - ISBN none - 3.5/5
 
 - **Created:** 2020-06-06 19:04:38
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 133
 
 References

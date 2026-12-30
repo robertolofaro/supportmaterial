@@ -5,17 +5,20 @@ title: BookBlog20201223 It takes a (global) village - introducing the CitizenAud
   book series
 alias: 20201223-it-takes-a-global-village-introducing-citizen-audit-book-series
 created: '2020-12-23 15:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 384
 id_next: 443
 word_count_net: 2038
 ---
 
+PREVIOUS [BookBlog20191208 Decisions and organizational memory - background ](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_384_20191208-decisions-and-organizational-memory-background.md)
+NEXT [BookBlog20210522 Degrees of political freedom while transitioning toward a data centric society based on commons](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_443_20210522-degrees-political-freedom-transitioning-toward-data-centri-society-based-commons.md)
+
 # BookBlog20201223 It takes a (global) village - introducing the CitizenAudit book series
 
 - **Created:** 2020-12-23 15:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2038
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/books_20201223_article.png)  

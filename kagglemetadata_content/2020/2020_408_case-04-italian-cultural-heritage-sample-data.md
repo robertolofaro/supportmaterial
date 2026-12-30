@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 43
 ---
 
+PREVIOUS 
+NEXT 
+
 # Case 04: Italian Cultural Heritage sample data
 
 - **Created:** 2020-05-18 16:43:50

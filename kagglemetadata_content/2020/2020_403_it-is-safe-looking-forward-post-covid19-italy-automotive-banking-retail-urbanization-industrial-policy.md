@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 6702
 ---
 
+PREVIOUS 
+NEXT 
+
 # It is safe? Loooking forward post-COVID19 #Italy #automotive #banking #retail #urbanization #industrial #policy #COVID19
 
 - **Created:** 2020-05-05 16:54:53
