@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 392
 ---
 
+PREVIOUS 
+NEXT 
+
 # Politiche 2022
 
 - **Created:** 2022-08-10 09:00:00

@@ -5,17 +5,20 @@ title: 'Rethinking the future of work while going through the three transitions 
   Europe #digital #green #NextGenerationEU #repowerEU #business #models'
 alias: rethinking-future-work-going-through-three-transitions-europe-digital-green-next-generation-eu-nextgenerationeu-repowereu-business-models
 created: '2022-07-24 12:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4261
 ---
 
+PREVIOUS 
+NEXT 
+
 # Rethinking the future of work while going through the three transitions in Europe #digital #green #NextGenerationEU #repowerEU #business #models
 
 - **Created:** 2022-07-24 12:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4261
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20220724_article.png)  

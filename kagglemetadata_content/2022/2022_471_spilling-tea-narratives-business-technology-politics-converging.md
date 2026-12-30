@@ -4,17 +4,20 @@ id: 471
 title: Spilling the tea and narratives - business, technology, politics converging
 alias: spilling-tea-narratives-business-technology-politics-converging
 created: '2022-02-20 08:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3743
 ---
 
+PREVIOUS 
+NEXT 
+
 # Spilling the tea and narratives - business, technology, politics converging
 
 - **Created:** 2022-02-20 08:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3743
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/thinkingsystemically_20220219_article.png)

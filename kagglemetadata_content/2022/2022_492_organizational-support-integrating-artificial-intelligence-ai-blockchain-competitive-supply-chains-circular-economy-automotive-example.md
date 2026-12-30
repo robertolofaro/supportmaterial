@@ -5,17 +5,20 @@ title: 'Organizational Support 02 : integrating AI and blockchain in competitive
   chains with #circular #economy #automotive example'
 alias: organizational-support-integrating-artificial-intelligence-ai-blockchain-competitive-supply-chains-circular-economy-automotive-example
 created: '2022-09-23 15:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5185
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 02 : integrating AI and blockchain in competitive supply chains with #circular #economy #automotive example
 
 - **Created:** 2022-09-23 15:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5185
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20220923_article.png)

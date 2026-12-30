@@ -5,17 +5,20 @@ title: 'Whatever it takes- #navigating the treacherous waters of #politics in #P
   and #NextGenerationEU times'
 alias: whatever-it-takes-navigating-treacherous-waters-politics-pnrr-piano-nazionale-ripresa-resilienza-next-generation-eu-nextgenerationeu-times
 created: '2022-02-26 12:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 6521
 ---
 
+PREVIOUS 
+NEXT 
+
 # Whatever it takes- #navigating the treacherous waters of #politics in #PNRR and #NextGenerationEU times
 
 - **Created:** 2022-02-26 12:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6521
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220226_article.png)Yes, you can guess the subject of this article...  

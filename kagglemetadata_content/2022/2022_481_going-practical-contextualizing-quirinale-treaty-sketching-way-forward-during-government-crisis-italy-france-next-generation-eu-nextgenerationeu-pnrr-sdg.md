@@ -6,18 +6,21 @@ title: "Going practical: contextualizing the #Quirinale #Treaty and sketching a 
   \n"
 alias: going-practical-contextualizing-quirinale-treaty-sketching-way-forward-during-government-crisis-italy-france-next-generation-eu-nextgenerationeu-pnrr-sdg
 created: '2022-07-21 14:25:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7396
 ---
 
+PREVIOUS 
+NEXT 
+
 # Going practical: contextualizing the #Quirinale #Treaty and sketching a way forward during a government crisis  #Italy #France #NextGenerationEU #PNRR #SDG
 
 
 - **Created:** 2022-07-21 14:25:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7396
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220721_article.png)  

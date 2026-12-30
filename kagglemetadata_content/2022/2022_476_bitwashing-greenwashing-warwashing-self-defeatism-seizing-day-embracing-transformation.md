@@ -5,17 +5,20 @@ title: 'bitwashing, greenwashing, warwashing: the self-defeatism of seizing the 
   vs. embracing transformation'
 alias: bitwashing-greenwashing-warwashing-self-defeatism-seizing-day-embracing-transformation
 created: '2022-03-27 23:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4914
 ---
 
+PREVIOUS 
+NEXT 
+
 # bitwashing, greenwashing, warwashing: the self-defeatism of seizing the day vs. embracing transformation
 
 - **Created:** 2022-03-27 23:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4914
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20220327_article.png)<>  

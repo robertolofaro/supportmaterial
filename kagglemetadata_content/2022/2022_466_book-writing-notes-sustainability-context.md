@@ -4,17 +4,20 @@ id: 466
 title: Book writing notes on sustainability and its context
 alias: book-writing-notes-sustainability-context
 created: '2022-01-05 22:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4345
 ---
 
+PREVIOUS 
+NEXT 
+
 # Book writing notes on sustainability and its context
 
 - **Created:** 2022-01-05 22:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4345
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220105_article.png)  

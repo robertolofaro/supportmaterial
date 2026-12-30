@@ -4,17 +4,20 @@ id: 479
 title: 'Let''s be serious about European Union integration and its future #NextGenerationEU '
 alias: let-be-serious-about-european-union-integration-its-future-next-generation-eu-pnrr-nextgenerationeu
 created: '2022-05-24 21:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2956
 ---
 
+PREVIOUS 
+NEXT 
+
 # Let's be serious about European Union integration and its future #NextGenerationEU 
 
 - **Created:** 2022-05-24 21:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2956
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220524_article.png)  

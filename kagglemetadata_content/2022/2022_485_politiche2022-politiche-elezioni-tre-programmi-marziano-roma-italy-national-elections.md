@@ -4,17 +4,20 @@ id: 485
 title: 'politiche2022_01: Tre programmi ed un marziano a Roma #Italy #national #elections'
 alias: politiche2022-politiche-elezioni-tre-programmi-marziano-roma-italy-national-elections
 created: '2022-08-18 15:05:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 486
 word_count_net: 7272
 ---
 
+PREVIOUS 
+NEXT [politiche2022_02: Costruttori di cattedrali o imbonitori? #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_486_politiche2022-costruttori-cattedrali-imbonitori-italy-national-elections.md)
+
 # politiche2022_01: Tre programmi ed un marziano a Roma #Italy #national #elections
 
 - **Created:** 2022-08-18 15:05:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7272
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/politiche2022_20220818_article.png)  

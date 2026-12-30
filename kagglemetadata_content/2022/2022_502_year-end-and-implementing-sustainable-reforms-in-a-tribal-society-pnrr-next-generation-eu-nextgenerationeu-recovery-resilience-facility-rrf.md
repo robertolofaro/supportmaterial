@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 2782
 ---
 
+PREVIOUS 
+NEXT 
+
 # Year end and implement(ing) sustainable reforms in a tribal society #PNRR #NextGenerationEU #RRF
 
 - **Created:** 2022-12-31 20:00:00

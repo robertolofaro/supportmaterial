@@ -5,17 +5,20 @@ title: 'reforms and measuring business and society: #KPIs in a #data - #centric 
   #EU #Italy'
 alias: reforms-measuring-business-society-kpi-data-centric-ecosystem-eu-italy
 created: '2022-10-08 23:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4581
 ---
 
+PREVIOUS 
+NEXT 
+
 # reforms and measuring business and society: #KPIs in a #data - #centric #ecosystem #EU #Italy
 
 - **Created:** 2022-10-08 23:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4581
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20221008_article.png)

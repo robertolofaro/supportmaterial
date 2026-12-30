@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 5103
 ---
 
+PREVIOUS 
+NEXT 
+
 # Taking sides: a couple of thousand of years of tribal bipartisanship- lessons from #Italy to the #European #Union
 
 - **Created:** 2022-01-24 07:35:00

@@ -5,17 +5,20 @@ title: 'Not only blockchain: financial data disintermediation and transparency, 
   continuous risk monitoring democratization'
 alias: not-only-blockchain-financial-data-disintermediation-transparency-continuous-risk-monitoring-democratization
 created: '2022-10-20 11:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2652
 ---
 
+PREVIOUS 
+NEXT 
+
 # Not only blockchain: financial data disintermediation and transparency, as continuous risk monitoring democratization
 
 - **Created:** 2022-10-20 11:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2652
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20221020_article.png)

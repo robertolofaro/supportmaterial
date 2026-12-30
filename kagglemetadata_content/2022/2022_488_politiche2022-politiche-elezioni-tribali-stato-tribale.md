@@ -4,17 +4,20 @@ id: 488
 title: 'politiche2022_03: elezioni tribali in Stato tribale #Italy #national #elections'
 alias: politiche2022-politiche-elezioni-tribali-stato-tribale
 created: '2022-09-09 12:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 486
 id_next: 490
 word_count_net: 3613
 ---
 
+PREVIOUS [politiche2022_02: Costruttori di cattedrali o imbonitori? #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_486_politiche2022-costruttori-cattedrali-imbonitori-italy-national-elections.md)
+NEXT [politiche2022_04: il dopo elezioni &egrave; gi&agrave; iniziato #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_490_politiche2022-dopo-elezioni-gia-iniziato.md)
+
 # politiche2022_03: elezioni tribali in Stato tribale #Italy #national #elections
 
 - **Created:** 2022-09-09 12:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3613
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220909_article.png)

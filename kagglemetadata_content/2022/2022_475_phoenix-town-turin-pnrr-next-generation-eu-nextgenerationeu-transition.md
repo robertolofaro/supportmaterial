@@ -4,17 +4,20 @@ id: 475
 title: The Phoenix town Turin PNRR NextGenerationEU transition
 alias: phoenix-town-turin-pnrr-next-generation-eu-nextgenerationeu-transition
 created: '2022-03-20 19:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4262
 ---
 
+PREVIOUS 
+NEXT 
+
 # The Phoenix town Turin PNRR NextGenerationEU transition
 
 - **Created:** 2022-03-20 19:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4262
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20220320_article.png)  

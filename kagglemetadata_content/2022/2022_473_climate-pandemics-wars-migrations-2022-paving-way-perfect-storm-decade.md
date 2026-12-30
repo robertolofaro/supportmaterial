@@ -5,17 +5,20 @@ title: '#climate, #pandemics, #wars and #migrations: #2022 paving the way for a 
   storm decade'
 alias: climate-pandemics-wars-migrations-2022-paving-way-perfect-storm-decade
 created: '2022-02-27 10:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1558
 ---
 
+PREVIOUS 
+NEXT 
+
 # #climate, #pandemics, #wars and #migrations: #2022 paving the way for a perfect storm decade
 
 - **Created:** 2022-02-27 10:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1558
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220227_article.png)  

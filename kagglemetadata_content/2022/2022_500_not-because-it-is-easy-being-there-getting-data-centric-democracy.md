@@ -11,6 +11,9 @@ id_next: 682
 word_count_net: 6214
 ---
 
+PREVIOUS 
+NEXT [Reforming dreams, dreaming reforms- the data #PNRR #NextGenerationEU #RRF](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_682_reforming-dreams-dreaming-reforms-data-pnrr-piano-nazionale-recupero-resilienza-nextgenerationeu-european-union.md)
+
 # Not because it is easy: being there and getting there in a data-centric democracy
 
 - **Created:** 2022-11-16 12:30:00

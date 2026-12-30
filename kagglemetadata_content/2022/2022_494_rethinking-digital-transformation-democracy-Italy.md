@@ -4,17 +4,20 @@ id: 494
 title: '#rethinking #digital #transformation #democracy in #Italy'
 alias: rethinking-digital-transformation-democracy-Italy
 created: '2022-09-27 12:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2691
 ---
 
+PREVIOUS 
+NEXT 
+
 # #rethinking #digital #transformation #democracy in #Italy
 
 - **Created:** 2022-09-27 12:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2691
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220927_article.png)

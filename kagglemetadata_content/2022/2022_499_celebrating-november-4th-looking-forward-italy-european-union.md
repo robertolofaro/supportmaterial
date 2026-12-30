@@ -4,17 +4,20 @@ id: 499
 title: Celebrating November 4th and looking forward Italy European Union
 alias: celebrating-november-4th-looking-forward-italy-european-union
 created: '2022-11-03 23:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1972
 ---
 
+PREVIOUS 
+NEXT 
+
 # Celebrating November 4th and looking forward Italy European Union
 
 - **Created:** 2022-11-03 23:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1972
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20221103_article.png)

@@ -4,17 +4,20 @@ id: 487
 title: 'change and harmonization vs. assimilation #nextgenerationeu #data #culture'
 alias: change-harmonization-assimilation-next-generation-eu-nextgenerationeu-data-culture
 created: '2022-09-08 16:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4967
 ---
 
+PREVIOUS 
+NEXT 
+
 # change and harmonization vs. assimilation #nextgenerationeu #data #culture
 
 - **Created:** 2022-09-08 16:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4967
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20220908_article.png)

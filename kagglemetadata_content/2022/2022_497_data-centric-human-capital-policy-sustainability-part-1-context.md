@@ -4,17 +4,20 @@ id: 497
 title: 'data-centric human capital and policy sustainability: part 1- the context'
 alias: data-centric-human-capital-policy-sustainability-part-1-context
 created: '2022-10-28 08:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 498
 word_count_net: 6238
 ---
 
+PREVIOUS 
+NEXT [data-centric human capital and policy sustainability: part 2- the process](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_498_data-centric-human-capital-policy-sustainability-part-2-process.md)
+
 # data-centric human capital and policy sustainability: part 1- the context
 
 - **Created:** 2022-10-28 08:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6238
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20221028_article.png)

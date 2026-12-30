@@ -5,17 +5,20 @@ title: 'poltronificio vs. cathedral builders - #Turin and #Italy within the perf
   storm'
 alias: poltronificio-cathedral-builders-turin-italy-perfect-storm
 created: '2022-04-10 18:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2212
 ---
 
+PREVIOUS 
+NEXT 
+
 # poltronificio vs. cathedral builders - #Turin and #Italy within the perfect storm
 
 - **Created:** 2022-04-10 18:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2212
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220410_article.png)  

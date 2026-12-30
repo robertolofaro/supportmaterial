@@ -4,17 +4,20 @@ id: 470
 title: 'Thinking about #PNRR / #NextGenerationEU in #Italy - #riding vs. #making #waves'
 alias: thinking-about-pnrr-piano-nazionale-ripresa-resilienza-next-generation-eu-nextgenerationeu-italy-riding-making-waves
 created: '2022-02-07 07:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3659
 ---
 
+PREVIOUS 
+NEXT 
+
 # Thinking about #PNRR / #NextGenerationEU in #Italy - #riding vs. #making #waves
 
 - **Created:** 2022-02-07 07:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3659
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220207_article.png)  

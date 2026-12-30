@@ -4,17 +4,20 @@ id: 493
 title: 'politiche2022_06: ad urne chiuse #Italy #national #elections'
 alias: politiche2022-ad-urne-chiuse-italy-national-elections
 created: '2022-09-26 08:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 491
 id_next: 0
 word_count_net: 2391
 ---
 
+PREVIOUS [politiche2022_05: una finestra di 34 interviste #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_491_politiche2022-finestra-34-interviste-italy-national-elections.md)
+NEXT 
+
 # politiche2022_06: ad urne chiuse #Italy #national #elections
 
 - **Created:** 2022-09-26 08:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2391
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220926_article.png)

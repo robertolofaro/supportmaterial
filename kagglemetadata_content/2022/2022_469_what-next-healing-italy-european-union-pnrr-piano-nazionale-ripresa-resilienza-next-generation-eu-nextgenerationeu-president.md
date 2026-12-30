@@ -5,17 +5,20 @@ title: 'What''s next - healing #Italy within the #European #Union #PNRR #NextGen
   #President'
 alias: what-next-healing-italy-european-union-pnrr-piano-nazionale-ripresa-resilienza-next-generation-eu-nextgenerationeu-president
 created: '2022-01-30 08:05:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3747
 ---
 
+PREVIOUS 
+NEXT 
+
 # What's next - healing #Italy within the #European #Union #PNRR #NextGenerationEU #President
 
 - **Created:** 2022-01-30 08:05:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3747
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220130_article.png)  

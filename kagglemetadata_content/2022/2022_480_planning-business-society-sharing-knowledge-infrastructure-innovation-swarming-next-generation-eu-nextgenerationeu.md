@@ -5,17 +5,20 @@ title: 'Planning a business, planning a society - #sharing #knowledge #infrastru
   and #innovation #swarming #NextGenerationEU '
 alias: planning-business-society-sharing-knowledge-infrastructure-innovation-swarming-next-generation-eu-nextgenerationeu
 created: '2022-06-05 12:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5862
 ---
 
+PREVIOUS 
+NEXT 
+
 # Planning a business, planning a society - #sharing #knowledge #infrastructure and #innovation #swarming #NextGenerationEU 
 
 - **Created:** 2022-06-05 12:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5862
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220605_article.png)  

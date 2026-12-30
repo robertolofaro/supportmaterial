@@ -5,17 +5,20 @@ title: 'politiche2022_02: Costruttori di cattedrali o imbonitori? #Italy #nation
   #elections'
 alias: politiche2022-costruttori-cattedrali-imbonitori-italy-national-elections
 created: '2022-09-02 13:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 485
 id_next: 488
 word_count_net: 6518
 ---
 
+PREVIOUS [politiche2022_01: Tre programmi ed un marziano a Roma #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_485_politiche2022-politiche-elezioni-tre-programmi-marziano-roma-italy-national-elections.md)
+NEXT [politiche2022_03: elezioni tribali in Stato tribale #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_488_politiche2022-politiche-elezioni-tribali-stato-tribale.md)
+
 # politiche2022_02: Costruttori di cattedrali o imbonitori? #Italy #national #elections
 
 - **Created:** 2022-09-02 13:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6518
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220902_article.png)  

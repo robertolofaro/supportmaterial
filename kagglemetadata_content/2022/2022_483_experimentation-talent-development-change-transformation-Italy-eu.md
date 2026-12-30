@@ -4,17 +4,20 @@ id: 483
 title: 'Experimentation and talent development #change #transformation #Italy #EU'
 alias: experimentation-talent-development-change-transformation-Italy-eu
 created: '2022-07-29 17:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 7079
 ---
 
+PREVIOUS 
+NEXT 
+
 # Experimentation and talent development #change #transformation #Italy #EU
 
 - **Created:** 2022-07-29 17:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7079
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20220729_article.png)  

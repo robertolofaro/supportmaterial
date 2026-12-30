@@ -4,17 +4,20 @@ id: 474
 title: 'Crises and the Monnet Method: looking forward beyond interim adversities EU'
 alias: crises-monnet-method-looking-forward-beyond-interim-adversities-eu-european-union
 created: '2022-03-17 23:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2994
 ---
 
+PREVIOUS 
+NEXT 
+
 # Crises and the Monnet Method: looking forward beyond interim adversities EU
 
 - **Created:** 2022-03-17 23:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2994
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20220317_article.png)  

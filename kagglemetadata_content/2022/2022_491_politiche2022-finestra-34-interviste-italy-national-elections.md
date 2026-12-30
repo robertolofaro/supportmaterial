@@ -4,17 +4,20 @@ id: 491
 title: 'politiche2022_05: una finestra di 34 interviste #Italy #national #elections'
 alias: politiche2022-finestra-34-interviste-italy-national-elections
 created: '2022-09-23 11:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 490
 id_next: 493
 word_count_net: 3325
 ---
 
+PREVIOUS [politiche2022_04: il dopo elezioni &egrave; gi&agrave; iniziato #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_490_politiche2022-dopo-elezioni-gia-iniziato.md)
+NEXT [politiche2022_06: ad urne chiuse #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_493_politiche2022-ad-urne-chiuse-italy-national-elections.md)
+
 # politiche2022_05: una finestra di 34 interviste #Italy #national #elections
 
 - **Created:** 2022-09-23 11:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3325
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220923_article.png)

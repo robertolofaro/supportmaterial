@@ -5,17 +5,20 @@ title: 'politiche2022_04: il dopo elezioni &egrave; gi&agrave; iniziato #Italy #
   #elections'
 alias: politiche2022-dopo-elezioni-gia-iniziato
 created: '2022-09-17 09:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 488
 id_next: 491
 word_count_net: 4299
 ---
 
+PREVIOUS [politiche2022_03: elezioni tribali in Stato tribale #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_488_politiche2022-politiche-elezioni-tribali-stato-tribale.md)
+NEXT [politiche2022_05: una finestra di 34 interviste #Italy #national #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2022/2022_491_politiche2022-finestra-34-interviste-italy-national-elections.md)
+
 # politiche2022_04: il dopo elezioni &egrave; gi&agrave; iniziato #Italy #national #elections
 
 - **Created:** 2022-09-17 09:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4299
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220917_article.png)

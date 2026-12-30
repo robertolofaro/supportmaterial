@@ -5,17 +5,20 @@ title: 'Sustainability and elasticity - looking beyond the obvious #convergence 
   #model #digital #green #transformation'
 alias: sustainability-elasticity-looking-beyond-obvious-convergence-social-model-digital-transformation
 created: '2022-12-12 21:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5599
 ---
 
+PREVIOUS 
+NEXT 
+
 # Sustainability and elasticity - looking beyond the obvious #convergence #social #model #digital #green #transformation
 
 - **Created:** 2022-12-12 21:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5599
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20221212_article.png)

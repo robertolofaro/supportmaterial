@@ -5,17 +5,20 @@ title: 'A #Monnet moment? Different times require different tools #NextGeneratio
   #crises #war #energy #democracy'
 alias: monnet-moment-different-times-require-different-tools-next-generation-eu-nextgenerationeu-crises-war-energy-democracy
 created: '2022-04-17 15:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4374
 ---
 
+PREVIOUS 
+NEXT 
+
 # A #Monnet moment? Different times require different tools #NextGenerationEU #crises #war #energy #democracy
 
 - **Created:** 2022-04-17 15:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4374
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20220417_article.png)  
