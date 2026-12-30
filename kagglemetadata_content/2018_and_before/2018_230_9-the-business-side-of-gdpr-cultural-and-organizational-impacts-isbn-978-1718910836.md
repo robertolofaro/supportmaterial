@@ -12,6 +12,9 @@ id_next: 308
 word_count_net: 391
 ---
 
+PREVIOUS [Book08. Change ISBN 978-1541066069 2016-12-20](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2017_124_8-change-isbn-978-1541066069.md)
+NEXT [Book10. Just another book on innovation (in Italy) (vol. 4 of "Connecting the Dots") ISBN 978-1723163937 2018-07-15](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2018_308_10-just-another-book-on-innovation-in-italy-vol-4-of-connecting-the-dots-isbn-978-1723163937.md)
+
 # Book09. The business side of GDPR: cultural and organizational impacts ISBN 978-1718910836 2018-06-03
 
 - **Created:** 2018-05-21 09:05:23

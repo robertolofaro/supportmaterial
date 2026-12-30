@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 2467
 ---
 
+PREVIOUS 
+NEXT 
+
 # #social #Kaizen and #coalition #building in #business40
 
 - **Created:** 2018-06-30 10:58:58

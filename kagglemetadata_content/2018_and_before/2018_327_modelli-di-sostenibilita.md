@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 2083
 ---
 
+PREVIOUS 
+NEXT 
+
 # Modelli di sostenibilit&agrave;
 
 - **Created:** 2018-09-16 13:44:52

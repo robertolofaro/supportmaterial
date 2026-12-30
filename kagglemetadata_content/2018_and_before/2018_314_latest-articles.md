@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 15
 ---
 
+PREVIOUS 
+NEXT 
+
 # Latest articles
 
 - **Created:** 2018-08-18 18:55:13

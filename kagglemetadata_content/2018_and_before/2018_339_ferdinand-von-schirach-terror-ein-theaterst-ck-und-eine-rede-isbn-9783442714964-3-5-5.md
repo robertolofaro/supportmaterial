@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 992
 ---
 
+PREVIOUS 
+NEXT 
+
 # Ferdinand Von Schirach - Terror / Ein Theaterst&uuml;ck und eine Rede - ISBN 9783442714964 - 3.5/5
 
 - **Created:** 2018-11-18 13:00:00

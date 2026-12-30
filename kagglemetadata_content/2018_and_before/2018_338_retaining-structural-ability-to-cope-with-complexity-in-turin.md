@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 2338
 ---
 
+PREVIOUS 
+NEXT 
+
 # retaining structural ability to cope with #complexity in #Turin
 
 - **Created:** 2018-11-07 07:35:21

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 489
 ---
 
+PREVIOUS 
+NEXT 
+
 # Cattaneo - Fare lobby. Manuale di pubblic affairs - ISBN 8845311198 - 4/5
 
 - **Created:** 2018-05-21 11:23:43

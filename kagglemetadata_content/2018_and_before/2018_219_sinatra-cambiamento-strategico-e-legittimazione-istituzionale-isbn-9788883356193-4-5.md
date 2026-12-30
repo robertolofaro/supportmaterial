@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 167
 ---
 
+PREVIOUS 
+NEXT 
+
 # Sinatra - Cambiamento strategico e legittimazione istituzionale - ISBN 9788883356193 - 4/5
 
 - **Created:** 2018-05-06 21:06:08

@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 781
 ---
 
+PREVIOUS 
+NEXT 
+
 # Florindi - Criptovalute: manuale di sopravvivenza - ISBN 9788868306779 - 4/5
 
 - **Created:** 2018-05-30 11:48:56

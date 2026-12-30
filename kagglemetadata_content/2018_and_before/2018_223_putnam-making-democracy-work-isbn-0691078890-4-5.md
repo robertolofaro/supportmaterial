@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 261
 ---
 
+PREVIOUS 
+NEXT 
+
 # Putnam - Making democracy work - ISBN 0691078890 - 4/5
 
 - **Created:** 2018-05-14 10:50:26

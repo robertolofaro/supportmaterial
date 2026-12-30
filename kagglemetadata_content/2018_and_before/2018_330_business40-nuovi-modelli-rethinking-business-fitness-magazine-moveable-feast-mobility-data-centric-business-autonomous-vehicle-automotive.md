@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 973
 ---
 
+PREVIOUS 
+NEXT 
+
 # A moveable feast #mobility #data #centric #business #autonomous #vehicle s
 
 - **Created:** 2018-10-03 07:46:39

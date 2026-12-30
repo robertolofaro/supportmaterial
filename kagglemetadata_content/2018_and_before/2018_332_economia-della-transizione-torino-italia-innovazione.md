@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1858
 ---
 
+PREVIOUS 
+NEXT 
+
 # #economia della #transizione #Torino #Italia #innovazione
 
 - **Created:** 2018-10-07 21:10:57

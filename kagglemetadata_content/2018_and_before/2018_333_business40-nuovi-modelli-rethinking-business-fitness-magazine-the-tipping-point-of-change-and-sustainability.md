@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1611
 ---
 
+PREVIOUS 
+NEXT 
+
 # The tipping point of #change and #sustainability
 
 - **Created:** 2018-10-14 13:10:40

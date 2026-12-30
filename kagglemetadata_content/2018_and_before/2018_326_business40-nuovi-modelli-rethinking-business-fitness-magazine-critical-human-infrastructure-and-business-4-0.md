@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1998
 ---
 
+PREVIOUS 
+NEXT 
+
 # Critical Human Infrastructure and business 4.0
 
 - **Created:** 2018-09-14 07:45:33

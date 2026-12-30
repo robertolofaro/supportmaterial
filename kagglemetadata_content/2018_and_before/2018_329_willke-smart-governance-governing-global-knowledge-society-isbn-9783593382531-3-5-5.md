@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 1025
 ---
 
+PREVIOUS 
+NEXT 
+
 # Helmut Willke - Smart Governance / Governing the Global Knowledge Society - ISBN 9783593382531 - 3.5/5
 
 - **Created:** 2018-09-26 15:24:49

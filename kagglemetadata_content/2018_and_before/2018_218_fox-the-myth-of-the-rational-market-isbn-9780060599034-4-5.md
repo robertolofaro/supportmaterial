@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 313
 ---
 
+PREVIOUS 
+NEXT 
+
 # Fox - The Myth of the Rational Market - ISBN 9780060599034 - 4/5
 
 - **Created:** 2018-05-06 21:04:44

@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 221
 ---
 
+PREVIOUS 
+NEXT 
+
 # Manin - Principes du gouvernement repr&eacute;sentatif - ISBN 9782081286184 - 3.5/5
 
 - **Created:** 2018-05-28 18:04:12

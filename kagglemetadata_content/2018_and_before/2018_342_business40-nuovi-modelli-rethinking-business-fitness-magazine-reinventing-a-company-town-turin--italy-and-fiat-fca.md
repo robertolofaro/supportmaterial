@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 2623
 ---
 
+PREVIOUS 
+NEXT 
+
 # Reinventing a company town - Turin, Italy and FIAT / FCA
 
 - **Created:** 2018-12-07 17:51:32

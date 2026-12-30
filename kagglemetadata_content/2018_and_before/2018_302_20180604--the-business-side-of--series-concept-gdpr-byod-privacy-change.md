@@ -12,6 +12,9 @@ id_next: 345
 word_count_net: 1831
 ---
 
+PREVIOUS [BookBlog20180423 Number crunching and knowledge sharing](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2018_and_before/2018_146_20180423-number-crunching-and-knowledge-sharing.md)
+NEXT [BookBlog20190105 when book drafting extends into cross-media](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2019/2019_345_20190105-when-book-drafting-extends-into-cross-media.md)
+
 # BookBlog20180604 "The Business Side of" series concept #GDPR #BYOD #privacy #change
 
 - **Created:** 2018-06-04 11:33:44

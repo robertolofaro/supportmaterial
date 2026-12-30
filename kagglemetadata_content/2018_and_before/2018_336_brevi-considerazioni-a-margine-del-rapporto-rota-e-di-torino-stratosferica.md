@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1431
 ---
 
+PREVIOUS 
+NEXT 
+
 # brevi considerazioni a margine del #rapporto #Rota e di #Torino #Stratosferica
 
 - **Created:** 2018-10-22 07:51:06

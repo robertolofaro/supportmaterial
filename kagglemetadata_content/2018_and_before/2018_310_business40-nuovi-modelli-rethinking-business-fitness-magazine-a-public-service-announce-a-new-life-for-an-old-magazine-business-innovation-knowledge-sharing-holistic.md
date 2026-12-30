@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 2114
 ---
 
+PREVIOUS 
+NEXT 
+
 # A public service announce - a new life for an old magazine #business #innovation #knowledge #sharing #holistic
 
 - **Created:** 2018-07-25 11:58:14

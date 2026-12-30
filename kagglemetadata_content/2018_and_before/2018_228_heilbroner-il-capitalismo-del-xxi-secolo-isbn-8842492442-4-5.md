@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 58
 ---
 
+PREVIOUS 
+NEXT 
+
 # Heilbroner - Il capitalismo del XXI secolo - ISBN 8842492442 - 4/5
 
 - **Created:** 2018-05-21 11:24:35

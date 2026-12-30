@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 432
 ---
 
+PREVIOUS 
+NEXT 
+
 # Jacobs - The Economy of Cities - ISBN 9780394705842 - 3.5/5
 
 - **Created:** 2018-05-30 11:49:36

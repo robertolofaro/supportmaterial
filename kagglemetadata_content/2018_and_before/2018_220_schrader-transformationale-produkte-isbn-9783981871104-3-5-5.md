@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 857
 ---
 
+PREVIOUS 
+NEXT 
+
 # Schrader - Transformationale Produkte - ISBN 9783981871104 - 3.5/5
 
 - **Created:** 2018-05-14 10:45:04

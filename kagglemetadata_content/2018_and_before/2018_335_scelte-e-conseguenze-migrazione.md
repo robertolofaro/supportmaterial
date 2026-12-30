@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1143
 ---
 
+PREVIOUS 
+NEXT 
+
 # scelte e conseguenze #migrazione 
 
 - **Created:** 2018-10-16 12:40:55

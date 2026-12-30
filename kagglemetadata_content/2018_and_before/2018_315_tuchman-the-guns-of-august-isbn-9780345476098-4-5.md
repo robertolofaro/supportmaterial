@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 674
 ---
 
+PREVIOUS 
+NEXT 
+
 # Tuchman - The Guns of August - ISBN 9780345476098 - 4/5
 
 - **Created:** 2018-08-22 20:49:39

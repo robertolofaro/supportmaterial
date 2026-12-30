@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 558
 ---
 
+PREVIOUS 
+NEXT 
+
 # Societ&agrave; ad assetto variabile #manufacturing #business40
 
 - **Created:** 2018-07-09 12:47:56

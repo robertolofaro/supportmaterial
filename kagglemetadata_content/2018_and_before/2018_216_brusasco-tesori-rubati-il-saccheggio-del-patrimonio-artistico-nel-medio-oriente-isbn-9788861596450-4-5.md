@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 287
 ---
 
+PREVIOUS 
+NEXT 
+
 # Brusasco - Tesori rubati. Il saccheggio del patrimonio artistico nel Medio Oriente - ISBN 9788861596450 - 4/5
 
 - **Created:** 2018-05-06 21:00:46

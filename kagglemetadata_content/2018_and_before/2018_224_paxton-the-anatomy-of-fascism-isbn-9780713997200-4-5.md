@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 356
 ---
 
+PREVIOUS 
+NEXT 
+
 # Paxton - The Anatomy of Fascism - ISBN 9780713997200 - 4/5
 
 - **Created:** 2018-05-14 10:51:35

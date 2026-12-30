@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1142
 ---
 
+PREVIOUS 
+NEXT 
+
 # The "left behind" syndrome in business #data #centric #business #disintermediation
 
 - **Created:** 2018-07-08 21:26:11

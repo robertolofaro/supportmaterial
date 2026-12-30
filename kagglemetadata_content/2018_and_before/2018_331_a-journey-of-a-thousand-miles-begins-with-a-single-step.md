@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 1171
 ---
 
+PREVIOUS 
+NEXT 
+
 # Qianli zhi xing, shi yu zuxia / a journey of a thousand miles begins with a single step
 
 - **Created:** 2018-10-04 16:59:53

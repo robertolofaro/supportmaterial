@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 3123
 ---
 
+PREVIOUS 
+NEXT 
+
 # Building competencies #Turin #Piedmont #business40
 
 - **Created:** 2018-11-02 20:08:29

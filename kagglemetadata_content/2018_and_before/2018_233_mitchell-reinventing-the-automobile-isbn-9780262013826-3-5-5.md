@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1607
 ---
 
+PREVIOUS 
+NEXT 
+
 # Mitchell - Reinventing the Automobile - ISBN  9780262013826 - 3.5/5
 
 - **Created:** 2018-05-22 10:28:00

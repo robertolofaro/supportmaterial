@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 2759
 ---
 
+PREVIOUS 
+NEXT 
+
 # Digital transformation and transitioning a business to the XXI century: writing a script and connecting dots
 
 - **Created:** 2018-11-25 21:12:48

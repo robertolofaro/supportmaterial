@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 311
 ---
 
+PREVIOUS 
+NEXT 
+
 # Language learning experiments
 
 - **Created:** 2018-09-12 10:22:00

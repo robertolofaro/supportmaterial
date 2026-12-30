@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 2970
 ---
 
+PREVIOUS 
+NEXT 
+
 # #deploying #sustainable #innovation - considerations on few events in #Turin and #Italy
 
 - **Created:** 2018-12-12 22:19:50

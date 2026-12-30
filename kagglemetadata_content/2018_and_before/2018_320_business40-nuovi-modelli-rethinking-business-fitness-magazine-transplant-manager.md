@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 2186
 ---
 
+PREVIOUS 
+NEXT 
+
 # #transplant ing #manager s
 
 - **Created:** 2018-08-29 17:58:51

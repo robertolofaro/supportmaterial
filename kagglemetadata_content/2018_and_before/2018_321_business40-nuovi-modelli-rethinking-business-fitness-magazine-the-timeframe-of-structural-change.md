@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 1019
 ---
 
+PREVIOUS 
+NEXT 
+
 # The timeframe of structural change
 
 - **Created:** 2018-09-06 06:21:18
