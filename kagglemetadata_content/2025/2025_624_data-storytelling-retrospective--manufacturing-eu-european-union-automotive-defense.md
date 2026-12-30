@@ -5,17 +5,20 @@ title: 'A data storytelling retrospective about manufacturing #European #Union #
   #defense'
 alias: data-storytelling-retrospective--manufacturing-eu-european-union-automotive-defense
 created: '2025-10-26 14:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 8486
 ---
 
+PREVIOUS 
+NEXT 
+
 # A data storytelling retrospective about manufacturing #European #Union #automotive #defense
 
 - **Created:** 2025-10-26 14:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 8486
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20251025_article.png)

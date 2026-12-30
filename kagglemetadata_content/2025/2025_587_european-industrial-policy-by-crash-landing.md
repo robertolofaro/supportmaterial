@@ -4,17 +4,20 @@ id: 587
 title: European Industrial policy by crash-landing
 alias: european-industrial-policy-by-crash-landing
 created: '2025-01-07 18:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1975
 ---
 
+PREVIOUS 
+NEXT 
+
 # European Industrial policy by crash-landing
 
 - **Created:** 2025-01-07 18:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1975
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20250107_article.png)

@@ -5,17 +5,20 @@ title: 'Thinking your way out of cognitive dissonance while integrating current 
   benefits #Turin #innovation #demographic #trends'
 alias: thinking-your-way-out-cognitive-dissonance-integrating-current-ai-benefits-turin-innovation-demographic-trends
 created: '2025-05-21 11:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7837
 ---
 
+PREVIOUS 
+NEXT 
+
 # Thinking your way out of cognitive dissonance while integrating current AI benefits #Turin #innovation #demographic #trends
 
 - **Created:** 2025-05-21 11:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7837
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20250521_article.png)

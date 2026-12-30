@@ -4,17 +4,20 @@ id: 573
 title: 'EP2024_017: End of the Beginning - #European #Parliament #elections'
 alias: ep2024-017-endofthebeginning-european-parliament-elections
 created: '2025-02-17 08:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 572
 id_next: 0
 word_count_net: 1265
 ---
 
+PREVIOUS [EP2024_016: Halloween - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_572_ep2024-016-halloween-european-parliament-elections.md)
+NEXT 
+
 # EP2024_017: End of the Beginning - #European #Parliament #elections
 
 - **Created:** 2025-02-17 08:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1265
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_ep2024_017_endofthebeginning.png)

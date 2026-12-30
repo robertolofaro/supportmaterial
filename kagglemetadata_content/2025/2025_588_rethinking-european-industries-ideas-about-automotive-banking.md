@@ -4,17 +4,20 @@ id: 588
 title: 'Rethinking European industries: ideas about automotive banking '
 alias: rethinking-european-industries-ideas-about-automotive-banking
 created: '2025-01-12 23:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 6925
 ---
 
+PREVIOUS 
+NEXT 
+
 # Rethinking European industries: ideas about automotive banking 
 
 - **Created:** 2025-01-12 23:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6925
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20250112_article.png)

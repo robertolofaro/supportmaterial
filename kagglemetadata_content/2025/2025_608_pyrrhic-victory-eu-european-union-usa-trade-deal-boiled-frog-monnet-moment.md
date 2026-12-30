@@ -4,17 +4,20 @@ id: 608
 title: 'The Pyrrhic victory of a EU/USA trade deal: "boiled frog" or a Monnet moment?'
 alias: pyrrhic-victory-eu-european-union-usa-trade-deal-boiled-frog-monnet-moment
 created: '2025-07-28 16:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3806
 ---
 
+PREVIOUS 
+NEXT 
+
 # The Pyrrhic victory of a EU/USA trade deal: "boiled frog" or a Monnet moment?
 
 - **Created:** 2025-07-28 16:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3806
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20250728_pyrrhicvictory_20250728_article.png)

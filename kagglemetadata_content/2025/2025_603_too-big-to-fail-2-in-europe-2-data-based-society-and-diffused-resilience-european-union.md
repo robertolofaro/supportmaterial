@@ -5,17 +5,21 @@ title: 'Too Big To Fail 2 In Europe: 2- #data-based society and diffused resilie
   #European #Union'
 alias: too-big-to-fail-2-in-europe-2-data-based-society-and-diffused-resilience-european-union
 created: '2025-07-04 15:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 599
 id_next: 620
 word_count_net: 5805
 ---
 
+PREVIOUS [Too Big To Fail 2 In Europe: 1- introduction and the industry of industries #automotive](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_599_too-big-to-fail-2-in-europe-1-introduction-industry-of-industries-automotive.md)
+NEXT [Too Big To Fail 2 In Europe: 3- #democracy and the EU way to convergence #European #Union
+](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_620_too-big-to-fail-2-in-europe-3-democracy-european-union-eu-way-convergence.md)
+
 # Too Big To Fail 2 In Europe: 2- #data-based society and diffused resilience #European #Union
 
 - **Created:** 2025-07-04 15:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5805
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/toobigtofail_20250704_article.png)

@@ -5,17 +5,20 @@ title: 'Seizing opportunities: #Iveco, #Turin, #Mobility from a #cultural #chang
   perspective'
 alias: seizing-opportunities-iveco-turin-mobility-from-cultural-change-perspective
 created: '2025-08-03 23:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4893
 ---
 
+PREVIOUS 
+NEXT 
+
 # Seizing opportunities: #Iveco, #Turin, #Mobility from a #cultural #change perspective
 
 - **Created:** 2025-08-03 23:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4893
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20250803_article.png)

@@ -5,17 +5,20 @@ title: BookBlog20250103 Visualize this- integrating another curated visualizatio
   tool into publications
 alias: 20250103-visualize-this-integrating-another-curated-visualization-tool-into-publications
 created: '2025-01-03 23:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 548
 id_next: 596
 word_count_net: 2861
 ---
 
+PREVIOUS [BookBlog20240303 Converging data products, projects, and publications- a progress report](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_548_20240303-converging-data-products-projects-publications-progress-report.md)
+NEXT [BookBlog20250509 Unbundling organizations while retaining differentiation](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_596_20250509-unbundling-organizations-retaining-differentiation.md)
+
 # BookBlog20250103 Visualize this- integrating another curated visualization tool into publications
 
 - **Created:** 2025-01-03 23:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2861
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/scrapbook_20250103_article.png)

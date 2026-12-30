@@ -4,17 +4,20 @@ id: 590
 title: Organizational learning, Leviathan, and the XXI century industry of industries
 alias: organizational-learning-leviathan-xxi-century-industry-industries
 created: '2025-02-10 14:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7269
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational learning, Leviathan, and the XXI century industry of industries
 
 - **Created:** 2025-02-10 14:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7269
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20250210_article.png).

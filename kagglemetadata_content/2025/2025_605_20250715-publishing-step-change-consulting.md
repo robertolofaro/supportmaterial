@@ -4,17 +4,20 @@ id: 605
 title: 'BookBlog20250715 Another publishing step #change #consulting'
 alias: 20250715-publishing-step-change-consulting
 created: '2025-07-15 12:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 602
 id_next: 618
 word_count_net: 3618
 ---
 
+PREVIOUS [BookBlog20250629 Long tail writing and consulting](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_602_20250629-long-tail-writing-consulting.md)
+NEXT [BookBlog20250913 learning, sharing, publishing](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_618_20250913-learning-sharing-publishing.md)
+
 # BookBlog20250715 Another publishing step #change #consulting
 
 - **Created:** 2025-07-15 12:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3618
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/scrapbook_20250715_article.png)

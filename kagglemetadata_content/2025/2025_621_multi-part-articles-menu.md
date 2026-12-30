@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 774
 ---
 
+PREVIOUS 
+NEXT 
+
 # Multi-part articles
 
 - **Created:** 2025-10-12 22:15:00

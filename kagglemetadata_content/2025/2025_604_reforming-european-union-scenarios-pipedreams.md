@@ -4,17 +4,20 @@ id: 604
 title: 'Reforming the European Union: scenarios vs. pipedreams'
 alias: reforming-european-union-scenarios-pipedreams
 created: '2025-07-11 12:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1880
 ---
 
+PREVIOUS 
+NEXT 
+
 # Reforming the European Union: scenarios vs. pipedreams
 
 - **Created:** 2025-07-11 12:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1880
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20250711_article.png)

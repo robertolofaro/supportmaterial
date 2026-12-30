@@ -4,17 +4,20 @@ id: 623
 title: 'Wordbook: the dark side of corporate "low-hanging fruits"'
 alias: dark-side-corporate-low-hanging-fruits
 created: '2025-10-22 17:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 610
 id_next: 0
 word_count_net: 1656
 ---
 
+PREVIOUS [Wordbook: adaptive cultural and organizational change](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_610_adaptive-cultural-organizational-change.md)
+NEXT 
+
 # Wordbook: the dark side of corporate "low-hanging fruits"
 
 - **Created:** 2025-10-22 17:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1656
 
 This short article is part of my ["dictionary"](https://robertolofaro.com/index.php?section=connectingthedots-scrapbook).

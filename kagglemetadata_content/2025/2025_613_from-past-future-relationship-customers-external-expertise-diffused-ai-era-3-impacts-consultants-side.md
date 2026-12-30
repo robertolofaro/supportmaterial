@@ -6,17 +6,21 @@ title: 'From the past, the future: the relationship between #customers and #exte
   side'
 alias: from-past-future-relationship-customers-external-expertise-diffused-ai-era-3-impacts-consultants-side
 created: '2025-08-19 23:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 612
 id_next: 614
 word_count_net: 3890
 ---
 
+PREVIOUS [From the past, the future: the relationship between #customers and #external #expertise in the #diffused #AI era- part2- the past and transition
+](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_612_from-past-future-relationship-customers-external-expertise-diffused-ai-era-2-past-transition.md)
+NEXT [From the past, the future: the relationship between #customers and #external #expertise in the #diffused #AI era- part4- impacts seen from the customers' side](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_614_from-past-future-relationship-customers-external-expertise-diffused-ai-era-4-impacts-customers-side.md)
+
 # From the past, the future: the relationship between #customers and #external #expertise in the #diffused #AI era- part3- impacts seen from the consultants' side
 
 - **Created:** 2025-08-19 23:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3890
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20250817_consulting_20250819_article.png)

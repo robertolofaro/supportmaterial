@@ -4,17 +4,20 @@ id: 607
 title: 'The #human #side of #AI #adoption- where #funding should go'
 alias: human-side-ai-adoption-where-funding-should-go
 created: '2025-07-25 14:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 6983
 ---
 
+PREVIOUS 
+NEXT 
+
 # The #human #side of #AI #adoption- where #funding should go
 
 - **Created:** 2025-07-25 14:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6983
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20250724_humansideaiadoption_20250725_article.png)

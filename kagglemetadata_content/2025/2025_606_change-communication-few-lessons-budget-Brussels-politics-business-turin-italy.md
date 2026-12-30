@@ -5,17 +5,20 @@ title: 'Change and communication: few lessons from the new #budget in #Brussels 
   #politics and #business in #Turin and #Italy'
 alias: change-communication-few-lessons-budget-Brussels-politics-business-turin-italy
 created: '2025-07-21 23:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 12950
 ---
 
+PREVIOUS 
+NEXT 
+
 # Change and communication: few lessons from the new #budget in #Brussels and #politics and #business in #Turin and #Italy
 
 - **Created:** 2025-07-21 23:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 12950
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20250721_communicationeuturin_20250721_article.png)

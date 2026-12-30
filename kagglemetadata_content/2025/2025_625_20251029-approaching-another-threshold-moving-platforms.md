@@ -4,17 +4,20 @@ id: 625
 title: BookBlog20251029 Approaching another threshold and moving on platforms
 alias: 20251029-approaching-another-threshold-moving-platforms
 created: '2025-10-29 11:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 619
 id_next: 634
 word_count_net: 2079
 ---
 
+PREVIOUS [BookBlog20250915 5,000,000 thanks and embedding and managing AI activities](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_619_20250915-5000000-thanks-embedding-managing-ai-activities.md)
+NEXT [BookBlog20260109 January ongoing publishing and planned releases](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_634_20260109-january-ongoing-publishing-planned-releases.md)
+
 # BookBlog20251029 Approaching another threshold and moving on platforms
 
 - **Created:** 2025-10-29 11:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2079
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20251029_article.png)

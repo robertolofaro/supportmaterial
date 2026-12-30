@@ -5,17 +5,20 @@ title: Pointers- 2025 and scenarios 2026 - 2 Seizing structural opportunities in
   and space
 alias: pointers-2025-scenarios-2026-seizing-structural-opportunities-defense-space
 created: '2025-12-19 14:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 627
 id_next: 629
 word_count_net: 3416
 ---
 
+PREVIOUS [Pointers- 2025 and scenarios 2026 - 1 Preamble](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_627_pointers-2025-scenarios-2026-preamble.md)
+NEXT [Pointers- 2025 and scenarios 2026 - 3 Reforming the unreformable - section 1 - EU](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_629_pointers-2025-scenarios-2026-reforming-unreformable-eu-european-union.md)
+
 # Pointers- 2025 and scenarios 2026 - 2 Seizing structural opportunities in defense and space
 
 - **Created:** 2025-12-19 14:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3416
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/12/20251215_article.png)

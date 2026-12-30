@@ -5,17 +5,20 @@ title: '(re)building companies in our AI- and data-driven times: a contextualiza
   and an introduction'
 alias: rebuilding-building-companies-our-ai-artificial-intelligence-data-driven-times-contextualization-introduction
 created: '2025-04-29 15:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5293
 ---
 
+PREVIOUS 
+NEXT 
+
 # (re)building companies in our AI- and data-driven times: a contextualization and an introduction
 
 - **Created:** 2025-04-29 15:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5293
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20250429_article.png)

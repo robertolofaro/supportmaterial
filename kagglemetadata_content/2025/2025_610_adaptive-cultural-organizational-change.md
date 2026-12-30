@@ -4,17 +4,20 @@ id: 610
 title: 'Wordbook: adaptive cultural and organizational change'
 alias: adaptive-cultural-organizational-change
 created: '2025-08-08 23:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 601
 id_next: 623
 word_count_net: 1975
 ---
 
+PREVIOUS [Wordbook: transition and transformation within change](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_601_transition-transformation-change.md)
+NEXT [Wordbook: the dark side of corporate "low-hanging fruits"](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_623_dark-side-corporate-low-hanging-fruits.md)
+
 # Wordbook: adaptive cultural and organizational change
 
 - **Created:** 2025-08-08 23:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1975
 
 This short article is part of my "dictionary".

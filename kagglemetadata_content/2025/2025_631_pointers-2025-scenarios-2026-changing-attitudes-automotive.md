@@ -4,17 +4,20 @@ id: 631
 title: Pointers- 2025 and scenarios 2026 - 5 Changing attitudes about automotive
 alias: pointers-2025-scenarios-2026-changing-attitudes-automotive
 created: '2025-12-22 22:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 630
 id_next: 632
 word_count_net: 3351
 ---
 
+PREVIOUS [Pointers- 2025 and scenarios 2026 - 4 Reforming the unreformable - section 2 - Italy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_630_pointers-2025-scenarios-2026-reforming-unreformable-italy.md)
+NEXT [Pointers- 2025 and scenarios 2026 - 6 Macondo-am-Po in a multinational world](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_632_pointers-2025-scenarios-2026-macondo-turin-multinational-world.md)
+
 # Pointers- 2025 and scenarios 2026 - 5 Changing attitudes about automotive
 
 - **Created:** 2025-12-22 22:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3351
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/12/20251222_article.png)

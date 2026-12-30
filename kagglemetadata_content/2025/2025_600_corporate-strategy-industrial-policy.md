@@ -4,17 +4,20 @@ id: 600
 title: 'Wordbook: corporate strategy and industrial policy'
 alias: corporate-strategy-industrial-policy
 created: '2025-06-22 20:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 584
 id_next: 601
 word_count_net: 906
 ---
 
+PREVIOUS [Wordbook: a 4-words cycle episode 4- respin](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_584_4-words-cycle-episode-4-respin.md)
+NEXT [Wordbook: transition and transformation within change](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_601_transition-transformation-change.md)
+
 # Wordbook: corporate strategy and industrial policy
 
 - **Created:** 2025-06-22 20:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 906
 
 This short article is part of my "dictionary".

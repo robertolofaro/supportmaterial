@@ -4,17 +4,20 @@ id: 591
 title: ReArmEU as a first step of a long journey
 alias: rearmeu-first-step-long-journey
 created: '2025-03-18 23:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1795
 ---
 
+PREVIOUS 
+NEXT 
+
 # ReArmEU as a first step of a long journey
 
 - **Created:** 2025-03-18 23:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1795
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20250318_article.png)

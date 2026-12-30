@@ -4,17 +4,20 @@ id: 572
 title: 'EP2024_016: Halloween - #European #Parliament #elections'
 alias: ep2024-016-halloween-european-parliament-elections
 created: '2025-01-04 23:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 571
 id_next: 573
 word_count_net: 2664
 ---
 
+PREVIOUS [EP2024_015: One-two-three - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_571_ep2024-015-onetwothree-european-parliament-elections.md)
+NEXT [EP2024_017: End of the Beginning - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_573_ep2024-017-endofthebeginning-european-parliament-elections.md)
+
 # EP2024_016: Halloween - #European #Parliament #elections
 
 - **Created:** 2025-01-04 23:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2664
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_ep2024_016_halloween.png)

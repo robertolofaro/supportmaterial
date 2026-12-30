@@ -4,17 +4,20 @@ id: 598
 title: 'XXI century workplace from the talent side: mission-based talent blending'
 alias: xxi-century-workplace-from-talent-side-mission-based-talent-blending
 created: '2025-06-10 23:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5459
 ---
 
+PREVIOUS 
+NEXT 
+
 # XXI century workplace from the talent side: mission-based talent blending
 
 - **Created:** 2025-06-10 23:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5459
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/01/20250610_article.png)

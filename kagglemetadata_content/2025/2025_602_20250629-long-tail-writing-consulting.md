@@ -4,17 +4,20 @@ id: 602
 title: BookBlog20250629 Long tail writing and consulting
 alias: 20250629-long-tail-writing-consulting
 created: '2025-06-29 08:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 596
 id_next: 605
 word_count_net: 5965
 ---
 
+PREVIOUS [BookBlog20250509 Unbundling organizations while retaining differentiation](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_596_20250509-unbundling-organizations-retaining-differentiation.md)
+NEXT [BookBlog20250715 Another publishing step #change #consulting](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_605_20250715-publishing-step-change-consulting.md)
+
 # BookBlog20250629 Long tail writing and consulting
 
 - **Created:** 2025-06-29 08:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5965
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/scrapbook_20250629_article.png)

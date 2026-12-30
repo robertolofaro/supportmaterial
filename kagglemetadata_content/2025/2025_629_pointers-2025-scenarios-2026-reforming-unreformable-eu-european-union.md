@@ -5,17 +5,20 @@ title: Pointers- 2025 and scenarios 2026 - 3 Reforming the unreformable - sectio
   1 - EU
 alias: pointers-2025-scenarios-2026-reforming-unreformable-eu-european-union
 created: '2025-12-20 21:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 628
 id_next: 630
 word_count_net: 2783
 ---
 
+PREVIOUS [Pointers- 2025 and scenarios 2026 - 2 Seizing structural opportunities in defense and space](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_628_pointers-2025-scenarios-2026-seizing-structural-opportunities-defense-space.md)
+NEXT [Pointers- 2025 and scenarios 2026 - 4 Reforming the unreformable - section 2 - Italy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_630_pointers-2025-scenarios-2026-reforming-unreformable-italy.md)
+
 # Pointers- 2025 and scenarios 2026 - 3 Reforming the unreformable - section 1 - EU
 
 - **Created:** 2025-12-20 21:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2783
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/12/20251220_article.png)

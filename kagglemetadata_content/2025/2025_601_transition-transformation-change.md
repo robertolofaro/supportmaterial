@@ -4,17 +4,20 @@ id: 601
 title: 'Wordbook: transition and transformation within change'
 alias: transition-transformation-change
 created: '2025-06-27 11:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 600
 id_next: 610
 word_count_net: 1877
 ---
 
+PREVIOUS [Wordbook: corporate strategy and industrial policy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_600_corporate-strategy-industrial-policy.md)
+NEXT [Wordbook: adaptive cultural and organizational change](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_610_adaptive-cultural-organizational-change.md)
+
 # Wordbook: transition and transformation within change
 
 - **Created:** 2025-06-27 11:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1877
 
 This short article is part of my "dictionary".

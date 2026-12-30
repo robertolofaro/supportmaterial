@@ -5,17 +5,20 @@ title: 'Changing roles for changing times: unlearning the known to move forward 
   #organization #mobility'
 alias: changing-roles-changing-times-unlearning-known-move-forward-ai-artificial-intelligence-organization-mobility
 created: '2025-09-09 10:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 9336
 ---
 
+PREVIOUS 
+NEXT 
+
 # Changing roles for changing times: unlearning the known to move forward #AI #organization #mobility
 
 - **Created:** 2025-09-09 10:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 9336
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20250909_article.png)

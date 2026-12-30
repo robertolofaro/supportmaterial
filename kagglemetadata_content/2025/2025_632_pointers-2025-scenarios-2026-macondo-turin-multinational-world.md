@@ -4,17 +4,20 @@ id: 632
 title: Pointers- 2025 and scenarios 2026 - 6 Macondo-am-Po in a multinational world
 alias: pointers-2025-scenarios-2026-macondo-turin-multinational-world
 created: '2025-12-24 10:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 631
 id_next: 633
 word_count_net: 4597
 ---
 
+PREVIOUS [Pointers- 2025 and scenarios 2026 - 5 Changing attitudes about automotive](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_631_pointers-2025-scenarios-2026-changing-attitudes-automotive.md)
+NEXT [Pointers- 2025 and scenarios 2026 - 7 Closing and next steps](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_633_pointers-2025-scenarios-2026-closing-next-steps.md)
+
 # Pointers- 2025 and scenarios 2026 - 6 Macondo-am-Po in a multinational world
 
 - **Created:** 2025-12-24 10:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4597
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/12/20251224_article.png)

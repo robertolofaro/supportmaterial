@@ -5,18 +5,21 @@ title: "From a palette of initiatives to an emerging convergence: industrial pol
   \ and the Turin case\r\n"
 alias: palette-initiatives-emerging-convergence-industrial-policy-turin-case
 created: '2025-04-24 23:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1220
 ---
 
+PREVIOUS 
+NEXT 
+
 # From a palette of initiatives to an emerging convergence: industrial policy and the Turin case
 
 
 - **Created:** 2025-04-24 23:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1220
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20250424_article.png)

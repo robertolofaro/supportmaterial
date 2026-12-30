@@ -4,17 +4,20 @@ id: 627
 title: Pointers- 2025 and scenarios 2026 - 1 Preamble
 alias: pointers-2025-scenarios-2026-preamble
 created: '2025-12-15 12:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 628
 word_count_net: 4939
 ---
 
+PREVIOUS 
+NEXT [Pointers- 2025 and scenarios 2026 - 2 Seizing structural opportunities in defense and space](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_628_pointers-2025-scenarios-2026-seizing-structural-opportunities-defense-space.md)
+
 # Pointers- 2025 and scenarios 2026 - 1 Preamble
 
 - **Created:** 2025-12-15 12:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4939
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/12/20251215_article.png)

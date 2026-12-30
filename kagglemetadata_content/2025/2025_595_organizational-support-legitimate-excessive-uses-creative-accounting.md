@@ -4,17 +4,20 @@ id: 595
 title: 'Organizational Support 13: Legitimate and excessive uses of creative accounting'
 alias: organizational-support-legitimate-excessive-uses-creative-accounting
 created: '2025-05-04 12:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3389
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 13: Legitimate and excessive uses of creative accounting
 
 - **Created:** 2025-05-04 12:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3389
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20250504_article.png)

@@ -5,18 +5,22 @@ title: "Too Big To Fail 2 In Europe: 3- #democracy and the EU way to convergence
   \ #Union\r\n"
 alias: too-big-to-fail-2-in-europe-3-democracy-european-union-eu-way-convergence
 created: '2025-09-25 21:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 603
 id_next: 622
 word_count_net: 11585
 ---
 
+PREVIOUS [Too Big To Fail 2 In Europe: 2- #data-based society and diffused resilience #European #Union](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_603_too-big-to-fail-2-in-europe-2-data-based-society-and-diffused-resilience-european-union.md)
+NEXT [Too Big To Fail 2 In Europe: 4- #bureaucracy meets #cultural #change and #AI #European #Union
+](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_622_too-big-to-fail-2-in-europe-4-bureaucracy-meets-cultural-change-ai-european-union-eu.md)
+
 # Too Big To Fail 2 In Europe: 3- #democracy and the EU way to convergence #European #Union
 
 
 - **Created:** 2025-09-25 21:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 11585
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/toobigtofail_20250925_article.png)

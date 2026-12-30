@@ -5,18 +5,24 @@ title: "Too Big To Fail 2 In Europe: 4- #bureaucracy meets #cultural #change and
   \ #European #Union\r\n"
 alias: too-big-to-fail-2-in-europe-4-bureaucracy-meets-cultural-change-ai-european-union-eu
 created: '2025-10-18 20:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 620
 id_next: 642
 word_count_net: 7864
 ---
 
+PREVIOUS [Too Big To Fail 2 In Europe: 3- #democracy and the EU way to convergence #European #Union
+](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_620_too-big-to-fail-2-in-europe-3-democracy-european-union-eu-way-convergence.md)
+NEXT [Too Big To Fail 2 In Europe: 5- the #defence of the #realm #cultural #change #European #Union
+
+](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2026/2026_642_too-big-to-fail-2-in-europe-5-defense-defence-realm-cultural-change-european-union-eu.md)
+
 # Too Big To Fail 2 In Europe: 4- #bureaucracy meets #cultural #change and #AI #European #Union
 
 
 - **Created:** 2025-10-18 20:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7864
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20251018_article.png)

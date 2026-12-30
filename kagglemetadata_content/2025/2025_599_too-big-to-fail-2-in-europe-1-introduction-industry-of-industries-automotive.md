@@ -5,17 +5,20 @@ title: 'Too Big To Fail 2 In Europe: 1- introduction and the industry of industr
   #automotive'
 alias: too-big-to-fail-2-in-europe-1-introduction-industry-of-industries-automotive
 created: '2025-06-20 21:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 603
 word_count_net: 10519
 ---
 
+PREVIOUS 
+NEXT [Too Big To Fail 2 In Europe: 2- #data-based society and diffused resilience #European #Union](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_603_too-big-to-fail-2-in-europe-2-data-based-society-and-diffused-resilience-european-union.md)
+
 # Too Big To Fail 2 In Europe: 1- introduction and the industry of industries #automotive
 
 - **Created:** 2025-06-20 21:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 10519
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/toobigtofail_20250620_article.png)

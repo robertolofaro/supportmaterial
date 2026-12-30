@@ -4,17 +4,20 @@ id: 618
 title: BookBlog20250913 learning, sharing, publishing
 alias: 20250913-learning-sharing-publishing
 created: '2025-09-13 23:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 605
 id_next: 619
 word_count_net: 2398
 ---
 
+PREVIOUS [BookBlog20250715 Another publishing step #change #consulting](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_605_20250715-publishing-step-change-consulting.md)
+NEXT [BookBlog20250915 5,000,000 thanks and embedding and managing AI activities](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_619_20250915-5000000-thanks-embedding-managing-ai-activities.md)
+
 # BookBlog20250913 learning, sharing, publishing
 
 - **Created:** 2025-09-13 23:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2398
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/scrapbook_20250913_article.png)

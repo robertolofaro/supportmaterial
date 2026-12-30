@@ -5,17 +5,20 @@ title: 'Organizational Support 15: Embedding with AI in organizational environme
   the ACT cycle'
 alias: organizational-support-embedding-ai-artificial-intelligence-organizational-environment-act-awareness-continuous-transformation-cycle
 created: '2025-12-07 09:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 9520
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 15: Embedding with AI in organizational environments- the ACT cycle
 
 - **Created:** 2025-12-07 09:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 9520
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/12/20251207_article.png)

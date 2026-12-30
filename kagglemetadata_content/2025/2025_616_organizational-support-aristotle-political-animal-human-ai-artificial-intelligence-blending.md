@@ -4,17 +4,20 @@ id: 616
 title: 'Organizational Support 14: Aristotle''s political animal and human-AI blending'
 alias: organizational-support-aristotle-political-animal-human-ai-artificial-intelligence-blending
 created: '2025-08-31 23:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7355
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 14: Aristotle's political animal and human-AI blending
 
 - **Created:** 2025-08-31 23:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7355
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20250831_article.png)

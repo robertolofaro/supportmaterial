@@ -4,17 +4,20 @@ id: 596
 title: BookBlog20250509 Unbundling organizations while retaining differentiation
 alias: 20250509-unbundling-organizations-retaining-differentiation
 created: '2025-05-09 23:05:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 586
 id_next: 602
 word_count_net: 1648
 ---
 
+PREVIOUS [BookBlog20250103 Visualize this- integrating another curated visualization tool into publications](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_586_20250103-visualize-this-integrating-another-curated-visualization-tool-into-publications.md)
+NEXT [BookBlog20250629 Long tail writing and consulting](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_602_20250629-long-tail-writing-consulting.md)
+
 # BookBlog20250509 Unbundling organizations while retaining differentiation
 
 - **Created:** 2025-05-09 23:05:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1648
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/scrapbook_20250509_article.png)

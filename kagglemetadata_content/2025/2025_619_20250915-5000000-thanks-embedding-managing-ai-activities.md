@@ -4,17 +4,20 @@ id: 619
 title: BookBlog20250915 5,000,000 thanks and embedding and managing AI activities
 alias: 20250915-5000000-thanks-embedding-managing-ai-activities
 created: '2025-09-15 23:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 618
 id_next: 625
 word_count_net: 3898
 ---
 
+PREVIOUS [BookBlog20250913 learning, sharing, publishing](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_618_20250913-learning-sharing-publishing.md)
+NEXT [BookBlog20251029 Approaching another threshold and moving on platforms](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_625_20251029-approaching-another-threshold-moving-platforms.md)
+
 # BookBlog20250915 5,000,000 thanks and embedding and managing AI activities
 
 - **Created:** 2025-09-15 23:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3898
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/scrapbook_20250915_article.png)
