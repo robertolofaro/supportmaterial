@@ -4,17 +4,20 @@ id: 559
 title: 'EP2024_003: Policy - #European #Parliament #elections'
 alias: ep2024-003-policy-european-parliament-elections
 created: '2024-05-01 07:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 558
 id_next: 560
 word_count_net: 2933
 ---
 
+PREVIOUS [EP2024_002: Preparing - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_558_ep2024-002-preparing-european-parliament-elections.md)
+NEXT [EP2024_004: Freedoms - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_560_ep2024-004-freedoms-european-parliament-elections.md)
+
 # EP2024_003: Policy - #European #Parliament #elections
 
 - **Created:** 2024-05-01 07:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2933
 
 **Rationale**

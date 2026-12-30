@@ -4,17 +4,20 @@ id: 570
 title: 'EP2024_014: Next - #European #Parliament #elections'
 alias: ep2024-014-next-european-parliament-elections
 created: '2024-11-03 21:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 569
 id_next: 571
 word_count_net: 1320
 ---
 
+PREVIOUS [EP2024_013: Incoming - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_569_ep2024-013-incoming-european-parliament-elections.md)
+NEXT [EP2024_015: One-two-three - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_571_ep2024-015-onetwothree-european-parliament-elections.md)
+
 # EP2024_014: Next - #European #Parliament #elections
 
 - **Created:** 2024-11-03 21:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1320
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_ep2024_014_next_results.png)

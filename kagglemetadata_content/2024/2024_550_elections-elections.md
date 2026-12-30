@@ -4,17 +4,20 @@ id: 550
 title: Elections, elections, ...
 alias: elections-elections
 created: '2024-03-13 18:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 452
 ---
 
+PREVIOUS 
+NEXT 
+
 # Elections, elections, ...
 
 - **Created:** 2024-03-13 18:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 452
 
 Those who follow my scribblings online since the first time I posted something under my own name, i.e. in 2008 while I was living in Brussels, know that I shared in the past information and commentary during each campaign since I was in Brussels, when we Italian abroad registered with the local Italian Consulate became entitled to vote remotely from abroad.

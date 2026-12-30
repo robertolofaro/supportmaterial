@@ -5,17 +5,20 @@ title: 'The future is now: an asymmetric scenario on the intercultural side of c
   AI'
 alias: future-now-asymmetric-scenario-intercultural-side-collaborative-ai-artificial-intelligence
 created: '2024-05-26 18:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3717
 ---
 
+PREVIOUS 
+NEXT 
+
 # The future is now: an asymmetric scenario on the intercultural side of collaborative AI
 
 - **Created:** 2024-05-26 18:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3717
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20240526_article.png)

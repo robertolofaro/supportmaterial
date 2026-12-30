@@ -4,17 +4,20 @@ id: 543
 title: 'Change Vs Tinkering - evolving data centric project, program, portfolio frameworks '
 alias: change-vs-tinkering-evolving-data-centric-project-program-portfolio-frameworks
 created: '2024-01-26 15:35:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 4861
 ---
 
+PREVIOUS 
+NEXT 
+
 # Change Vs Tinkering - evolving data centric project, program, portfolio frameworks 
 
 - **Created:** 2024-01-26 15:35:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4861
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20240126_article.png)

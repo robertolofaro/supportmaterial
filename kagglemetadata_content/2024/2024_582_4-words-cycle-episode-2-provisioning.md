@@ -4,17 +4,20 @@ id: 582
 title: 'Wordbook: a 4-words cycle episode 2- provisioning'
 alias: 4-words-cycle-episode-2-provisioning
 created: '2024-12-28 23:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 581
 id_next: 583
 word_count_net: 1616
 ---
 
+PREVIOUS [Wordbook: a 4-words cycle episode 1- sustainability](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_581_4-words-cycle-episode-1-sustainability.md)
+NEXT [Wordbook: a 4-words cycle episode 3- sustain](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_583_4-words-cycle-episode-3-sustain.md)
+
 # Wordbook: a 4-words cycle episode 2- provisioning
 
 - **Created:** 2024-12-28 23:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1616
 
 December 24th, most in Western Europe are thinking about Xmas.

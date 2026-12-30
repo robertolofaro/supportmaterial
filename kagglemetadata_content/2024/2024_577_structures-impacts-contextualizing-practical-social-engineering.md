@@ -4,17 +4,20 @@ id: 577
 title: 'Structures and impacts: contextualizing social engineering in practice'
 alias: structures-impacts-contextualizing-practical-social-engineering
 created: '2024-06-09 23:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3080
 ---
 
+PREVIOUS 
+NEXT 
+
 # Structures and impacts: contextualizing social engineering in practice
 
 - **Created:** 2024-06-09 23:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3080
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20240609_article.png)

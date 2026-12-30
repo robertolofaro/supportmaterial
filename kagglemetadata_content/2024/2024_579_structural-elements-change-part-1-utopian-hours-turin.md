@@ -4,17 +4,20 @@ id: 579
 title: 'the structural elements of change: part 1 - #Utopianhours #Turin'
 alias: structural-elements-change-part-1-utopian-hours-turin
 created: '2024-10-20 13:54:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 592
 word_count_net: 1624
 ---
 
+PREVIOUS 
+NEXT [the structural elements of change: part 2 - #flow s #orchestration](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_592_structural-elements-change-part-2-flows-orchestration.md)
+
 # the structural elements of change: part 1 - #Utopianhours #Turin
 
 - **Created:** 2024-10-20 13:54:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1624
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20241020_article.png)

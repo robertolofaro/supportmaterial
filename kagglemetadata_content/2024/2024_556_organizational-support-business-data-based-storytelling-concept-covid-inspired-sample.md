@@ -5,17 +5,20 @@ title: 'Organizational Support 11: business data-based storytelling - a concept 
   a COVID-inspired sample'
 alias: organizational-support-business-data-based-storytelling-concept-covid-inspired-sample
 created: '2024-03-28 22:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 6029
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 11: business data-based storytelling - a concept and a COVID-inspired sample
 
 - **Created:** 2024-03-28 22:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6029
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20240327_11_storytelling_20240328_article.png)

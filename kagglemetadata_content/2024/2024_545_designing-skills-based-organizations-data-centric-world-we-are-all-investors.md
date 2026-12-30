@@ -4,17 +4,20 @@ id: 545
 title: 'Designing skills-based organizations in a data-centric world: we are all investors'
 alias: designing-skills-based-organizations-data-centric-world-we-are-all-investors
 created: '2024-02-07 17:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5959
 ---
 
+PREVIOUS 
+NEXT 
+
 # Designing skills-based organizations in a data-centric world: we are all investors
 
 - **Created:** 2024-02-07 17:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5959
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20240207_article.png)

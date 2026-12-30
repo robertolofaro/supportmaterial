@@ -4,17 +4,20 @@ id: 558
 title: 'EP2024_002: Preparing - #European #Parliament #elections'
 alias: ep2024-002-preparing-european-parliament-elections
 created: '2024-04-19 07:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 557
 id_next: 559
 word_count_net: 1986
 ---
 
+PREVIOUS [EP2024_001: Preamble - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_557_ep2024-001-preamble-european-parliament-elections.md)
+NEXT [EP2024_003: Policy - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_559_ep2024-003-policy-european-parliament-elections.md)
+
 # EP2024_002: Preparing - #European #Parliament #elections
 
 - **Created:** 2024-04-19 07:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1986
 
 **Rationale**

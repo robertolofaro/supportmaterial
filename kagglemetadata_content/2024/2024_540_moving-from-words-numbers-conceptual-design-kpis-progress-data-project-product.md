@@ -4,17 +4,20 @@ id: 540
 title: 'Moving from words to numbers: conceptual design of KPIs / progress on a data-project/data-product'
 alias: moving-from-words-numbers-conceptual-design-kpis-progress-data-project-product
 created: '2024-01-02 23:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2466
 ---
 
+PREVIOUS 
+NEXT 
+
 # Moving from words to numbers: conceptual design of KPIs / progress on a data-project/data-product
 
 - **Created:** 2024-01-02 23:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2466
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20240102_article.png)

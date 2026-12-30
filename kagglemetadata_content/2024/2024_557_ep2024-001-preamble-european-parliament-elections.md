@@ -4,17 +4,20 @@ id: 557
 title: 'EP2024_001: Preamble - #European #Parliament #elections'
 alias: ep2024-001-preamble-european-parliament-elections
 created: '2024-04-01 07:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 555
 id_next: 558
 word_count_net: 1970
 ---
 
+PREVIOUS [EP2024Series_00 The tumbleweed of EU decision-making European Parliament elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_555_ep2024series-00-tumbleweed-eu-decision-making-european-parliament-elections.md)
+NEXT [EP2024_002: Preparing - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_558_ep2024-002-preparing-european-parliament-elections.md)
+
 # EP2024_001: Preamble - #European #Parliament #elections
 
 - **Created:** 2024-04-01 07:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1970
 
 **Rationale**

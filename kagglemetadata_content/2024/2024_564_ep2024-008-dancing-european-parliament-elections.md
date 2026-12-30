@@ -4,17 +4,20 @@ id: 564
 title: 'EP2024_008: Dancing - #European #Parliament #elections'
 alias: ep2024-008-dancing-european-parliament-elections
 created: '2024-07-12 22:54:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 563
 id_next: 565
 word_count_net: 1609
 ---
 
+PREVIOUS [EP2024_007: First lights - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_563_ep2024-007-firstlights-european-parliament-elections.md)
+NEXT [EP2024_009: Bartering - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_565_ep2024-009-bartering-european-parliament-elections.md)
+
 # EP2024_008: Dancing - #European #Parliament #elections
 
 - **Created:** 2024-07-12 22:54:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1609
 
 **Rationale**

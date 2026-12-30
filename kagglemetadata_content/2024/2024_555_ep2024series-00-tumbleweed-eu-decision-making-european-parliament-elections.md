@@ -4,17 +4,20 @@ id: 555
 title: EP2024Series_00 The tumbleweed of EU decision-making European Parliament elections
 alias: ep2024series-00-tumbleweed-eu-decision-making-european-parliament-elections
 created: '2024-03-17 14:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 557
 word_count_net: 4111
 ---
 
+PREVIOUS 
+NEXT [EP2024_001: Preamble - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_557_ep2024-001-preamble-european-parliament-elections.md)
+
 # EP2024Series_00 The tumbleweed of EU decision-making European Parliament elections
 
 - **Created:** 2024-03-17 14:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4111
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_ep2024_20240317_article.png)

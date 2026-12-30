@@ -4,17 +4,20 @@ id: 568
 title: 'EP2024_012: Spitzenkandidaten - #European #Parliament #elections'
 alias: ep2024-012-spitzenkandidaten-european-parliament-elections
 created: '2024-09-07 14:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 567
 id_next: 569
 word_count_net: 2282
 ---
 
+PREVIOUS [EP2024_011: Settling - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_567_ep2024-011-settling-european-parliament-elections.md)
+NEXT [EP2024_013: Incoming - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_569_ep2024-013-incoming-european-parliament-elections.md)
+
 # EP2024_012: Spitzenkandidaten - #European #Parliament #elections
 
 - **Created:** 2024-09-07 14:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2282
 
 **Rationale**

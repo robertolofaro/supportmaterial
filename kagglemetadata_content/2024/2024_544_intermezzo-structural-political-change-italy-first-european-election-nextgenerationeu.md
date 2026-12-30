@@ -5,17 +5,20 @@ title: 'Intermezzo: structural political change in Italy in the first European e
   with NextGenerationEU'
 alias: intermezzo-structural-political-change-italy-first-european-election-nextgenerationeu
 created: '2024-01-31 22:10:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4756
 ---
 
+PREVIOUS 
+NEXT 
+
 # Intermezzo: structural political change in Italy in the first European election with NextGenerationEU
 
 - **Created:** 2024-01-31 22:10:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4756
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20240131_article.png)

@@ -4,17 +4,20 @@ id: 561
 title: 'EP2024_005: Last call - #European #Parliament #elections'
 alias: ep2024-005-lastcall-european-parliament-elections
 created: '2024-05-31 20:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 560
 id_next: 562
 word_count_net: 1776
 ---
 
+PREVIOUS [EP2024_004: Freedoms - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_560_ep2024-004-freedoms-european-parliament-elections.md)
+NEXT [EP2024_006: Impacts - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_562_ep2024-006-impacts-european-parliament-elections.md)
+
 # EP2024_005: Last call - #European #Parliament #elections
 
 - **Created:** 2024-05-31 20:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1776
 
 **Rationale**

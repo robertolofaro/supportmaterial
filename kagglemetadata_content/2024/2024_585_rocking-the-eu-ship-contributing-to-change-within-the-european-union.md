@@ -4,17 +4,20 @@ id: 585
 title: 'Rocking the EU ship: contributing to change within the European Union'
 alias: rocking-the-eu-ship-contributing-to-change-within-the-european-union
 created: '2024-12-31 19:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1328
 ---
 
+PREVIOUS 
+NEXT 
+
 # Rocking the EU ship: contributing to change within the European Union
 
 - **Created:** 2024-12-31 19:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1328
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20241231_article.png)

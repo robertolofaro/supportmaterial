@@ -5,17 +5,20 @@ title: 'Under the hood: best practices, transformation, and Weltanschauung in da
   and AI times- part 2 structural'
 alias: under-hood-best-practices-transformation-weltanschauung-data-centric-ai-times-part-2-structural
 created: '2024-03-16 17:15:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 549
 id_next: 0
 word_count_net: 6003
 ---
 
+PREVIOUS [Under the hood: best practices, transformation, and Weltanschauung in data-centric and AI times- part 1 conceptual](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_549_under-hood-best-practices-transformation-weltanschauung-data-centric-ai-times-part-1-conceptual.md)
+NEXT 
+
 # Under the hood: best practices, transformation, and Weltanschauung in data-centric and AI times- part 2 structural
 
 - **Created:** 2024-03-16 17:15:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6003
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20240316_article.png)

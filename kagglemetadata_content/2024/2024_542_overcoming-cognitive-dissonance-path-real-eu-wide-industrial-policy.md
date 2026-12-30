@@ -4,17 +4,20 @@ id: 542
 title: Overcoming cognitive dissonance on the path to a real EU-wide industrial policy
 alias: overcoming-cognitive-dissonance-path-real-eu-wide-industrial-policy
 created: '2024-01-21 22:10:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 8023
 ---
 
+PREVIOUS 
+NEXT 
+
 # Overcoming cognitive dissonance on the path to a real EU-wide industrial policy
 
 - **Created:** 2024-01-21 22:10:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 8023
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20240121_article.png)

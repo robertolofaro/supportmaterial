@@ -4,17 +4,20 @@ id: 563
 title: 'EP2024_007: First lights - #European #Parliament #elections'
 alias: ep2024-007-firstlights-european-parliament-elections
 created: '2024-06-25 21:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 562
 id_next: 564
 word_count_net: 1764
 ---
 
+PREVIOUS [EP2024_006: Impacts - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_562_ep2024-006-impacts-european-parliament-elections.md)
+NEXT [EP2024_008: Dancing - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_564_ep2024-008-dancing-european-parliament-elections.md)
+
 # EP2024_007: First lights - #European #Parliament #elections
 
 - **Created:** 2024-06-25 21:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1764
 
 **Rationale**

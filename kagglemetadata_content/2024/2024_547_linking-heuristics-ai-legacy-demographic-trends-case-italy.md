@@ -4,17 +4,20 @@ id: 547
 title: Linking heuristics, AI, legacy, and... demographic trends - the case of Italy
 alias: linking-heuristics-ai-legacy-demographic-trends-case-italy
 created: '2024-02-22 17:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 10582
 ---
 
+PREVIOUS 
+NEXT 
+
 # Linking heuristics, AI, legacy, and... demographic trends - the case of Italy
 
 - **Created:** 2024-02-22 17:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 10582
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2026/01/20240222_article.png)

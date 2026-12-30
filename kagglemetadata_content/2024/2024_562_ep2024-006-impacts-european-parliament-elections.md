@@ -4,17 +4,20 @@ id: 562
 title: 'EP2024_006: Impacts - #European #Parliament #elections'
 alias: ep2024-006-impacts-european-parliament-elections
 created: '2024-06-16 12:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 561
 id_next: 563
 word_count_net: 2369
 ---
 
+PREVIOUS [EP2024_005: Last call - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_561_ep2024-005-lastcall-european-parliament-elections.md)
+NEXT [EP2024_007: First lights - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_563_ep2024-007-firstlights-european-parliament-elections.md)
+
 # EP2024_006: Impacts - #European #Parliament #elections
 
 - **Created:** 2024-06-16 12:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2369
 
 **Rationale**

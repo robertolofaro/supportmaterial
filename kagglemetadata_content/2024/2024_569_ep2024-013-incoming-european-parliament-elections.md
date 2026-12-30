@@ -4,17 +4,20 @@ id: 569
 title: 'EP2024_013: Incoming - #European #Parliament #elections'
 alias: ep2024-013-incoming-european-parliament-elections
 created: '2024-09-22 09:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 568
 id_next: 570
 word_count_net: 2395
 ---
 
+PREVIOUS [EP2024_012: Spitzenkandidaten - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_568_ep2024-012-spitzenkandidaten-european-parliament-elections.md)
+NEXT [EP2024_014: Next - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_570_ep2024-014-next-european-parliament-elections.md)
+
 # EP2024_013: Incoming - #European #Parliament #elections
 
 - **Created:** 2024-09-22 09:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2395
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_ep2024_013_incoming_results.png)

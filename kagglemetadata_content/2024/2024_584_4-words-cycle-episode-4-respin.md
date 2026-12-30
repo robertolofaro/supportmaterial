@@ -4,17 +4,20 @@ id: 584
 title: 'Wordbook: a 4-words cycle episode 4- respin'
 alias: 4-words-cycle-episode-4-respin
 created: '2024-12-30 11:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 583
 id_next: 600
 word_count_net: 1444
 ---
 
+PREVIOUS [Wordbook: a 4-words cycle episode 3- sustain](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_583_4-words-cycle-episode-3-sustain.md)
+NEXT [Wordbook: corporate strategy and industrial policy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_600_corporate-strategy-industrial-policy.md)
+
 # Wordbook: a 4-words cycle episode 4- respin
 
 - **Created:** 2024-12-30 11:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1444
 
 December 24th, most in Western Europe are thinking about Xmas.

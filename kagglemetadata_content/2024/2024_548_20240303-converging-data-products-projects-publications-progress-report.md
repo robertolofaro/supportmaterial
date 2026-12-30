@@ -5,17 +5,20 @@ title: BookBlog20240303 Converging data products, projects, and publications- a 
   report
 alias: 20240303-converging-data-products-projects-publications-progress-report
 created: '2024-03-03 22:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 537
 id_next: 586
 word_count_net: 3567
 ---
 
+PREVIOUS [BookBlog20231208 audiences, presenting, publishing](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_537_20231208-audiences-presenting-publishing.md)
+NEXT [BookBlog20250103 Visualize this- integrating another curated visualization tool into publications](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_586_20250103-visualize-this-integrating-another-curated-visualization-tool-into-publications.md)
+
 # BookBlog20240303 Converging data products, projects, and publications- a progress report
 
 - **Created:** 2024-03-03 22:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3567
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/books_20240303_article.png)

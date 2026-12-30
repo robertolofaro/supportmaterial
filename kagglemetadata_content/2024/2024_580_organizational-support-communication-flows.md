@@ -4,17 +4,20 @@ id: 580
 title: 'Organizational Support 12: communication flows'
 alias: organizational-support-communication-flows
 created: '2024-11-23 13:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 5366
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 12: communication flows
 
 - **Created:** 2024-11-23 13:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5366
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20241123_12_communicationflows_20241123_article.png)

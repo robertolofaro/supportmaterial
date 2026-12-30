@@ -4,17 +4,20 @@ id: 571
 title: 'EP2024_015: One-two-three - #European #Parliament #elections'
 alias: ep2024-015-onetwothree-european-parliament-elections
 created: '2024-11-24 20:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 570
 id_next: 572
 word_count_net: 2129
 ---
 
+PREVIOUS [EP2024_014: Next - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_570_ep2024-014-next-european-parliament-elections.md)
+NEXT [EP2024_016: Halloween - #European #Parliament #elections](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2025/2025_572_ep2024-016-halloween-european-parliament-elections.md)
+
 # EP2024_015: One-two-three - #European #Parliament #elections
 
 - **Created:** 2024-11-24 20:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2129
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_ep2024_015_one-two-three_results.png)

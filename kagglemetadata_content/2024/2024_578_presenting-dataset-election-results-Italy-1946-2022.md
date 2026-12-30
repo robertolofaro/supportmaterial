@@ -4,17 +4,20 @@ id: 578
 title: Presenting a dataset on election results in Italy 1946-2022
 alias: presenting-dataset-election-results-Italy-1946-2022
 created: '2024-08-20 17:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1951
 ---
 
+PREVIOUS 
+NEXT 
+
 # Presenting a dataset on election results in Italy 1946-2022
 
 - **Created:** 2024-08-20 17:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1951
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20240820_article.png)

@@ -4,17 +4,20 @@ id: 546
 title: 'Organizational Support 10: strategy-oriented KPIs in a data-centric society'
 alias: organizational-support-strategy-oriented-kpi-data-centric-society
 created: '2024-02-15 17:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 10465
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 10: strategy-oriented KPIs in a data-centric society
 
 - **Created:** 2024-02-15 17:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 10465
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20240213_10_kpis_20240215_article.png)

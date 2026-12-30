@@ -4,17 +4,20 @@ id: 541
 title: 'Organizational Support 09: shuffling and pruning- an organizational PDCA proposal'
 alias: organizational-support-shuffling-pruning-pdca-proposal
 created: '2024-01-09 13:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 16598
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 09: shuffling and pruning- an organizational PDCA proposal
 
 - **Created:** 2024-01-09 13:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 16598
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20240109_09_system_20240109_article.png)

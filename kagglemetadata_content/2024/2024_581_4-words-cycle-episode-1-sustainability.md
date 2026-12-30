@@ -4,17 +4,20 @@ id: 581
 title: 'Wordbook: a 4-words cycle episode 1- sustainability'
 alias: 4-words-cycle-episode-1-sustainability
 created: '2024-12-27 11:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 397
 id_next: 582
 word_count_net: 2366
 ---
 
+PREVIOUS [Wordbook: Gaussian curve and #business #storytelling in #change](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2020/2020_397_gaussian-curve-and-business-storytelling-in-change.md)
+NEXT [Wordbook: a 4-words cycle episode 2- provisioning](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_582_4-words-cycle-episode-2-provisioning.md)
+
 # Wordbook: a 4-words cycle episode 1- sustainability
 
 - **Created:** 2024-12-27 11:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2366
 
 December 24th, most in Western Europe are thinking about Xmas.
