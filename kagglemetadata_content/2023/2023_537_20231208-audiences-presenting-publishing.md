@@ -4,17 +4,21 @@ id: 537
 title: BookBlog20231208 audiences, presenting, publishing
 alias: 20231208-audiences-presenting-publishing
 created: '2023-12-08 15:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 511
 id_next: 548
 word_count_net: 5387
 ---
 
+PREVIOUS [BookBlog20230609 Testing the ground on a different approach and a public service announce on Turin
+](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_511_20230609-testing-ground-different-approach-public-service-announce-Turin.md)
+NEXT [BookBlog20240303 Converging data products, projects, and publications- a progress report](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2024/2024_548_20240303-converging-data-products-projects-publications-progress-report.md)
+
 # BookBlog20231208 audiences, presenting, publishing
 
 - **Created:** 2023-12-08 15:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5387
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/books_20231208_article.png)

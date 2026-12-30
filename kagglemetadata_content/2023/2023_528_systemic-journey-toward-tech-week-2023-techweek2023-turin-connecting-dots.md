@@ -4,17 +4,20 @@ id: 528
 title: 'A systemic journey toward TechWeek2023 in Turin: 4 of 4 - connecting the dots'
 alias: systemic-journey-toward-tech-week-2023-techweek2023-turin-connecting-dots
 created: '2023-10-07 18:25:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 527
 id_next: 0
 word_count_net: 7346
 ---
 
+PREVIOUS [A systemic journey toward TechWeek2023 in Turin: 3 of 4 - society](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_527_systemic-journey-toward-tech-week-2023-techweek2023-turin-society.md)
+NEXT 
+
 # A systemic journey toward TechWeek2023 in Turin: 4 of 4 - connecting the dots
 
 - **Created:** 2023-10-07 18:25:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7346
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230920_20231007_article.png)

@@ -4,17 +4,20 @@ id: 552
 title: European Parliament and Regional Election 2019
 alias: european-parliament-regional-elections-2019
 created: '2023-03-13 18:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 94
 ---
 
+PREVIOUS 
+NEXT 
+
 # European Parliament and Regional Election 2019
 
 - **Created:** 2023-03-13 18:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 94
 
 The 2019 European Parliament and Regional elections were for both the European Parliament and the Regional Government of Piedmont.

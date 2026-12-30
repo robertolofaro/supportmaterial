@@ -5,17 +5,20 @@ title: 'Legislative reforms and direct democracy in a data-centric society: less
   from business and politics in Italy'
 alias: legislative-reforms-direct-democracy-data-centric-society-lessons-business-politics-italy
 created: '2023-12-19 23:10:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 537
 id_next: 539
 word_count_net: 10584
 ---
 
+PREVIOUS [BookBlog20231208 audiences, presenting, publishing](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_537_20231208-audiences-presenting-publishing.md)
+NEXT [Business, policy, audiences in a data-centric society: the case of non-profit investments](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_539_business-policy-audiences-data-centric-society-case-non-profit-investments.md)
+
 # Legislative reforms and direct democracy in a data-centric society: lessons from business and politics in Italy
 
 - **Created:** 2023-12-19 23:10:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 10584
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20231219_article.png)

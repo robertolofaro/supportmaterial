@@ -5,17 +5,20 @@ title: 'The Italian way to economic policy: from Mattei to a cacophony of tribal
   #recovery #sustainability'
 alias: italian-way-economic-policy-Mattei-cacophony-tribal-actors-recovery-sustainability
 created: '2023-10-28 10:35:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7038
 ---
 
+PREVIOUS 
+NEXT 
+
 # The Italian way to economic policy: from Mattei to a cacophony of tribal actors #recovery #sustainability
 
 - **Created:** 2023-10-28 10:35:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7038
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20231028_article.png)

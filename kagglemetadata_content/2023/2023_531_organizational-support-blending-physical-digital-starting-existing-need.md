@@ -5,17 +5,20 @@ title: 'Organizational Support 08: blending physical and digital- starting with 
   existing need'
 alias: organizational-support-blending-physical-digital-starting-existing-need
 created: '2023-10-29 21:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3558
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 08: blending physical and digital- starting with an existing need
 
 - **Created:** 2023-10-29 21:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3558
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20231029_08_jacket_20231029_article.png)

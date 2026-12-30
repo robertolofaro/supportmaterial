@@ -5,17 +5,20 @@ title: 'Reading pre- and post-COVID corporate narratives, the Italian case: a da
   in fieri'
 alias: reading-pre-post-covid-corporate-narratives-italian-case-dataset-fieri
 created: '2023-07-26 14:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 1847
 ---
 
+PREVIOUS 
+NEXT 
+
 # Reading pre- and post-COVID corporate narratives, the Italian case: a dataset in fieri
 
 - **Created:** 2023-07-26 14:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 1847
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20230726_article.png)

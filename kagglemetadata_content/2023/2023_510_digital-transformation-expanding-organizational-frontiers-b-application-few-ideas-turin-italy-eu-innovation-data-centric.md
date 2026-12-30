@@ -5,17 +5,20 @@ title: 'Digital transformation and expanding organizational frontiers - part B: 
   few ideas #Turin #Italy #EU #innovation #data #centric'
 alias: digital-transformation-expanding-organizational-frontiers-b-application-few-ideas-turin-italy-eu-innovation-data-centric
 created: '2023-06-02 17:40:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 509
 id_next: 0
 word_count_net: 7970
 ---
 
+PREVIOUS [Digital transformation and expanding organizational frontiers - part A: framework #Turin #Italy #EU #innovation #data #centric](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_509_digital-transformation-expanding-organizational-frontiers-A-framework-turin-italy-eu-european-union-innovation-data-centric.md)
+NEXT 
+
 # Digital transformation and expanding organizational frontiers - part B: application- few ideas #Turin #Italy #EU #innovation #data #centric
 
 - **Created:** 2023-06-02 17:40:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7970
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230602_article.png)

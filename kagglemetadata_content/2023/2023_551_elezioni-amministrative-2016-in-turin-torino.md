@@ -4,17 +4,20 @@ id: 551
 title: Elezioni amministrative 2016 in Torino
 alias: elezioni-amministrative-2016-in-turin-torino
 created: '2023-03-13 18:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 120
 ---
 
+PREVIOUS 
+NEXT 
+
 # Elezioni amministrative 2016 in Torino
 
 - **Created:** 2023-03-13 18:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 120
 
 The 2016 Local elections in Turin to select the Mayor resulted in the first Mayor from a new political party, Cinquestelle, after a couple of decades of Mayors just from one political party.

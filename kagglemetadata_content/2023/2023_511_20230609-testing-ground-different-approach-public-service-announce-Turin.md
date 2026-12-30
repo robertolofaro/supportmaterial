@@ -5,18 +5,21 @@ title: "BookBlog20230609 Testing the ground on a different approach and a public
   \ announce on Turin\r\n"
 alias: 20230609-testing-ground-different-approach-public-service-announce-Turin
 created: '2023-06-09 23:57:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 453
 id_next: 537
 word_count_net: 4736
 ---
 
+PREVIOUS [BookBlog20210712 Publishing outline and channels for the next 12 months: a tentative plan](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2021/2021_453_20210712-publishing-outline-channels-next-12-months-tentative-plan.md)
+NEXT [BookBlog20231208 audiences, presenting, publishing](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_537_20231208-audiences-presenting-publishing.md)
+
 # BookBlog20230609 Testing the ground on a different approach and a public service announce on Turin
 
 
 - **Created:** 2023-06-09 23:57:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4736
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/books_20230609_article.png)

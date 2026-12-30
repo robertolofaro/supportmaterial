@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 388
 ---
 
+PREVIOUS 
+NEXT 
+
 # European Parliament and Regional Election 2024
 
 - **Created:** 2023-03-13 18:00:00

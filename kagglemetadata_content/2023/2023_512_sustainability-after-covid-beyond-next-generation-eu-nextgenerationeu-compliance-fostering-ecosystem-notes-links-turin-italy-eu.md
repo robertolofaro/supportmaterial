@@ -5,17 +5,20 @@ title: '#sustainability after #COVID and beyond #NextGenerationEU: #compliance a
   fostering an #ecosystem - with notes and links on #Turin #Italy #EU'
 alias: sustainability-after-covid-beyond-next-generation-eu-nextgenerationeu-compliance-fostering-ecosystem-notes-links-turin-italy-eu
 created: '2023-06-29 22:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 8507
 ---
 
+PREVIOUS 
+NEXT 
+
 # #sustainability after #COVID and beyond #NextGenerationEU: #compliance and fostering an #ecosystem - with notes and links on #Turin #Italy #EU
 
 - **Created:** 2023-06-29 22:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 8507
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230629_article.png)

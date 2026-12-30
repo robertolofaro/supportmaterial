@@ -5,17 +5,20 @@ title: 'The human side of supply chains: adapting to a changing social structure
   #Turin #automotive'
 alias: human-side-supply-chains-adapting-changing-social-structure-italy-turin-automotive
 created: '2023-11-09 23:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 6527
 ---
 
+PREVIOUS 
+NEXT 
+
 # The human side of supply chains: adapting to a changing social structure #Italy #Turin #automotive
 
 - **Created:** 2023-11-09 23:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6527
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20231109_article.png)

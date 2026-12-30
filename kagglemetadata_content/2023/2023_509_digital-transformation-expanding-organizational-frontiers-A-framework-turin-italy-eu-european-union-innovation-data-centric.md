@@ -12,6 +12,9 @@ id_next: 510
 word_count_net: 5502
 ---
 
+PREVIOUS 
+NEXT [Digital transformation and expanding organizational frontiers - part B: application- few ideas #Turin #Italy #EU #innovation #data #centric](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_510_digital-transformation-expanding-organizational-frontiers-b-application-few-ideas-turin-italy-eu-innovation-data-centric.md)
+
 # Digital transformation and expanding organizational frontiers - part A: framework #Turin #Italy #EU #innovation #data #centric
 
 - **Created:** 2023-05-15 20:00:00

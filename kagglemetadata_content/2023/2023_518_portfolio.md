@@ -11,6 +11,9 @@ id_next: 0
 word_count_net: 8
 ---
 
+PREVIOUS 
+NEXT 
+
 # Portfolio
 
 - **Created:** 2023-08-10 18:00:00

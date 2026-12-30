@@ -5,17 +5,20 @@ title: 'Of reforms and cultural / organizational change in politics and society 
   #EU #business'
 alias: reforms-cultural-organizational-change-politics-society-italy-eu-business
 created: '2023-11-06 23:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4646
 ---
 
+PREVIOUS 
+NEXT 
+
 # Of reforms and cultural / organizational change in politics and society #Italy #EU #business
 
 - **Created:** 2023-11-06 23:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4646
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20231106_article.png)

@@ -4,17 +4,20 @@ id: 529
 title: 'The human side of sustainability: looking at the demographic trends of Turin'
 alias: human-side-sustainability-looking-demographic-trends-turin
 created: '2023-10-10 22:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3352
 ---
 
+PREVIOUS 
+NEXT 
+
 # The human side of sustainability: looking at the demographic trends of Turin
 
 - **Created:** 2023-10-10 22:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3352
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20231010_article.png)

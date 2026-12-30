@@ -4,17 +4,20 @@ id: 523
 title: Enablers vs. extractors - shifting the airpods social model toward value generation
 alias: enablers-extractors-shifting-airpods-social-model-toward-value-generation
 created: '2023-09-08 23:55:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 6844
 ---
 
+PREVIOUS 
+NEXT 
+
 # Enablers vs. extractors - shifting the airpods social model toward value generation
 
 - **Created:** 2023-09-08 23:55:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6844
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20230908_article.png)

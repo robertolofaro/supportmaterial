@@ -5,17 +5,20 @@ title: 'Fortress Europe, strategic stockpiling, and coping with reality #sustain
   #systemic #thinking #lifecycle #management'
 alias: fortress-europe-strategic-stockpiling-coping-reality-sustainability-systemic-thinking-lifecycle-management
 created: '2023-11-23 13:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3952
 ---
 
+PREVIOUS 
+NEXT 
+
 # Fortress Europe, strategic stockpiling, and coping with reality #sustainability #systemic #thinking #lifecycle #management
 
 - **Created:** 2023-11-23 13:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3952
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20231123_article.png)

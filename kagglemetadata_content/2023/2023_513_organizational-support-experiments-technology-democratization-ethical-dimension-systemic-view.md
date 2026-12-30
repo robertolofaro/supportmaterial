@@ -5,17 +5,20 @@ title: 'Organizational Support 06: Experiments in technology democratization: th
   ethical dimension of a systemic view'
 alias: organizational-support-experiments-technology-democratization-ethical-dimension-systemic-view
 created: '2023-07-15 20:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 8810
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 06: Experiments in technology democratization: the ethical dimension of a systemic view
 
 - **Created:** 2023-07-15 20:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 8810
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20230715_article.png)

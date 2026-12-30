@@ -4,17 +4,20 @@ id: 508
 title: 'Organizational Support 05: A flying project'
 alias: organizational-support-flying-project
 created: '2023-04-29 22:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3230
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 05: A flying project
 
 - **Created:** 2023-04-29 22:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3230
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20230429_article.png)

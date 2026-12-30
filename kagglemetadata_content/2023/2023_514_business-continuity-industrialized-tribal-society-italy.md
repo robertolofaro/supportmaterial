@@ -4,17 +4,20 @@ id: 514
 title: 'Business continuity in an industrialized tribal society #Italy'
 alias: business-continuity-industrialized-tribal-society-italy
 created: '2023-07-21 08:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3010
 ---
 
+PREVIOUS 
+NEXT 
+
 # Business continuity in an industrialized tribal society #Italy
 
 - **Created:** 2023-07-21 08:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3010
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230721_article.png)

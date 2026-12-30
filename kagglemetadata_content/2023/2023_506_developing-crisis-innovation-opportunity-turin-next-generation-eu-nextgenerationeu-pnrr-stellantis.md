@@ -5,17 +5,20 @@ title: 'Developing a crisis into an innovation opportunity #Turin #NextGeneratio
   #PNRR #Stellantis'
 alias: developing-crisis-innovation-opportunity-turin-next-generation-eu-nextgenerationeu-pnrr-stellantis
 created: '2023-02-28 17:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4542
 ---
 
+PREVIOUS 
+NEXT 
+
 # Developing a crisis into an innovation opportunity #Turin #NextGenerationEU #PNRR #Stellantis
 
 - **Created:** 2023-02-28 17:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4542
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230228_article.png)

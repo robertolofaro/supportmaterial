@@ -4,17 +4,20 @@ id: 504
 title: 'Implementing the Quirinale Treaty at the NextGenerationEU times #PNRR'
 alias: implementing-quirinale-treaty-next-generation-eu-nextgenerationeu-times-pnrr
 created: '2023-01-10 19:10:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5238
 ---
 
+PREVIOUS 
+NEXT 
+
 # Implementing the Quirinale Treaty at the NextGenerationEU times #PNRR
 
 - **Created:** 2023-01-10 19:10:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5238
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230110_article.png)

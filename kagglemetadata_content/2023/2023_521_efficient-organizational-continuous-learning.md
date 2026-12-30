@@ -4,17 +4,20 @@ id: 521
 title: Efficient organizational continuous learning
 alias: efficient-organizational-continuous-learning
 created: '2023-08-15 23:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 2968
 ---
 
+PREVIOUS 
+NEXT 
+
 # Efficient organizational continuous learning
 
 - **Created:** 2023-08-15 23:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 2968
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20230815_article.png)

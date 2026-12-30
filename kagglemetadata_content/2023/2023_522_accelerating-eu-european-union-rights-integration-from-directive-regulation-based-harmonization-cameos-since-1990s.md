@@ -5,17 +5,20 @@ title: 'Accelerating European Union rights integration: from directive- to regul
   harmonization (with cameos since 1990s)'
 alias: accelerating-eu-european-union-rights-integration-from-directive-regulation-based-harmonization-cameos-since-1990s
 created: '2023-08-24 15:53:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 2
 id_previous: 0
 id_next: 0
 word_count_net: 8993
 ---
 
+PREVIOUS 
+NEXT 
+
 # Accelerating European Union rights integration: from directive- to regulation-based harmonization (with cameos since 1990s)
 
 - **Created:** 2023-08-24 15:53:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 8993
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230824_article.png)

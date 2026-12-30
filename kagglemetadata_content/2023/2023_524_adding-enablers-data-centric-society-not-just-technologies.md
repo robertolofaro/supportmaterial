@@ -4,17 +4,20 @@ id: 524
 title: 'Adding enablers to a data-centric society: it is not just about technologies'
 alias: adding-enablers-data-centric-society-not-just-technologies
 created: '2023-09-12 17:30:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 5691
 ---
 
+PREVIOUS 
+NEXT 
+
 # Adding enablers to a data-centric society: it is not just about technologies
 
 - **Created:** 2023-09-12 17:30:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 5691
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230912_article.png)

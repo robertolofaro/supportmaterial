@@ -5,17 +5,20 @@ title: 'Emergencies or emergence? Trends are a matter of choice #EU #Italy #indu
   #policy'
 alias: emergencies-emergence-trends-matter-choice-eu-italy-industrial-policy
 created: '2023-04-26 17:45:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7289
 ---
 
+PREVIOUS 
+NEXT 
+
 # Emergencies or emergence? Trends are a matter of choice #EU #Italy #industrial #policy
 
 - **Created:** 2023-04-26 17:45:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7289
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20230426_article.png)

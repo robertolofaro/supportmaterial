@@ -5,17 +5,20 @@ title: 'Business, policy, audiences in a data-centric society: the case of non-p
   investments'
 alias: business-policy-audiences-data-centric-society-case-non-profit-investments
 created: '2023-12-28 22:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 538
 id_next: 0
 word_count_net: 9196
 ---
 
+PREVIOUS [Legislative reforms and direct democracy in a data-centric society: lessons from business and politics in Italy](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_538_legislative-reforms-direct-democracy-data-centric-society-lessons-business-politics-italy.md)
+NEXT 
+
 # Business, policy, audiences in a data-centric society: the case of non-profit investments
 
 - **Created:** 2023-12-28 22:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 9196
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/rethinkingbusiness_20231228_article.png)

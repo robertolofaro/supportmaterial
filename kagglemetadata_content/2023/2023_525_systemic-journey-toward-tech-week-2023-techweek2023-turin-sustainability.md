@@ -4,17 +4,20 @@ id: 525
 title: 'A systemic journey toward TechWeek2023 in Turin: 1 of 4 - sustainability'
 alias: systemic-journey-toward-tech-week-2023-techweek2023-turin-sustainability
 created: '2023-09-20 13:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 526
 word_count_net: 6661
 ---
 
+PREVIOUS 
+NEXT [A systemic journey toward TechWeek2023 in Turin: 2 of 4 - technology](https://github.com/robertolofaro/supportmaterial/blob/master/kagglemetadata_content/2023/2023_526_systemic-journey-toward-tech-week-2023-techweek2023-turin-technology.md)
+
 # A systemic journey toward TechWeek2023 in Turin: 1 of 4 - sustainability
 
 - **Created:** 2023-09-20 13:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6661
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230920_20230920_article.png)

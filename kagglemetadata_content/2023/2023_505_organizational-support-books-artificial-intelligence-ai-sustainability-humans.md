@@ -4,17 +4,20 @@ id: 505
 title: 'Organizational Support 04 : Of books, AI, sustainability, and... humans'
 alias: organizational-support-books-artificial-intelligence-ai-sustainability-humans
 created: '2023-01-17 15:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 6347
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 04 : Of books, AI, sustainability, and... humans
 
 - **Created:** 2023-01-17 15:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 6347
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20230117_article.png)

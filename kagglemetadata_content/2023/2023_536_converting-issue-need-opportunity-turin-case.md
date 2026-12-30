@@ -4,17 +4,20 @@ id: 536
 title: 'Converting an issue and a need into an opportunity: the Turin case'
 alias: converting-issue-need-opportunity-turin-case
 created: '2023-11-28 13:00:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 7946
 ---
 
+PREVIOUS 
+NEXT 
+
 # Converting an issue and a need into an opportunity: the Turin case
 
 - **Created:** 2023-11-28 13:00:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 7946
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20231128_article.png)

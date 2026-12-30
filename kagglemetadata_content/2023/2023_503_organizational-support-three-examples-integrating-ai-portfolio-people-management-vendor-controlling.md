@@ -5,17 +5,20 @@ title: 'Organizational Support 03 : three examples of integrating AI- portfolio,
   management, vendor controlling'
 alias: organizational-support-three-examples-integrating-ai-portfolio-people-management-vendor-controlling
 created: '2023-01-03 12:20:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 4473
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 03 : three examples of integrating AI- portfolio, people management, vendor controlling
 
 - **Created:** 2023-01-03 12:20:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 4473
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/organizationalsupport_20230103_article.png)

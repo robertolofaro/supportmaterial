@@ -12,6 +12,9 @@ id_next: 0
 word_count_net: 4477
 ---
 
+PREVIOUS 
+NEXT 
+
 # Organizational Support 07: Experiments in prototyping human-IoT interactions in decision-making using open source and low-cost
 
 - **Created:** 2023-08-08 22:50:00

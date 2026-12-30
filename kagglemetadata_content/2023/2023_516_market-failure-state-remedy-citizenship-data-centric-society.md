@@ -4,17 +4,20 @@ id: 516
 title: Market failure, State remedy, and citizenship in a data-centric society
 alias: market-failure-state-remedy-citizenship-data-centric-society
 created: '2023-08-02 15:03:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 12329
 ---
 
+PREVIOUS 
+NEXT 
+
 # Market failure, State remedy, and citizenship in a data-centric society
 
 - **Created:** 2023-08-02 15:03:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 12329
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/dirittodivotoseries_20230802_article.png)

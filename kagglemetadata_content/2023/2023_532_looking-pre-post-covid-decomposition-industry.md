@@ -4,17 +4,20 @@ id: 532
 title: 'Looking at pre- and post-COVID : decomposition by industry'
 alias: looking-pre-post-covid-decomposition-industry
 created: '2023-11-03 23:50:00'
-modified: null
+modified: '0000-00-00 00:00:00'
 version: 1
 id_previous: 0
 id_next: 0
 word_count_net: 3294
 ---
 
+PREVIOUS 
+NEXT 
+
 # Looking at pre- and post-COVID : decomposition by industry
 
 - **Created:** 2023-11-03 23:50:00
-- **Modified:** None
+- **Modified:** 0000-00-00 00:00:00
 - **Word count:** 3294
 
 ![](https://robertolofaro.wordpress.com/wp-content/uploads/2025/10/20231103_article.png)
