@@ -1,3 +1,4 @@
+```yaml
 ---
 brief_date: 2027-01-02
 version: v1.8.1
@@ -27,6 +28,7 @@ fetch_status:
   european_parliament: "〜"
 expansion_queue: []
 ---
+```
 
 # 🌐 MORNING BRIEF
 ## Saturday, 02 January 2027 · 05:09 CET
